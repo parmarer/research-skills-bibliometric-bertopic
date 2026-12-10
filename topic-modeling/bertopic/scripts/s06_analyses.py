@@ -19,7 +19,7 @@ def save_plotly(fig, path):
     open(path, "w", encoding="utf-8").write(html.replace("<head>", "<head>" + css, 1))
 from bertopic import BERTopic
 from btcommon import *; import btcommon
-from labels import LABELS, SHORT, AUTHOR
+from labels import LABELS, SHORT, AUTHOR, AUTHOR_LONG
 
 FIG = f"{OUT}/figures"; import os; os.makedirs(FIG, exist_ok=True)
 df = pd.read_csv(f"{OUT}/doc_topics.csv")
@@ -35,7 +35,8 @@ tt.insert(1, "Label (LLM draft)", tt.Topic.map(lambda t: LABELS[t][0]))
 tt.insert(2, "Short label", tt.Topic.map(SHORT))
 tt.insert(3, "Description (LLM draft)", tt.Topic.map(lambda t: LABELS[t][1]))
 tt["Author-reviewed label"] = tt.Topic.map(AUTHOR)
-tt["Reviewer note"] = tt.Topic.map(lambda t: "Revised by author, 10 Dec 2026" if AUTHOR[t] != LABELS[t][0] else "Draft accepted by author, 10 Dec 2026")
+tt["Author-reviewed descriptive label"] = tt.Topic.map(AUTHOR_LONG)
+tt["Reviewer note"] = "Concise label chosen by author, 10 Dec 2026"
 
 # ---------- RQ4: period shares and dynamic topic terms -------------------------
 periods = sorted(df.Period.unique())

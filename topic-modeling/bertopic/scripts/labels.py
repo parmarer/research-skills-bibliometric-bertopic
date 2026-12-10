@@ -15,13 +15,20 @@ LABELS = {
 SHORT = {0: "Faculty research capacity & publishing", 1: "Teachers' action research & engagement",
          2: "Measuring research competence", 3: "Teacher education research capacity", 4: "Digital research competence"}
 
-# ---- Author-reviewed labels (PKK, 10 December 2026). K1 and K4 revised; K0 (wording finalised), K2 and K3 kept as drafted. ----
-AUTHOR = {
+# ---- Author-reviewed labels (PKK, 10 December 2026). Concise final labels chosen by the author; the longer
+# descriptive labels approved earlier the same day are kept in AUTHOR_LONG for the results text. ----
+AUTHOR_LONG = {
     0: "Research capacity building, mentoring and publishing of academic staff in higher education",
     1: "Action research and research engagement of school teachers and university lecturers",
-    2: LABELS[2][0],
-    3: LABELS[3][0],
+    2: "Conceptualising and measuring teachers' research competence",
+    3: "Research capacity in teacher education and a research-rich teaching profession",
     4: "Digital research competence of university lecturers and teachers",
 }
-SHORT.update({0: "Academic staff research capacity & publishing", 1: "Action research & engagement (teachers, lecturers)",
-              4: "Digital research competence (lecturers, teachers)"})
+AUTHOR = {
+    0: "Academic staff research capacity building",
+    1: "Action research and teacher research engagement",
+    2: "Measuring teachers' research competence",
+    3: "Research capacity in teacher education",
+    4: "Digital research competence",
+}
+SHORT = dict(AUTHOR)   # concise labels are short enough for figures
