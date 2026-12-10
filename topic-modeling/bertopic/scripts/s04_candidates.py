@@ -20,8 +20,13 @@ for _, r in g.iterrows():
 res = pd.DataFrame(res)
 ok = res[res.K_median.between(6, 12)]
 best = ok.sort_values("mean_ARI", ascending=False).iloc[0]
-res["selected"] = (res.n_neighbors == best.n_neighbors) & (res.min_cluster_size == best.min_cluster_size) & (res.min_samples == best.min_samples)
+res["selected_by_rule_n179"] = (res.n_neighbors == best.n_neighbors) & (res.min_cluster_size == best.min_cluster_size) & (res.min_samples == best.min_samples)
+# Re-run on 179 records (10 December 2026, author's decision): the configuration selected on 180 records is kept
+# fixed; the configuration the rule selects on 179 records is saved for reference only.
+FIXED = dict(n_neighbors=15, min_cluster_size=6, min_samples=2)
+res["used_in_final_model"] = (res.n_neighbors == 15) & (res.min_cluster_size == 6) & (res.min_samples == 2)
 res.to_csv(f"{OUT}/candidate_stability.csv", index=False)
 json.dump(dict(n_neighbors=int(best.n_neighbors), min_cluster_size=int(best.min_cluster_size), min_samples=int(best.min_samples)),
-          open(f"{OUT}/selected_config.json", "w"))
+          open(f"{OUT}/selected_config_retuned_n179.json", "w"))
+json.dump(FIXED, open(f"{OUT}/selected_config.json", "w"))
 print(res.to_string())
