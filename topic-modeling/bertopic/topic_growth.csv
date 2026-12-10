@@ -1,6 +1,6 @@
 Topic,label,n,prevalence_pct,share_2007_2021,share_2022_2026,share_change_pp,mean_year,IRR_per_decade,IRR_CI95,p_value,quadrant
-1,"Action research & engagement (teachers, lecturers)",30,16.7,8.9,22.8,13.9,2022.2,2.42,1.03-5.66,0.0422,Established and growing
-2,Measuring research competence,28,15.6,8.9,20.8,11.9,2022.5,2.77,1.10-6.97,0.0306,Emerging
-4,"Digital research competence (lecturers, teachers)",17,9.4,3.8,13.9,10.1,2022.9,3.69,1.00-13.67,0.0509,Emerging
-0,Academic staff research capacity & publishing,45,25.0,34.2,17.8,-16.4,2018.0,0.52,0.32-0.85,0.0088,"Established, declining share"
-3,Teacher education research capacity,60,33.3,44.3,24.8,-19.6,2018.9,0.68,0.44-1.04,0.0745,"Established, declining share"
+2,Measuring research competence,29,16.2,9.0,21.8,12.8,2022.2,2.35,0.99-5.55,0.052,Established and growing
+1,"Action research & engagement (teachers, lecturers)",26,14.5,7.7,19.8,12.1,2022.3,2.54,1.00-6.47,0.0502,Emerging
+4,"Digital research competence (lecturers, teachers)",17,9.5,3.8,13.9,10.0,2022.9,3.64,0.98-13.49,0.0534,Emerging
+0,Academic staff research capacity & publishing,44,24.6,33.3,17.8,-15.5,2018.1,0.54,0.33-0.87,0.0124,"Established, declining share"
+3,Teacher education research capacity,63,35.2,46.2,26.7,-19.4,2019.1,0.71,0.47-1.09,0.1152,"Established, declining share"

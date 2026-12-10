@@ -19,9 +19,9 @@ def save_plotly(fig, path):
     open(path, "w", encoding="utf-8").write(html.replace("<head>", "<head>" + css, 1))
 from bertopic import BERTopic
 from btcommon import *; import btcommon
-from labels_k10 import LABELS, SHORT
+from labels_k9 import LABELS, SHORT
 
-K10 = f"{OUT}/k10_initial"
+K10 = f"{OUT}/k9_initial"
 FIG = f"{K10}/figures"; import os; os.makedirs(FIG, exist_ok=True)
 df = pd.read_csv(f"{K10}/doc_topics.csv")
 corp = pd.read_csv(f"{OUT}/corpus_clean.csv")
@@ -87,15 +87,15 @@ cols = plt.cm.tab10(np.arange(10))
 o = growth.sort_values("n")
 plt.figure(figsize=(8, 5)); plt.barh(o.label, o.n, color=[cols[t] for t in o.Topic])
 for y, (n, p) in enumerate(zip(o.n, o.prevalence_pct)): plt.text(n + .3, y, f"{n} ({p}%)", va="center", fontsize=8)
-plt.xlim(0, o.n.max() * 1.2); plt.xlabel("Documents"); plt.title("Topic prevalence (N = 180)"); plt.tight_layout(); plt.savefig(f"{FIG}/F1_topic_prevalence.png", dpi=200); plt.close()
+plt.xlim(0, o.n.max() * 1.2); plt.xlabel("Documents"); plt.title(f"Topic prevalence (N = {len(df)})"); plt.tight_layout(); plt.savefig(f"{FIG}/F1_topic_prevalence.png", dpi=200); plt.close()
 # F2 share by period (small multiples)
 fig, axs = plt.subplots(2, 5, figsize=(15, 6.4), sharey=True, squeeze=False)
 xl = [p.split()[1] for p in periods]
 for ax, t in zip(axs.ravel(), T):
     ax.plot(xl, share.loc[t].values, marker="o", color=cols[t]); ax.set_title(SHORT[t], fontsize=8.5)
     ax.tick_params(axis="x", labelsize=7, rotation=30); ax.grid(alpha=.3)
-axs[0, 0].set_ylabel("% of period's documents"); axs[1, 0].set_ylabel("% of period's documents")
-fig.suptitle("Topic share by period (P1 n=20, P2 n=27, P3 n=32, P4 n=101)"); fig.tight_layout(); fig.savefig(f"{FIG}/F2_topic_share_by_period.png", dpi=200); plt.close()
+[a.set_visible(False) for a in axs.ravel()[K:]]; axs[0, 0].set_ylabel("% of period's documents"); axs[1, 0].set_ylabel("% of period's documents")
+fig.suptitle("Topic share by period (" + ", ".join(f"{p.split()[0]} n={int(cnt[p].sum())}" for p in periods) + ")"); fig.tight_layout(); fig.savefig(f"{FIG}/F2_topic_share_by_period.png", dpi=200); plt.close()
 # F3 quadrant
 plt.figure(figsize=(8, 6))
 for _, r in growth.iterrows():
@@ -104,9 +104,9 @@ for _, r in growth.iterrows():
     right = r.prevalence_pct > 0.6 * growth.prevalence_pct.max()
     rad = np.sqrt(r.n * 12 / np.pi) + 4          # marker radius in points, plus a gap
     # manual placement for the 10-topic map: T1 and T3 share the same point (12.2%, +10.5 pp)
-    MAN = {1: ((0, 30), "center"), 3: ((0, 15), "center"), 5: ((-rad, 0), "right"), 2: ((-rad, -6), "right"), 9: ((rad, 8), "left")}
+    MAN = {4: ((rad, 0), "left"), 6: ((-rad, 0), "right"), 3: ((rad, 0), "left")}
     xy, ha = MAN.get(r.Topic, ((-rad if right else rad, -14 if dup else 0), "right" if right else "left"))
-    plt.annotate(r.label + (" (same point as above)" if r.Topic == 3 else ""), (r.prevalence_pct, r.share_change_pp), fontsize=9, xytext=xy,
+    plt.annotate(r.label, (r.prevalence_pct, r.share_change_pp), fontsize=9, xytext=xy,
                  textcoords="offset points", ha=ha, va="center",
                  bbox=dict(fc="white", ec="none", alpha=0.85, pad=1))
 plt.axvline(med_p, ls="--", c="grey", lw=.8); plt.axhline(med_g, ls="--", c="grey", lw=.8)

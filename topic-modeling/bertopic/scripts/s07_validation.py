@@ -2,7 +2,11 @@
 import warnings, json, numpy as np, pandas as pd; warnings.filterwarnings("ignore")
 from btcommon import *
 from sklearn.metrics import adjusted_rand_score as ari, normalized_mutual_info_score as nmi
-from labels import SHORT
+import os
+if os.environ.get("BT_LEVEL") == "full":
+    from labels_k9 import SHORT
+else:
+    from labels import SHORT
 df = pd.read_csv(f"{OUT}/doc_topics.csv"); corp = pd.read_csv(f"{OUT}/corpus_clean.csv")
 docs = corp.text_embed.map(repr_text).tolist(); set_vocabulary(docs)
 meta = json.load(open(f"{OUT}/final_model_meta.json")); CFG = meta["config"]
@@ -23,6 +27,7 @@ def match(final, other):
 def nest(t):
     """Map each topic of a refitted run to the final topic with which it shares most documents (outliers stay -1),
     so that runs with more topics can be compared with the reduced solution."""
+    if os.environ.get("BT_LEVEL") == "full": return np.array(t)   # full solution: no nesting
     t = np.array(t); out = t.copy()
     for u in set(t) - {-1}:
         out[t == u] = pd.Series(final[t == u]).mode().iloc[0]

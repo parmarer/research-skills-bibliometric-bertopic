@@ -1,17 +1,17 @@
-# Step 10. Label-review pack: top 20 terms and example studies per topic (K=5 final, K=10 initial)
+# Step 10. Label-review pack: top 20 terms and example studies per topic (K=5 final, K=9 full solution; 179 records)
 import warnings, numpy as np, pandas as pd; warnings.filterwarnings("ignore")
 from btcommon import *
 from bertopic import BERTopic
 from bertopic.representation import KeyBERTInspired
 from bertopic.backend._utils import select_backend
 from sentence_transformers import SentenceTransformer
-import labels, labels_k10
+import labels, labels_k9
 corp = pd.read_csv(f"{OUT}/corpus_clean.csv"); docs = corp.text_embed.map(repr_text).tolist(); set_vocabulary(docs)
 E = np.load(f"{OUT}/embeddings/embeddings_mpnet.npy")
 emb = select_backend(SentenceTransformer("sentence-transformers/all-mpnet-base-v2"))
 out = f"{OUT}/label_review/topic_label_review_top20.xlsx"
 sheets = {}
-for name, path, L in [("K5", OUT, labels), ("K10", f"{OUT}/k10_initial", labels_k10)]:
+for name, path, L in [("K5", OUT, labels), ("K9", f"{OUT}/k9_initial", labels_k9)]:
     df = pd.read_csv(f"{path}/doc_topics.csv"); m = BERTopic.load(f"{path}/model"); m.embedding_model = emb
     m.top_n_words = 20
     m.update_topics(docs, topics=df.topic.tolist(), vectorizer_model=make_vectorizer(), ctfidf_model=m.ctfidf_model,
@@ -50,5 +50,5 @@ for ws in wb:
     for row in ws.iter_rows(min_row=2):
         for cell in row: cell.alignment = Alignment(wrap_text=True, vertical="top")
     ws.freeze_panes = "B2"
-wb.save(out); print(sheets["K5 summary"][["Topic", "Top 20 c-TF-IDF terms"]].to_string()); print(sheets["K10 summary"][["Topic", "Top 20 c-TF-IDF terms"]].to_string())
+wb.save(out); print(sheets["K5 summary"][["Topic", "Top 20 c-TF-IDF terms"]].to_string()); print(sheets["K9 summary"][["Topic", "Top 20 c-TF-IDF terms"]].to_string())
 print(sheets["K5 example studies"][["Topic", "Example type", "Year", "Title"]].to_string())

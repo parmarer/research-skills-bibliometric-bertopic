@@ -87,7 +87,7 @@ cols = plt.cm.tab10(np.arange(10))
 o = growth.sort_values("n")
 plt.figure(figsize=(8, 5)); plt.barh(o.label, o.n, color=[cols[t] for t in o.Topic])
 for y, (n, p) in enumerate(zip(o.n, o.prevalence_pct)): plt.text(n + .3, y, f"{n} ({p}%)", va="center", fontsize=8)
-plt.xlim(0, o.n.max() * 1.2); plt.xlabel("Documents"); plt.title("Topic prevalence (N = 180)"); plt.tight_layout(); plt.savefig(f"{FIG}/F1_topic_prevalence.png", dpi=200); plt.close()
+plt.xlim(0, o.n.max() * 1.2); plt.xlabel("Documents"); plt.title(f"Topic prevalence (N = {len(df)})"); plt.tight_layout(); plt.savefig(f"{FIG}/F1_topic_prevalence.png", dpi=200); plt.close()
 # F2 share by period (small multiples)
 fig, axs = plt.subplots(1, K, figsize=(3 * K, 3.4), sharey=True, squeeze=False)
 xl = [p.split()[1] for p in periods]
@@ -95,7 +95,7 @@ for ax, t in zip(axs.ravel(), T):
     ax.plot(xl, share.loc[t].values, marker="o", color=cols[t]); ax.set_title(SHORT[t], fontsize=8.5)
     ax.tick_params(axis="x", labelsize=7, rotation=30); ax.grid(alpha=.3)
 axs[0, 0].set_ylabel("% of period's documents")
-fig.suptitle("Topic share by period (P1 n=20, P2 n=27, P3 n=32, P4 n=101)"); fig.tight_layout(); fig.savefig(f"{FIG}/F2_topic_share_by_period.png", dpi=200); plt.close()
+fig.suptitle("Topic share by period (" + ", ".join(f"{p.split()[0]} n={int(cnt[p].sum())}" for p in periods) + ")"); fig.tight_layout(); fig.savefig(f"{FIG}/F2_topic_share_by_period.png", dpi=200); plt.close()
 # F3 quadrant
 plt.figure(figsize=(8, 6))
 for _, r in growth.iterrows():
@@ -103,11 +103,13 @@ for _, r in growth.iterrows():
     dup = ((growth.prevalence_pct == r.prevalence_pct) & (growth.share_change_pp == r.share_change_pp) & (growth.Topic < r.Topic)).any()
     right = r.prevalence_pct > 0.6 * growth.prevalence_pct.max()
     rad = np.sqrt(r.n * 12 / np.pi) + 4          # marker radius in points, plus a gap
-    plt.annotate(r.label, (r.prevalence_pct, r.share_change_pp), fontsize=9, xytext=(-rad if right else rad, -14 if dup else 0),
-                 textcoords="offset points", ha="right" if right else "left", va="center",
+    MAN = {1: ((-rad, 0), "right")}   # 179-record run: K1 and K2 lie close together
+    xy, ha = MAN.get(r.Topic, ((-rad if right else rad, -14 if dup else 0), "right" if right else "left"))
+    plt.annotate(r.label, (r.prevalence_pct, r.share_change_pp), fontsize=9, xytext=xy,
+                 textcoords="offset points", ha=ha, va="center",
                  bbox=dict(fc="white", ec="none", alpha=0.85, pad=1))
 plt.axvline(med_p, ls="--", c="grey", lw=.8); plt.axhline(med_g, ls="--", c="grey", lw=.8)
-plt.margins(x=0.12, y=0.12)
+plt.margins(x=0.12, y=0.12); plt.xlim(left=0)
 plt.xlabel("Prevalence (% of all documents)"); plt.ylabel("Change in share, 2022-2026 vs 2007-2021 (percentage points)")
 plt.title("Topic prevalence and growth (dashed lines: medians)"); plt.tight_layout(); plt.savefig(f"{FIG}/F3_prevalence_growth_quadrant.png", dpi=200); plt.close()
 # F4 region heatmap (row %)

@@ -1,6 +1,6 @@
-n_neighbors,min_cluster_size,min_samples,composite,mean_ARI,K_min,K_median,K_max,mean_outlier_pct,selected
-15,5,2,2.925,0.585,9,13.0,14,15.7,False
-15,6,2,2.166,0.598,7,10.0,11,14.1,True
-5,5,3,1.966,0.615,11,13.5,15,10.4,False
-10,10,2,1.734,0.589,4,7.5,9,14.1,False
-15,8,2,1.446,0.588,6,8.0,10,14.7,False
+n_neighbors,min_cluster_size,min_samples,composite,mean_ARI,K_min,K_median,K_max,mean_outlier_pct,selected_by_rule_n179,used_in_final_model
+5,10,2,3.041,0.615,3,8.0,9,7.3,True,False
+15,6,3,2.601,0.604,7,8.0,10,18.3,False,False
+5,5,5,2.255,0.434,3,9.0,11,8.2,False,False
+15,6,2,1.884,0.578,9,9.5,12,15.5,False,True
+5,10,3,1.872,0.471,2,7.0,9,9.1,False,False

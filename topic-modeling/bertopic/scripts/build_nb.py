@@ -12,9 +12,9 @@ def body(f):
     s = s.replace('OUT = Path("/mnt/project-files/topic-modeling/bertopic")\nOUT.mkdir(parents=True, exist_ok=True)\n', "")
     return s
 md("""# BERTopic topic modeling: research skills development of teachers and academic staff
-Adapted from the CPB notebooks (`topmo_BERT_dev_res.ipynb`, `Research_Skills_EDA_Biblio_TopMo.ipynb`) for the 180 records retained at title-and-abstract screening.
+Adapted from the CPB notebooks (`topmo_BERT_dev_res.ipynb`, `Research_Skills_EDA_Biblio_TopMo.ipynb`) for the 179 records retained at screening (re-run 10 December 2026; the 180-record version is archived in `topic-modeling/bertopic_archive_n180/`). The cells are not executed in this file; all outputs are in the `bertopic` folder.
 
-**Changes from the CPB BERTopic notebook.** (1) Documents are title + abstract + author keywords, not titles only. (2) The embedding model reads natural text, so stop-word removal and lemmatisation are applied only to topic representations, not to the embedded text. (3) UMAP and HDBSCAN are tuned for 180 documents through a 36-configuration grid. (4) Outliers are reassigned by embedding similarity. (5) Topics over time, per-class analyses, growth indicators, seed stability and embedding sensitivity are added.
+**Changes from the CPB BERTopic notebook.** (1) Documents are title + abstract + author keywords, not titles only. (2) The embedding model reads natural text, so stop-word removal and lemmatisation are applied only to topic representations, not to the embedded text. (3) UMAP and HDBSCAN are tuned for the corpus through a 36-configuration grid. (4) Outliers are reassigned by embedding similarity. (5) Topics over time, per-class analyses, growth indicators, seed stability and embedding sensitivity are added.
 
 Runs in Google Colab or locally. Set `SRC` to the CSV of included records.""")
 code("""# !pip -q install bertopic sentence-transformers umap-learn hdbscan gensim statsmodels openpyxl matplotlib
@@ -34,22 +34,21 @@ md("## 3. Tuning grid\n`n_neighbors` {5, 10, 15} × `min_cluster_size` {5, 6, 8,
 code(body("s03_grid.py"))
 md("## 4. Selection of the final configuration\nThe five highest-composite configurations are refitted with ten UMAP seeds; the one with the highest mean pairwise ARI and a median of 6–12 topics is selected.")
 code(body("s04_candidates.py"))
-md("## 5. Final model\nThe configuration selected in step 4 is used (`n_neighbors=15, min_cluster_size=6, min_samples=2`). The medoid seed (highest mean ARI with the other nine runs) is used. Outliers are reassigned with `reduce_outliers(strategy='embeddings', threshold=0.4)`, then representations are refreshed (c-TF-IDF with BM25, KeyBERTInspired, MMR).")
+md("## 5. Final model\nRe-run on 179 records (10 December 2026, after record 764 was excluded at screening). The configuration selected on 180 records is kept fixed (`n_neighbors=15, min_cluster_size=6, min_samples=2`; `selected_config.json`); a full re-tuning on 179 records would select (5, 10, 2), saved in `selected_config_retuned_n179.json`. The medoid seed is used. Outliers are reassigned with `reduce_outliers(strategy='embeddings', threshold=0.4)`, then representations are refreshed (c-TF-IDF with BM25, KeyBERTInspired, MMR). The result has nine topics.")
 code(body("s05_fit.py"))
-md("## 6. Topic labels for the 10-topic solution (LLM draft)\nDrafted by Claude (Anthropic) from each topic's top terms and its five most representative abstracts.")
-code(open("labels_k10.py").read())
-md("## 7. Analyses of the 10-topic solution\nTopics over time (RQ4), per-class analyses (RQ1–RQ2), growth indicators (RQ5) and figures. These outputs are archived in `k10_initial/` by step 9.")
-code(body("s06_analyses.py"))
-md("## 8. Validation of the 10-topic solution: seed stability and embedding sensitivity")
-code(body("s07_validation.py"))
-md("## 9. Topic reduction to five topics (author's request)\nThe five topics recovered in at least 8 of 10 new seed runs (step 8) are retained. Each document of the other five topics is reassigned to the retained topic whose centroid is most similar to its embedding. Topic representations are then recomputed. The 10-topic outputs are archived in `k10_initial/`.")
+md("## 6. Validation of the nine-topic solution: seed stability and embedding sensitivity (no nesting)")
+code('os.environ["BT_LEVEL"] = "full"\n' + body("s07_validation.py").replace('if os.environ.get("BT_LEVEL") == "full":\n    from labels_k9 import SHORT\nelse:\n    from labels import SHORT\n', ""))
+md("## 7. Topic reduction to five topics\nThe five retained topics are those that correspond, by document overlap, to the five topics retained in the 180-record run (former T0, T1, T3, T4, T5). On 179 records the >= 8/10 recovery rule alone would retain language teachers' research engagement instead of practitioner research and supervision (7/10), so the correspondence keeps the five-topic structure and labels comparable. Documents of the other four topics are reassigned to the most similar retained centroid. The nine-topic outputs are archived in `k9_initial/`.")
 code(body("s09_reduce.py"))
-md("## 10. Topic labels for the five-topic solution (LLM draft, to be reviewed by the author)")
+md("## 8. Labels and analyses of the nine-topic solution\nLabels follow the matched 10-topic labels of the 180-record run; T0 merges former T6 and T7.")
+code(open("labels_k9.py").read())
+code(body("s06_k9.py").replace("from labels_k9 import LABELS, SHORT\n", ""))
+md("## 9. Topic labels for the five-topic solution (LLM draft; author-reviewed labels in AUTHOR, 10 December 2026)")
 code(open("labels.py").read())
-md("## 11. Analyses of the five-topic solution (final)")
+md("## 10. Analyses of the five-topic solution (final)")
 code(body("s06_analyses.py"))
-md("## 12. Validation of the five-topic solution\nRefitted runs (ten new seeds; BGE and SPECTER2 embeddings) are nested into the five topics by mapping each of their topics to the final topic with which it shares most documents.")
-code(body("s07_validation.py"))
+md("## 11. Validation of the five-topic solution\nRefitted runs (ten new seeds; BGE and SPECTER2 embeddings) are nested into the five topics by mapping each of their topics to the final topic with which it shares most documents.")
+code('os.environ["BT_LEVEL"] = "k5"\n' + body("s07_validation.py").replace('if os.environ.get("BT_LEVEL") == "full":\n    from labels_k9 import SHORT\nelse:\n    from labels import SHORT\n', ""))
 nb.cells = C
 nb.metadata["kernelspec"] = {"name": "python3", "display_name": "Python 3", "language": "python"}
-nbf.write(nb, "/mnt/project-files/topic-modeling/bertopic/bertopic_dev_res_180.ipynb")
+nbf.write(nb, "/mnt/project-files/topic-modeling/bertopic/bertopic_dev_res_179.ipynb")

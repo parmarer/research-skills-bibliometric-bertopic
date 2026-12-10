@@ -1,0 +1,24 @@
+{
+  "config": {
+    "n_neighbors": 15,
+    "min_cluster_size": 6,
+    "min_samples": 2
+  },
+  "seed": 5,
+  "mean_ari_by_seed": {
+    "0": 0.6321,
+    "1": 0.5785,
+    "2": 0.5512,
+    "3": 0.5549,
+    "4": 0.5891,
+    "5": 0.6365,
+    "6": 0.5036,
+    "7": 0.5875,
+    "8": 0.5186,
+    "9": 0.6296
+  },
+  "outliers_raw": 10,
+  "outliers_reduced": 0,
+  "threshold": 0.4,
+  "vocabulary_size": 2542
+}

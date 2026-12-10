@@ -1,0 +1,848 @@
+stop_word,source,lemma_in_confirmed_list,group
+a,scikit-learn English stop words,,
+about,scikit-learn English stop words,,
+above,scikit-learn English stop words,,
+across,scikit-learn English stop words,,
+after,scikit-learn English stop words,,
+afterwards,scikit-learn English stop words,,
+again,scikit-learn English stop words,,
+against,scikit-learn English stop words,,
+aim,custom,aim,C. Academic and abstract boilerplate
+aimd,custom,aim,C. Academic and abstract boilerplate
+aimed,custom,aim,C. Academic and abstract boilerplate
+aimes,custom,aim,C. Academic and abstract boilerplate
+aiming,custom,aim,C. Academic and abstract boilerplate
+aims,custom,aim,C. Academic and abstract boilerplate
+all,scikit-learn English stop words,,
+almost,scikit-learn English stop words,,
+alone,scikit-learn English stop words,,
+along,scikit-learn English stop words,,
+already,scikit-learn English stop words,,
+also,custom,also,C. Academic and abstract boilerplate
+alsod,custom,also,C. Academic and abstract boilerplate
+alsoed,custom,also,C. Academic and abstract boilerplate
+alsoes,custom,also,C. Academic and abstract boilerplate
+alsoing,custom,also,C. Academic and abstract boilerplate
+alsos,custom,also,C. Academic and abstract boilerplate
+although,scikit-learn English stop words,,
+always,scikit-learn English stop words,,
+am,scikit-learn English stop words,,
+among,scikit-learn English stop words,,
+amongst,scikit-learn English stop words,,
+amoungst,scikit-learn English stop words,,
+amount,scikit-learn English stop words,,
+an,scikit-learn English stop words,,
+analyses,custom,analysis,C. Academic and abstract boilerplate
+analysis,custom,analysis,C. Academic and abstract boilerplate
+analysisd,custom,analysis,C. Academic and abstract boilerplate
+analysised,custom,analysis,C. Academic and abstract boilerplate
+analysises,custom,analysis,C. Academic and abstract boilerplate
+analysising,custom,analysis,C. Academic and abstract boilerplate
+analysiss,custom,analysis,C. Academic and abstract boilerplate
+and,scikit-learn English stop words,,
+another,scikit-learn English stop words,,
+any,scikit-learn English stop words,,
+anyhow,scikit-learn English stop words,,
+anyone,scikit-learn English stop words,,
+anything,scikit-learn English stop words,,
+anyway,scikit-learn English stop words,,
+anywhere,scikit-learn English stop words,,
+applied,custom,apply,C. Academic and abstract boilerplate
+applies,custom,apply,C. Academic and abstract boilerplate
+apply,custom,apply,C. Academic and abstract boilerplate
+applyd,custom,apply,C. Academic and abstract boilerplate
+applyed,custom,apply,C. Academic and abstract boilerplate
+applyes,custom,apply,C. Academic and abstract boilerplate
+applying,custom,apply,C. Academic and abstract boilerplate
+applys,custom,apply,C. Academic and abstract boilerplate
+approach,custom,approach,C. Academic and abstract boilerplate
+approachd,custom,approach,C. Academic and abstract boilerplate
+approached,custom,approach,C. Academic and abstract boilerplate
+approaches,custom,approach,C. Academic and abstract boilerplate
+approaching,custom,approach,C. Academic and abstract boilerplate
+approachs,custom,approach,C. Academic and abstract boilerplate
+are,scikit-learn English stop words,,
+around,scikit-learn English stop words,,
+article,custom,article,C. Academic and abstract boilerplate
+articled,custom,article,C. Academic and abstract boilerplate
+articleed,custom,article,C. Academic and abstract boilerplate
+articlees,custom,article,C. Academic and abstract boilerplate
+articleing,custom,article,C. Academic and abstract boilerplate
+articles,custom,article,C. Academic and abstract boilerplate
+articling,custom,article,C. Academic and abstract boilerplate
+as,scikit-learn English stop words,,
+at,scikit-learn English stop words,,
+author,custom,author,B. Scopus copyright and publisher text
+authord,custom,author,B. Scopus copyright and publisher text
+authored,custom,author,B. Scopus copyright and publisher text
+authores,custom,author,B. Scopus copyright and publisher text
+authoring,custom,author,B. Scopus copyright and publisher text
+authors,custom,author,B. Scopus copyright and publisher text
+back,scikit-learn English stop words,,
+base,custom,base,C. Academic and abstract boilerplate
+based,custom,base,C. Academic and abstract boilerplate
+baseed,custom,base,C. Academic and abstract boilerplate
+basees,custom,base,C. Academic and abstract boilerplate
+baseing,custom,base,C. Academic and abstract boilerplate
+bases,custom,base,C. Academic and abstract boilerplate
+basing,custom,base,C. Academic and abstract boilerplate
+be,scikit-learn English stop words,,
+became,scikit-learn English stop words,,
+because,scikit-learn English stop words,,
+become,scikit-learn English stop words,,
+becomes,scikit-learn English stop words,,
+becoming,scikit-learn English stop words,,
+been,scikit-learn English stop words,,
+before,scikit-learn English stop words,,
+beforehand,scikit-learn English stop words,,
+behind,scikit-learn English stop words,,
+being,scikit-learn English stop words,,
+below,scikit-learn English stop words,,
+beside,scikit-learn English stop words,,
+besides,scikit-learn English stop words,,
+between,scikit-learn English stop words,,
+beyond,scikit-learn English stop words,,
+bill,scikit-learn English stop words,,
+both,scikit-learn English stop words,,
+bottom,scikit-learn English stop words,,
+but,scikit-learn English stop words,,
+by,scikit-learn English stop words,,
+call,scikit-learn English stop words,,
+can,scikit-learn English stop words,,
+cannot,scikit-learn English stop words,,
+cant,scikit-learn English stop words,,
+co,scikit-learn English stop words,,
+collect,custom,collect,C. Academic and abstract boilerplate
+collectd,custom,collect,C. Academic and abstract boilerplate
+collected,custom,collect,C. Academic and abstract boilerplate
+collectes,custom,collect,C. Academic and abstract boilerplate
+collecting,custom,collect,C. Academic and abstract boilerplate
+collects,custom,collect,C. Academic and abstract boilerplate
+con,scikit-learn English stop words,,
+conclusion,custom,conclusion,C. Academic and abstract boilerplate
+conclusiond,custom,conclusion,C. Academic and abstract boilerplate
+conclusioned,custom,conclusion,C. Academic and abstract boilerplate
+conclusiones,custom,conclusion,C. Academic and abstract boilerplate
+conclusioning,custom,conclusion,C. Academic and abstract boilerplate
+conclusions,custom,conclusion,C. Academic and abstract boilerplate
+conduct,custom,conduct,C. Academic and abstract boilerplate
+conductd,custom,conduct,C. Academic and abstract boilerplate
+conducted,custom,conduct,C. Academic and abstract boilerplate
+conductes,custom,conduct,C. Academic and abstract boilerplate
+conducting,custom,conduct,C. Academic and abstract boilerplate
+conducts,custom,conduct,C. Academic and abstract boilerplate
+contribute,custom,contribute,C. Academic and abstract boilerplate
+contributed,custom,contribute,C. Academic and abstract boilerplate
+contributeed,custom,contribute,C. Academic and abstract boilerplate
+contributees,custom,contribute,C. Academic and abstract boilerplate
+contributeing,custom,contribute,C. Academic and abstract boilerplate
+contributes,custom,contribute,C. Academic and abstract boilerplate
+contributing,custom,contribute,C. Academic and abstract boilerplate
+copyright,custom,copyright,B. Scopus copyright and publisher text
+copyrightd,custom,copyright,B. Scopus copyright and publisher text
+copyrighted,custom,copyright,B. Scopus copyright and publisher text
+copyrightes,custom,copyright,B. Scopus copyright and publisher text
+copyrighting,custom,copyright,B. Scopus copyright and publisher text
+copyrights,custom,copyright,B. Scopus copyright and publisher text
+could,scikit-learn English stop words,,
+couldnt,scikit-learn English stop words,,
+cry,scikit-learn English stop words,,
+data,custom,data,C. Academic and abstract boilerplate
+datad,custom,data,C. Academic and abstract boilerplate
+dataed,custom,data,C. Academic and abstract boilerplate
+dataes,custom,data,C. Academic and abstract boilerplate
+dataing,custom,data,C. Academic and abstract boilerplate
+datas,custom,data,C. Academic and abstract boilerplate
+datum,custom,datum,C. Academic and abstract boilerplate
+datumd,custom,datum,C. Academic and abstract boilerplate
+datumed,custom,datum,C. Academic and abstract boilerplate
+datumes,custom,datum,C. Academic and abstract boilerplate
+datuming,custom,datum,C. Academic and abstract boilerplate
+datums,custom,datum,C. Academic and abstract boilerplate
+de,scikit-learn English stop words,,
+describe,scikit-learn English stop words,,
+design,custom,design,C. Academic and abstract boilerplate
+designd,custom,design,C. Academic and abstract boilerplate
+designed,custom,design,C. Academic and abstract boilerplate
+designes,custom,design,C. Academic and abstract boilerplate
+designing,custom,design,C. Academic and abstract boilerplate
+designs,custom,design,C. Academic and abstract boilerplate
+detail,scikit-learn English stop words,,
+develop,custom,develop,D. Search terms present in almost every record
+developd,custom,develop,D. Search terms present in almost every record
+developed,custom,develop,D. Search terms present in almost every record
+developes,custom,develop,D. Search terms present in almost every record
+developing,custom,develop,D. Search terms present in almost every record
+developingd,custom,developing,D. Search terms present in almost every record
+developinged,custom,developing,D. Search terms present in almost every record
+developinges,custom,developing,D. Search terms present in almost every record
+developinging,custom,developing,D. Search terms present in almost every record
+developings,custom,developing,D. Search terms present in almost every record
+development,custom,development,D. Search terms present in almost every record
+developmentd,custom,development,D. Search terms present in almost every record
+developmented,custom,development,D. Search terms present in almost every record
+developmentes,custom,development,D. Search terms present in almost every record
+developmenting,custom,development,D. Search terms present in almost every record
+developments,custom,development,D. Search terms present in almost every record
+develops,custom,develop,D. Search terms present in almost every record
+different,custom,different,C. Academic and abstract boilerplate
+differentd,custom,different,C. Academic and abstract boilerplate
+differented,custom,different,C. Academic and abstract boilerplate
+differentes,custom,different,C. Academic and abstract boilerplate
+differenting,custom,different,C. Academic and abstract boilerplate
+differents,custom,different,C. Academic and abstract boilerplate
+discuss,custom,discuss,C. Academic and abstract boilerplate
+discussd,custom,discuss,C. Academic and abstract boilerplate
+discussed,custom,discuss,C. Academic and abstract boilerplate
+discusses,custom,discuss,C. Academic and abstract boilerplate
+discussing,custom,discuss,C. Academic and abstract boilerplate
+discusss,custom,discuss,C. Academic and abstract boilerplate
+do,scikit-learn English stop words,,
+done,scikit-learn English stop words,,
+down,scikit-learn English stop words,,
+draw,custom,draw,C. Academic and abstract boilerplate
+drawd,custom,draw,C. Academic and abstract boilerplate
+drawed,custom,draw,C. Academic and abstract boilerplate
+drawes,custom,draw,C. Academic and abstract boilerplate
+drawing,custom,draw,C. Academic and abstract boilerplate
+drawn,custom,,Irregular inflection of confirmed list
+draws,custom,draw,C. Academic and abstract boilerplate
+drew,custom,,Irregular inflection of confirmed list
+due,scikit-learn English stop words,,
+during,scikit-learn English stop words,,
+each,scikit-learn English stop words,,
+education,custom,education,D. Search terms present in almost every record
+educationd,custom,education,D. Search terms present in almost every record
+educationed,custom,education,D. Search terms present in almost every record
+educationes,custom,education,D. Search terms present in almost every record
+educationing,custom,education,D. Search terms present in almost every record
+educations,custom,education,D. Search terms present in almost every record
+educator,custom,educator,D. Search terms present in almost every record
+educatord,custom,educator,D. Search terms present in almost every record
+educatored,custom,educator,D. Search terms present in almost every record
+educatores,custom,educator,D. Search terms present in almost every record
+educatoring,custom,educator,D. Search terms present in almost every record
+educators,custom,educator,D. Search terms present in almost every record
+eg,scikit-learn English stop words,,
+eight,scikit-learn English stop words,,
+either,scikit-learn English stop words,,
+eleven,scikit-learn English stop words,,
+else,scikit-learn English stop words,,
+elsevier,custom,elsevier,B. Scopus copyright and publisher text
+elsevierd,custom,elsevier,B. Scopus copyright and publisher text
+elseviered,custom,elsevier,B. Scopus copyright and publisher text
+elsevieres,custom,elsevier,B. Scopus copyright and publisher text
+elseviering,custom,elsevier,B. Scopus copyright and publisher text
+elseviers,custom,elsevier,B. Scopus copyright and publisher text
+elsewhere,scikit-learn English stop words,,
+emerald,custom,emerald,B. Scopus copyright and publisher text
+emeraldd,custom,emerald,B. Scopus copyright and publisher text
+emeralded,custom,emerald,B. Scopus copyright and publisher text
+emeraldes,custom,emerald,B. Scopus copyright and publisher text
+emeralding,custom,emerald,B. Scopus copyright and publisher text
+emeralds,custom,emerald,B. Scopus copyright and publisher text
+emploied,custom,employ,C. Academic and abstract boilerplate
+emploies,custom,employ,C. Academic and abstract boilerplate
+employ,custom,employ,C. Academic and abstract boilerplate
+employd,custom,employ,C. Academic and abstract boilerplate
+employed,custom,employ,C. Academic and abstract boilerplate
+employes,custom,employ,C. Academic and abstract boilerplate
+employing,custom,employ,C. Academic and abstract boilerplate
+employs,custom,employ,C. Academic and abstract boilerplate
+empty,scikit-learn English stop words,,
+enough,scikit-learn English stop words,,
+etc,scikit-learn English stop words,,
+even,scikit-learn English stop words,,
+ever,scikit-learn English stop words,,
+every,scikit-learn English stop words,,
+everyone,scikit-learn English stop words,,
+everything,scikit-learn English stop words,,
+everywhere,scikit-learn English stop words,,
+examine,custom,examine,C. Academic and abstract boilerplate
+examined,custom,examine,C. Academic and abstract boilerplate
+examineed,custom,examine,C. Academic and abstract boilerplate
+examinees,custom,examine,C. Academic and abstract boilerplate
+examineing,custom,examine,C. Academic and abstract boilerplate
+examines,custom,examine,C. Academic and abstract boilerplate
+examining,custom,examine,C. Academic and abstract boilerplate
+except,scikit-learn English stop words,,
+exclusive,custom,exclusive,B. Scopus copyright and publisher text
+exclusived,custom,exclusive,B. Scopus copyright and publisher text
+exclusiveed,custom,exclusive,B. Scopus copyright and publisher text
+exclusivees,custom,exclusive,B. Scopus copyright and publisher text
+exclusiveing,custom,exclusive,B. Scopus copyright and publisher text
+exclusives,custom,exclusive,B. Scopus copyright and publisher text
+exclusiving,custom,exclusive,B. Scopus copyright and publisher text
+explore,custom,explore,C. Academic and abstract boilerplate
+explored,custom,explore,C. Academic and abstract boilerplate
+exploreed,custom,explore,C. Academic and abstract boilerplate
+explorees,custom,explore,C. Academic and abstract boilerplate
+exploreing,custom,explore,C. Academic and abstract boilerplate
+explores,custom,explore,C. Academic and abstract boilerplate
+exploring,custom,explore,C. Academic and abstract boilerplate
+few,scikit-learn English stop words,,
+fifteen,scikit-learn English stop words,,
+fifty,scikit-learn English stop words,,
+fill,scikit-learn English stop words,,
+find,scikit-learn English stop words,,
+finding,custom,finding,C. Academic and abstract boilerplate
+findingd,custom,finding,C. Academic and abstract boilerplate
+findinged,custom,finding,C. Academic and abstract boilerplate
+findinges,custom,finding,C. Academic and abstract boilerplate
+findinging,custom,finding,C. Academic and abstract boilerplate
+findings,custom,finding,C. Academic and abstract boilerplate
+fire,scikit-learn English stop words,,
+first,scikit-learn English stop words,,
+five,scikit-learn English stop words,,
+for,scikit-learn English stop words,,
+former,scikit-learn English stop words,,
+formerly,scikit-learn English stop words,,
+forty,scikit-learn English stop words,,
+found,scikit-learn English stop words,,
+four,scikit-learn English stop words,,
+frances,custom,francis,B. Scopus copyright and publisher text
+francis,custom,francis,B. Scopus copyright and publisher text
+francisd,custom,francis,B. Scopus copyright and publisher text
+francised,custom,francis,B. Scopus copyright and publisher text
+francises,custom,francis,B. Scopus copyright and publisher text
+francising,custom,francis,B. Scopus copyright and publisher text
+franciss,custom,francis,B. Scopus copyright and publisher text
+from,scikit-learn English stop words,,
+front,scikit-learn English stop words,,
+full,scikit-learn English stop words,,
+further,scikit-learn English stop words,,
+get,scikit-learn English stop words,,
+give,scikit-learn English stop words,,
+go,scikit-learn English stop words,,
+had,scikit-learn English stop words,,
+has,scikit-learn English stop words,,
+hasnt,scikit-learn English stop words,,
+have,scikit-learn English stop words,,
+he,scikit-learn English stop words,,
+hence,scikit-learn English stop words,,
+her,scikit-learn English stop words,,
+here,scikit-learn English stop words,,
+hereafter,scikit-learn English stop words,,
+hereby,scikit-learn English stop words,,
+herein,scikit-learn English stop words,,
+hereupon,scikit-learn English stop words,,
+hers,scikit-learn English stop words,,
+herself,scikit-learn English stop words,,
+highlight,custom,highlight,C. Academic and abstract boilerplate
+highlightd,custom,highlight,C. Academic and abstract boilerplate
+highlighted,custom,highlight,C. Academic and abstract boilerplate
+highlightes,custom,highlight,C. Academic and abstract boilerplate
+highlighting,custom,highlight,C. Academic and abstract boilerplate
+highlights,custom,highlight,C. Academic and abstract boilerplate
+him,scikit-learn English stop words,,
+himself,scikit-learn English stop words,,
+his,scikit-learn English stop words,,
+how,scikit-learn English stop words,,
+however,custom,however,C. Academic and abstract boilerplate
+howeverd,custom,however,C. Academic and abstract boilerplate
+howevered,custom,however,C. Academic and abstract boilerplate
+howeveres,custom,however,C. Academic and abstract boilerplate
+howevering,custom,however,C. Academic and abstract boilerplate
+howevers,custom,however,C. Academic and abstract boilerplate
+hundred,scikit-learn English stop words,,
+i,scikit-learn English stop words,,
+identified,custom,identify,C. Academic and abstract boilerplate
+identifies,custom,identify,C. Academic and abstract boilerplate
+identify,custom,identify,C. Academic and abstract boilerplate
+identifyd,custom,identify,C. Academic and abstract boilerplate
+identifyed,custom,identify,C. Academic and abstract boilerplate
+identifyes,custom,identify,C. Academic and abstract boilerplate
+identifying,custom,identify,C. Academic and abstract boilerplate
+identifys,custom,identify,C. Academic and abstract boilerplate
+ie,scikit-learn English stop words,,
+if,scikit-learn English stop words,,
+implication,custom,implication,C. Academic and abstract boilerplate
+implicationd,custom,implication,C. Academic and abstract boilerplate
+implicationed,custom,implication,C. Academic and abstract boilerplate
+implicationes,custom,implication,C. Academic and abstract boilerplate
+implicationing,custom,implication,C. Academic and abstract boilerplate
+implications,custom,implication,C. Academic and abstract boilerplate
+in,scikit-learn English stop words,,
+inc,custom,inc,B. Scopus copyright and publisher text
+incd,custom,inc,B. Scopus copyright and publisher text
+inced,custom,inc,B. Scopus copyright and publisher text
+inces,custom,inc,B. Scopus copyright and publisher text
+incing,custom,inc,B. Scopus copyright and publisher text
+include,custom,include,C. Academic and abstract boilerplate
+included,custom,include,C. Academic and abstract boilerplate
+includeed,custom,include,C. Academic and abstract boilerplate
+includees,custom,include,C. Academic and abstract boilerplate
+includeing,custom,include,C. Academic and abstract boilerplate
+includes,custom,include,C. Academic and abstract boilerplate
+including,custom,include,C. Academic and abstract boilerplate
+incs,custom,inc,B. Scopus copyright and publisher text
+indeed,scikit-learn English stop words,,
+indicate,custom,indicate,C. Academic and abstract boilerplate
+indicated,custom,indicate,C. Academic and abstract boilerplate
+indicateed,custom,indicate,C. Academic and abstract boilerplate
+indicatees,custom,indicate,C. Academic and abstract boilerplate
+indicateing,custom,indicate,C. Academic and abstract boilerplate
+indicates,custom,indicate,C. Academic and abstract boilerplate
+indicating,custom,indicate,C. Academic and abstract boilerplate
+informa,custom,informa,B. Scopus copyright and publisher text
+informad,custom,informa,B. Scopus copyright and publisher text
+informaed,custom,informa,B. Scopus copyright and publisher text
+informaes,custom,informa,B. Scopus copyright and publisher text
+informaing,custom,informa,B. Scopus copyright and publisher text
+informas,custom,informa,B. Scopus copyright and publisher text
+interest,scikit-learn English stop words,,
+into,scikit-learn English stop words,,
+investigate,custom,investigate,C. Academic and abstract boilerplate
+investigated,custom,investigate,C. Academic and abstract boilerplate
+investigateed,custom,investigate,C. Academic and abstract boilerplate
+investigatees,custom,investigate,C. Academic and abstract boilerplate
+investigateing,custom,investigate,C. Academic and abstract boilerplate
+investigates,custom,investigate,C. Academic and abstract boilerplate
+investigating,custom,investigate,C. Academic and abstract boilerplate
+involve,custom,involve,C. Academic and abstract boilerplate
+involved,custom,involve,C. Academic and abstract boilerplate
+involveed,custom,involve,C. Academic and abstract boilerplate
+involvees,custom,involve,C. Academic and abstract boilerplate
+involveing,custom,involve,C. Academic and abstract boilerplate
+involves,custom,involve,C. Academic and abstract boilerplate
+involving,custom,involve,C. Academic and abstract boilerplate
+is,scikit-learn English stop words,,
+it,scikit-learn English stop words,,
+its,scikit-learn English stop words,,
+itself,scikit-learn English stop words,,
+keep,scikit-learn English stop words,,
+keied,custom,key,C. Academic and abstract boilerplate
+keies,custom,key,C. Academic and abstract boilerplate
+key,custom,key,C. Academic and abstract boilerplate
+keyd,custom,key,C. Academic and abstract boilerplate
+keyed,custom,key,C. Academic and abstract boilerplate
+keyes,custom,key,C. Academic and abstract boilerplate
+keying,custom,key,C. Academic and abstract boilerplate
+keys,custom,key,C. Academic and abstract boilerplate
+keywords,custom,,Document label
+last,scikit-learn English stop words,,
+latter,scikit-learn English stop words,,
+latterly,scikit-learn English stop words,,
+least,scikit-learn English stop words,,
+less,scikit-learn English stop words,,
+licence,custom,licence,B. Scopus copyright and publisher text
+licenced,custom,licence,B. Scopus copyright and publisher text
+licenceed,custom,licence,B. Scopus copyright and publisher text
+licencees,custom,licence,B. Scopus copyright and publisher text
+licenceing,custom,licence,B. Scopus copyright and publisher text
+licences,custom,licence,B. Scopus copyright and publisher text
+licencing,custom,licence,B. Scopus copyright and publisher text
+license,custom,license,B. Scopus copyright and publisher text
+licensed,custom,license,B. Scopus copyright and publisher text
+licensee,custom,licensee,B. Scopus copyright and publisher text
+licenseed,custom,license,B. Scopus copyright and publisher text
+licenseeed,custom,licensee,B. Scopus copyright and publisher text
+licenseees,custom,licensee,B. Scopus copyright and publisher text
+licenseeing,custom,licensee,B. Scopus copyright and publisher text
+licensees,custom,license,B. Scopus copyright and publisher text
+licenseing,custom,license,B. Scopus copyright and publisher text
+licenses,custom,license,B. Scopus copyright and publisher text
+licensing,custom,license,B. Scopus copyright and publisher text
+limited,custom,limited,B. Scopus copyright and publisher text
+limitedd,custom,limited,B. Scopus copyright and publisher text
+limiteded,custom,limited,B. Scopus copyright and publisher text
+limitedes,custom,limited,B. Scopus copyright and publisher text
+limiteding,custom,limited,B. Scopus copyright and publisher text
+limiteds,custom,limited,B. Scopus copyright and publisher text
+ltd,custom,ltd,B. Scopus copyright and publisher text
+ltdd,custom,ltd,B. Scopus copyright and publisher text
+ltded,custom,ltd,B. Scopus copyright and publisher text
+ltdes,custom,ltd,B. Scopus copyright and publisher text
+ltding,custom,ltd,B. Scopus copyright and publisher text
+ltds,custom,ltd,B. Scopus copyright and publisher text
+made,custom,,Irregular inflection of confirmed list
+make,custom,make,C. Academic and abstract boilerplate
+maked,custom,make,C. Academic and abstract boilerplate
+makeed,custom,make,C. Academic and abstract boilerplate
+makees,custom,make,C. Academic and abstract boilerplate
+makeing,custom,make,C. Academic and abstract boilerplate
+makes,custom,make,C. Academic and abstract boilerplate
+making,custom,make,C. Academic and abstract boilerplate
+many,scikit-learn English stop words,,
+may,scikit-learn English stop words,,
+me,scikit-learn English stop words,,
+meanwhile,scikit-learn English stop words,,
+method,custom,method,C. Academic and abstract boilerplate
+methodd,custom,method,C. Academic and abstract boilerplate
+methoded,custom,method,C. Academic and abstract boilerplate
+methodes,custom,method,C. Academic and abstract boilerplate
+methoding,custom,method,C. Academic and abstract boilerplate
+methodologied,custom,methodology,C. Academic and abstract boilerplate
+methodologies,custom,methodology,C. Academic and abstract boilerplate
+methodology,custom,methodology,C. Academic and abstract boilerplate
+methodologyd,custom,methodology,C. Academic and abstract boilerplate
+methodologyed,custom,methodology,C. Academic and abstract boilerplate
+methodologyes,custom,methodology,C. Academic and abstract boilerplate
+methodologying,custom,methodology,C. Academic and abstract boilerplate
+methodologys,custom,methodology,C. Academic and abstract boilerplate
+methods,custom,method,C. Academic and abstract boilerplate
+might,scikit-learn English stop words,,
+mill,scikit-learn English stop words,,
+mine,scikit-learn English stop words,,
+more,scikit-learn English stop words,,
+moreover,scikit-learn English stop words,,
+most,scikit-learn English stop words,,
+mostly,scikit-learn English stop words,,
+move,scikit-learn English stop words,,
+much,scikit-learn English stop words,,
+must,scikit-learn English stop words,,
+my,scikit-learn English stop words,,
+myself,scikit-learn English stop words,,
+name,scikit-learn English stop words,,
+namely,scikit-learn English stop words,,
+neither,scikit-learn English stop words,,
+never,scikit-learn English stop words,,
+nevertheless,scikit-learn English stop words,,
+new,custom,new,C. Academic and abstract boilerplate
+newd,custom,new,C. Academic and abstract boilerplate
+newed,custom,new,C. Academic and abstract boilerplate
+newes,custom,new,C. Academic and abstract boilerplate
+newing,custom,new,C. Academic and abstract boilerplate
+news,custom,new,C. Academic and abstract boilerplate
+next,scikit-learn English stop words,,
+nine,scikit-learn English stop words,,
+no,scikit-learn English stop words,,
+nobody,scikit-learn English stop words,,
+none,scikit-learn English stop words,,
+noone,scikit-learn English stop words,,
+nor,scikit-learn English stop words,,
+not,scikit-learn English stop words,,
+nothing,scikit-learn English stop words,,
+now,scikit-learn English stop words,,
+nowhere,scikit-learn English stop words,,
+objective,custom,objective,C. Academic and abstract boilerplate
+objectived,custom,objective,C. Academic and abstract boilerplate
+objectiveed,custom,objective,C. Academic and abstract boilerplate
+objectivees,custom,objective,C. Academic and abstract boilerplate
+objectiveing,custom,objective,C. Academic and abstract boilerplate
+objectives,custom,objective,C. Academic and abstract boilerplate
+objectiving,custom,objective,C. Academic and abstract boilerplate
+of,scikit-learn English stop words,,
+off,scikit-learn English stop words,,
+offer,custom,offer,C. Academic and abstract boilerplate
+offerd,custom,offer,C. Academic and abstract boilerplate
+offered,custom,offer,C. Academic and abstract boilerplate
+offeres,custom,offer,C. Academic and abstract boilerplate
+offering,custom,offer,C. Academic and abstract boilerplate
+offers,custom,offer,C. Academic and abstract boilerplate
+often,scikit-learn English stop words,,
+on,scikit-learn English stop words,,
+once,scikit-learn English stop words,,
+one,scikit-learn English stop words,,
+only,scikit-learn English stop words,,
+onto,scikit-learn English stop words,,
+or,scikit-learn English stop words,,
+other,scikit-learn English stop words,,
+others,scikit-learn English stop words,,
+otherwise,scikit-learn English stop words,,
+our,scikit-learn English stop words,,
+ours,scikit-learn English stop words,,
+ourselves,scikit-learn English stop words,,
+out,scikit-learn English stop words,,
+over,scikit-learn English stop words,,
+own,scikit-learn English stop words,,
+paper,custom,paper,C. Academic and abstract boilerplate
+paperd,custom,paper,C. Academic and abstract boilerplate
+papered,custom,paper,C. Academic and abstract boilerplate
+paperes,custom,paper,C. Academic and abstract boilerplate
+papering,custom,paper,C. Academic and abstract boilerplate
+papers,custom,paper,C. Academic and abstract boilerplate
+part,scikit-learn English stop words,,
+participant,custom,participant,C. Academic and abstract boilerplate
+participantd,custom,participant,C. Academic and abstract boilerplate
+participanted,custom,participant,C. Academic and abstract boilerplate
+participantes,custom,participant,C. Academic and abstract boilerplate
+participanting,custom,participant,C. Academic and abstract boilerplate
+participants,custom,participant,C. Academic and abstract boilerplate
+per,scikit-learn English stop words,,
+perhaps,scikit-learn English stop words,,
+please,scikit-learn English stop words,,
+present,custom,present,C. Academic and abstract boilerplate
+presentd,custom,present,C. Academic and abstract boilerplate
+presented,custom,present,C. Academic and abstract boilerplate
+presentes,custom,present,C. Academic and abstract boilerplate
+presenting,custom,present,C. Academic and abstract boilerplate
+presents,custom,present,C. Academic and abstract boilerplate
+provide,custom,provide,C. Academic and abstract boilerplate
+provided,custom,provide,C. Academic and abstract boilerplate
+provideed,custom,provide,C. Academic and abstract boilerplate
+providees,custom,provide,C. Academic and abstract boilerplate
+provideing,custom,provide,C. Academic and abstract boilerplate
+provides,custom,provide,C. Academic and abstract boilerplate
+providing,custom,provide,C. Academic and abstract boilerplate
+publish,custom,publish,B. Scopus copyright and publisher text
+publishd,custom,publish,B. Scopus copyright and publisher text
+published,custom,publish,B. Scopus copyright and publisher text
+publishes,custom,publish,B. Scopus copyright and publisher text
+publishing,custom,publish,B. Scopus copyright and publisher text
+publishingd,custom,publishing,B. Scopus copyright and publisher text
+publishinged,custom,publishing,B. Scopus copyright and publisher text
+publishinges,custom,publishing,B. Scopus copyright and publisher text
+publishinging,custom,publishing,B. Scopus copyright and publisher text
+publishings,custom,publishing,B. Scopus copyright and publisher text
+publishs,custom,publish,B. Scopus copyright and publisher text
+purpose,custom,purpose,C. Academic and abstract boilerplate
+purposed,custom,purpose,C. Academic and abstract boilerplate
+purposeed,custom,purpose,C. Academic and abstract boilerplate
+purposees,custom,purpose,C. Academic and abstract boilerplate
+purposeing,custom,purpose,C. Academic and abstract boilerplate
+purposes,custom,purpose,C. Academic and abstract boilerplate
+purposing,custom,purpose,C. Academic and abstract boilerplate
+put,scikit-learn English stop words,,
+rather,scikit-learn English stop words,,
+re,scikit-learn English stop words,,
+report,custom,report,C. Academic and abstract boilerplate
+reportd,custom,report,C. Academic and abstract boilerplate
+reported,custom,report,C. Academic and abstract boilerplate
+reportes,custom,report,C. Academic and abstract boilerplate
+reporting,custom,report,C. Academic and abstract boilerplate
+reports,custom,report,C. Academic and abstract boilerplate
+research,custom,research,D. Search terms present in almost every record
+researchd,custom,research,D. Search terms present in almost every record
+researched,custom,research,D. Search terms present in almost every record
+researcher,custom,researcher,D. Search terms present in almost every record
+researcherd,custom,researcher,D. Search terms present in almost every record
+researchered,custom,researcher,D. Search terms present in almost every record
+researcheres,custom,researcher,D. Search terms present in almost every record
+researchering,custom,researcher,D. Search terms present in almost every record
+researchers,custom,researcher,D. Search terms present in almost every record
+researches,custom,research,D. Search terms present in almost every record
+researching,custom,research,D. Search terms present in almost every record
+researchs,custom,research,D. Search terms present in almost every record
+reserve,custom,reserve,B. Scopus copyright and publisher text
+reserved,custom,reserve,B. Scopus copyright and publisher text
+reserveed,custom,reserve,B. Scopus copyright and publisher text
+reservees,custom,reserve,B. Scopus copyright and publisher text
+reserveing,custom,reserve,B. Scopus copyright and publisher text
+reserves,custom,reserve,B. Scopus copyright and publisher text
+reserving,custom,reserve,B. Scopus copyright and publisher text
+result,custom,result,C. Academic and abstract boilerplate
+resultd,custom,result,C. Academic and abstract boilerplate
+resulted,custom,result,C. Academic and abstract boilerplate
+resultes,custom,result,C. Academic and abstract boilerplate
+resulting,custom,result,C. Academic and abstract boilerplate
+results,custom,result,C. Academic and abstract boilerplate
+reveal,custom,reveal,C. Academic and abstract boilerplate
+reveald,custom,reveal,C. Academic and abstract boilerplate
+revealed,custom,reveal,C. Academic and abstract boilerplate
+reveales,custom,reveal,C. Academic and abstract boilerplate
+revealing,custom,reveal,C. Academic and abstract boilerplate
+reveals,custom,reveal,C. Academic and abstract boilerplate
+right,custom,right,B. Scopus copyright and publisher text
+rightd,custom,right,B. Scopus copyright and publisher text
+righted,custom,right,B. Scopus copyright and publisher text
+rightes,custom,right,B. Scopus copyright and publisher text
+righting,custom,right,B. Scopus copyright and publisher text
+rights,custom,right,B. Scopus copyright and publisher text
+sage,custom,sage,B. Scopus copyright and publisher text
+saged,custom,sage,B. Scopus copyright and publisher text
+sageed,custom,sage,B. Scopus copyright and publisher text
+sagees,custom,sage,B. Scopus copyright and publisher text
+sageing,custom,sage,B. Scopus copyright and publisher text
+sages,custom,sage,B. Scopus copyright and publisher text
+saging,custom,sage,B. Scopus copyright and publisher text
+same,scikit-learn English stop words,,
+sample,custom,sample,C. Academic and abstract boilerplate
+sampled,custom,sample,C. Academic and abstract boilerplate
+sampleed,custom,sample,C. Academic and abstract boilerplate
+samplees,custom,sample,C. Academic and abstract boilerplate
+sampleing,custom,sample,C. Academic and abstract boilerplate
+samples,custom,sample,C. Academic and abstract boilerplate
+sampling,custom,sample,C. Academic and abstract boilerplate
+see,scikit-learn English stop words,,
+seem,scikit-learn English stop words,,
+seemed,scikit-learn English stop words,,
+seeming,scikit-learn English stop words,,
+seems,scikit-learn English stop words,,
+serious,scikit-learn English stop words,,
+several,scikit-learn English stop words,,
+she,scikit-learn English stop words,,
+should,scikit-learn English stop words,,
+show,custom,show,C. Academic and abstract boilerplate
+showd,custom,show,C. Academic and abstract boilerplate
+showed,custom,show,C. Academic and abstract boilerplate
+showes,custom,show,C. Academic and abstract boilerplate
+showing,custom,show,C. Academic and abstract boilerplate
+shown,custom,,Irregular inflection of confirmed list
+shows,custom,show,C. Academic and abstract boilerplate
+side,scikit-learn English stop words,,
+significant,custom,significant,C. Academic and abstract boilerplate
+significantd,custom,significant,C. Academic and abstract boilerplate
+significanted,custom,significant,C. Academic and abstract boilerplate
+significantes,custom,significant,C. Academic and abstract boilerplate
+significanting,custom,significant,C. Academic and abstract boilerplate
+significants,custom,significant,C. Academic and abstract boilerplate
+since,scikit-learn English stop words,,
+sincere,scikit-learn English stop words,,
+six,scikit-learn English stop words,,
+sixty,scikit-learn English stop words,,
+so,scikit-learn English stop words,,
+some,scikit-learn English stop words,,
+somehow,scikit-learn English stop words,,
+someone,scikit-learn English stop words,,
+something,scikit-learn English stop words,,
+sometime,scikit-learn English stop words,,
+sometimes,scikit-learn English stop words,,
+somewhere,scikit-learn English stop words,,
+springer,custom,springer,B. Scopus copyright and publisher text
+springerd,custom,springer,B. Scopus copyright and publisher text
+springered,custom,springer,B. Scopus copyright and publisher text
+springeres,custom,springer,B. Scopus copyright and publisher text
+springering,custom,springer,B. Scopus copyright and publisher text
+springers,custom,springer,B. Scopus copyright and publisher text
+still,scikit-learn English stop words,,
+studied,custom,study,C. Academic and abstract boilerplate
+studies,custom,study,C. Academic and abstract boilerplate
+study,custom,study,C. Academic and abstract boilerplate
+studyd,custom,study,C. Academic and abstract boilerplate
+studyed,custom,study,C. Academic and abstract boilerplate
+studyes,custom,study,C. Academic and abstract boilerplate
+studying,custom,study,C. Academic and abstract boilerplate
+studys,custom,study,C. Academic and abstract boilerplate
+such,scikit-learn English stop words,,
+suggest,custom,suggest,C. Academic and abstract boilerplate
+suggestd,custom,suggest,C. Academic and abstract boilerplate
+suggested,custom,suggest,C. Academic and abstract boilerplate
+suggestes,custom,suggest,C. Academic and abstract boilerplate
+suggesting,custom,suggest,C. Academic and abstract boilerplate
+suggests,custom,suggest,C. Academic and abstract boilerplate
+system,scikit-learn English stop words,,
+take,scikit-learn English stop words,,
+taylor,custom,taylor,B. Scopus copyright and publisher text
+taylord,custom,taylor,B. Scopus copyright and publisher text
+taylored,custom,taylor,B. Scopus copyright and publisher text
+taylores,custom,taylor,B. Scopus copyright and publisher text
+tayloring,custom,taylor,B. Scopus copyright and publisher text
+taylors,custom,taylor,B. Scopus copyright and publisher text
+teacher,custom,teacher,D. Search terms present in almost every record
+teacherd,custom,teacher,D. Search terms present in almost every record
+teachered,custom,teacher,D. Search terms present in almost every record
+teacheres,custom,teacher,D. Search terms present in almost every record
+teachering,custom,teacher,D. Search terms present in almost every record
+teachers,custom,teachers,D. Search terms present in almost every record
+teachersd,custom,teachers,D. Search terms present in almost every record
+teachersed,custom,teachers,D. Search terms present in almost every record
+teacherses,custom,teachers,D. Search terms present in almost every record
+teachersing,custom,teachers,D. Search terms present in almost every record
+teacherss,custom,teachers,D. Search terms present in almost every record
+ten,scikit-learn English stop words,,
+than,scikit-learn English stop words,,
+that,scikit-learn English stop words,,
+the,scikit-learn English stop words,,
+their,scikit-learn English stop words,,
+them,scikit-learn English stop words,,
+themselves,scikit-learn English stop words,,
+then,scikit-learn English stop words,,
+thence,scikit-learn English stop words,,
+there,scikit-learn English stop words,,
+thereafter,scikit-learn English stop words,,
+thereby,scikit-learn English stop words,,
+therefore,scikit-learn English stop words,,
+therein,scikit-learn English stop words,,
+thereupon,scikit-learn English stop words,,
+these,scikit-learn English stop words,,
+they,scikit-learn English stop words,,
+thick,scikit-learn English stop words,,
+thin,scikit-learn English stop words,,
+third,scikit-learn English stop words,,
+this,scikit-learn English stop words,,
+those,scikit-learn English stop words,,
+though,scikit-learn English stop words,,
+three,scikit-learn English stop words,,
+through,scikit-learn English stop words,,
+throughout,scikit-learn English stop words,,
+thru,scikit-learn English stop words,,
+thus,scikit-learn English stop words,,
+time,custom,time,C. Academic and abstract boilerplate
+timed,custom,time,C. Academic and abstract boilerplate
+timeed,custom,time,C. Academic and abstract boilerplate
+timees,custom,time,C. Academic and abstract boilerplate
+timeing,custom,time,C. Academic and abstract boilerplate
+times,custom,time,C. Academic and abstract boilerplate
+timing,custom,time,C. Academic and abstract boilerplate
+to,scikit-learn English stop words,,
+together,scikit-learn English stop words,,
+too,scikit-learn English stop words,,
+top,scikit-learn English stop words,,
+toward,scikit-learn English stop words,,
+towards,scikit-learn English stop words,,
+twelve,scikit-learn English stop words,,
+twenty,scikit-learn English stop words,,
+two,scikit-learn English stop words,,
+uk,custom,uk,B. Scopus copyright and publisher text
+ukd,custom,uk,B. Scopus copyright and publisher text
+uked,custom,uk,B. Scopus copyright and publisher text
+ukes,custom,uk,B. Scopus copyright and publisher text
+uking,custom,uk,B. Scopus copyright and publisher text
+uks,custom,uk,B. Scopus copyright and publisher text
+un,scikit-learn English stop words,,
+under,scikit-learn English stop words,,
+until,scikit-learn English stop words,,
+up,scikit-learn English stop words,,
+upon,scikit-learn English stop words,,
+us,scikit-learn English stop words,,
+use,custom,use,C. Academic and abstract boilerplate
+used,custom,use,C. Academic and abstract boilerplate
+useed,custom,use,C. Academic and abstract boilerplate
+usees,custom,use,C. Academic and abstract boilerplate
+useing,custom,use,C. Academic and abstract boilerplate
+uses,custom,use,C. Academic and abstract boilerplate
+using,custom,use,C. Academic and abstract boilerplate
+very,scikit-learn English stop words,,
+via,scikit-learn English stop words,,
+was,scikit-learn English stop words,,
+we,scikit-learn English stop words,,
+well,scikit-learn English stop words,,
+were,scikit-learn English stop words,,
+what,scikit-learn English stop words,,
+whatever,scikit-learn English stop words,,
+when,scikit-learn English stop words,,
+whence,scikit-learn English stop words,,
+whenever,scikit-learn English stop words,,
+where,scikit-learn English stop words,,
+whereafter,scikit-learn English stop words,,
+whereas,scikit-learn English stop words,,
+whereby,scikit-learn English stop words,,
+wherein,scikit-learn English stop words,,
+whereupon,scikit-learn English stop words,,
+wherever,scikit-learn English stop words,,
+whether,scikit-learn English stop words,,
+which,scikit-learn English stop words,,
+while,scikit-learn English stop words,,
+whither,scikit-learn English stop words,,
+who,scikit-learn English stop words,,
+whoever,scikit-learn English stop words,,
+whole,scikit-learn English stop words,,
+whom,scikit-learn English stop words,,
+whose,scikit-learn English stop words,,
+why,scikit-learn English stop words,,
+wileied,custom,wiley,B. Scopus copyright and publisher text
+wileies,custom,wiley,B. Scopus copyright and publisher text
+wiley,custom,wiley,B. Scopus copyright and publisher text
+wileyd,custom,wiley,B. Scopus copyright and publisher text
+wileyed,custom,wiley,B. Scopus copyright and publisher text
+wileyes,custom,wiley,B. Scopus copyright and publisher text
+wileying,custom,wiley,B. Scopus copyright and publisher text
+wileys,custom,wiley,B. Scopus copyright and publisher text
+will,scikit-learn English stop words,,
+with,scikit-learn English stop words,,
+within,scikit-learn English stop words,,
+without,scikit-learn English stop words,,
+would,scikit-learn English stop words,,
+year,custom,year,C. Academic and abstract boilerplate
+yeard,custom,year,C. Academic and abstract boilerplate
+yeared,custom,year,C. Academic and abstract boilerplate
+yeares,custom,year,C. Academic and abstract boilerplate
+yearing,custom,year,C. Academic and abstract boilerplate
+years,custom,year,C. Academic and abstract boilerplate
+yet,scikit-learn English stop words,,
+you,scikit-learn English stop words,,
+your,scikit-learn English stop words,,
+yours,scikit-learn English stop words,,
+yourself,scikit-learn English stop words,,
+yourselves,scikit-learn English stop words,,
