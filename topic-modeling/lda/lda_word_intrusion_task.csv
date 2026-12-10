@@ -1,0 +1,5 @@
+item,words,answer_key_intruder
+1,"teacher_education, academic, training, university, higher_education, faculty",teacher_education
+2,"research_competence, practice, faculty_member, action_research, professional_development, teaching",faculty_member
+3,"educational, teacher_education, scientific, competence, research_literacy, research_competence",teacher_education
+4,"research_capacity, action_research, practice, teacher_educator, teacher_education, mentor",action_research

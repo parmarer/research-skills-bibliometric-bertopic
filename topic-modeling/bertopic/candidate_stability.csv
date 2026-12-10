@@ -1,0 +1,6 @@
+n_neighbors,min_cluster_size,min_samples,composite,mean_ARI,K_min,K_median,K_max,mean_outlier_pct,selected
+15,5,2,2.925,0.585,9,13.0,14,15.7,False
+15,6,2,2.166,0.598,7,10.0,11,14.1,True
+5,5,3,1.966,0.615,11,13.5,15,10.4,False
+10,10,2,1.734,0.589,4,7.5,9,14.1,False
+15,8,2,1.446,0.588,6,8.0,10,14.7,False

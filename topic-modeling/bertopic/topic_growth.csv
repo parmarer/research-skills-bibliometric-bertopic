@@ -1,0 +1,6 @@
+Topic,label,n,prevalence_pct,share_2007_2021,share_2022_2026,share_change_pp,mean_year,IRR_per_decade,IRR_CI95,p_value,quadrant
+1,Teachers' action research & engagement,30,16.7,8.9,22.8,13.9,2022.2,2.42,1.03-5.66,0.0422,Established and growing
+2,Measuring research competence,28,15.6,8.9,20.8,11.9,2022.5,2.77,1.10-6.97,0.0306,Emerging
+4,Digital research competence,17,9.4,3.8,13.9,10.1,2022.9,3.69,1.00-13.67,0.0509,Emerging
+0,Faculty research capacity & publishing,45,25.0,34.2,17.8,-16.4,2018.0,0.52,0.32-0.85,0.0088,"Established, declining share"
+3,Teacher education research capacity,60,33.3,44.3,24.8,-19.6,2018.9,0.68,0.44-1.04,0.0745,"Established, declining share"

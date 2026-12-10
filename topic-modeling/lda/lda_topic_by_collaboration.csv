@@ -1,0 +1,9 @@
+group,n,Topic,mean_theta,ci_low,ci_high
+Single country,144,T1,0.2617,0.2096,0.3151
+Single country,144,T2,0.2748,0.2198,0.333
+Single country,144,T3,0.1454,0.0992,0.1995
+Single country,144,T4,0.318,0.2596,0.3768
+International,36,T1,0.2907,0.1858,0.3996
+International,36,T2,0.3278,0.221,0.4366
+International,36,T3,0.1178,0.0468,0.2017
+International,36,T4,0.2637,0.1603,0.3729

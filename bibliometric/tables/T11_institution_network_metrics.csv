@@ -1,0 +1,288 @@
+Institution,Country,Documents,Links (partner institutions),Total link strength,Foreign partners,Cluster
+University of East London,United Kingdom,6,9,19,2,1.0
+Liverpool John Moores University,United Kingdom,5,8,18,1,1.0
+University College London,United Kingdom,5,13,18,5,1.0
+University of Glasgow,United Kingdom,4,8,13,0,1.0
+University of Cambridge,United Kingdom,3,10,11,4,1.0
+Leeds Metropolitan University,United Kingdom,2,6,11,0,1.0
+Roehampton University,United Kingdom,2,6,11,0,1.0
+Association of American Medical Colleges,United States,1,9,9,0,2.0
+Emory University,United States,1,9,9,0,2.0
+Georgetown University,United States,1,9,9,0,2.0
+Harvard University,United States,1,9,9,0,2.0
+Los Angeles Biomedical Research Institute,United States,1,9,9,0,2.0
+Michigan State University,United States,1,9,9,0,2.0
+Partners Healthcare Office of Graduate Medical Education,United States,1,9,9,0,2.0
+Stanford University,United States,1,9,9,0,2.0
+"University of California, Los Angeles",United States,1,9,9,0,2.0
+University of North Carolina at Chapel Hill,United States,1,9,9,0,2.0
+K. Zhubanov Aktobe Regional University,Kazakhstan,4,4,8,0,6.0
+University of Manchester,United Kingdom,3,3,7,1,1.0
+Kh. Dosmukhamedov Atyrau University,Kazakhstan,3,4,7,0,6.0
+Kazan Federal University,Russian Federation,2,5,7,0,4.0
+Kazan National Research Technical University named after A. N. Tupolev,Russian Federation,2,5,7,0,4.0
+Kazan State Conservatoire (Academy) named after N. Zhiganov,Russian Federation,2,5,7,0,4.0
+Abai Kazakh National Pedagogical University,Kazakhstan,3,5,6,1,1.0
+Center for Education Research and Development EdLab Aisa,Viet Nam,1,6,6,0,3.0
+Dong Thap University,Viet Nam,1,6,6,0,3.0
+Duy Tan University,Viet Nam,1,6,6,0,3.0
+Phu Xuan University,Viet Nam,1,6,6,0,3.0
+Thai Nguyen University of Education,Viet Nam,1,6,6,0,3.0
+Vietnam Academy for Ethnic Minorities,Viet Nam,1,6,6,0,3.0
+Vietnam Journal of Education,Viet Nam,1,6,6,0,3.0
+Baishev University,Kazakhstan,3,2,5,0,6.0
+Oslo Metropolitan University,Norway,3,4,4,4,8.0
+Muhimbili University of Health and Allied Sciences,Tanzania,2,4,4,0,5.0
+Nazarbayev Intellectual Schools,Kazakhstan,2,4,4,1,1.0
+Universitas Indraprasta PGRI,Indonesia,2,3,4,0,11.0
+Universitas Negeri Jakarta,Indonesia,2,3,4,0,11.0
+David Yellin Academic College of Education,Israel,2,2,4,0,22.0
+"Kibbutzim College of Education, Technology and the Arts",Israel,2,2,4,0,22.0
+MOFET Institute,Israel,2,2,4,0,22.0
+Kazan Cooperative Institute (Branch) of the Russian University of Cooperation,Russian Federation,1,4,4,0,4.0
+Naberezhnye Chelny Institute of Social-Pedagogical Technologies and Resources,Russian Federation,1,4,4,0,4.0
+Colorado Family Medicine Residencies,United States,1,4,4,2,7.0
+Hivos,Zimbabwe,1,4,4,3,7.0
+University of Colorado Anschutz Medical Campus,United States,1,4,4,2,7.0
+University of Colorado Denver,United States,1,4,4,2,7.0
+University of Zimbabwe,Zimbabwe,1,4,4,3,7.0
+University of Málaga,Spain,3,2,3,0,35.0
+Queensland University of Technology,Australia,3,3,3,1,1.0
+Amur State University,Russian Federation,1,3,3,0,4.0
+Charles Darwin University,Australia,1,3,3,1,1.0
+Murdoch University,Australia,1,3,3,1,1.0
+Almaty Branch of St. Petersburg University of Trade Unions,Kazakhstan,1,3,3,1,1.0
+ETH Zurich,Switzerland,1,3,3,3,9.0
+Karlsruhe University of Education,Germany,1,3,3,1,9.0
+Leibniz Institute for Psychology,Germany,1,3,3,1,9.0
+University of Tübingen,Germany,1,3,3,1,9.0
+Universitas Islam Negeri Sumatera Utara,Indonesia,1,3,3,0,11.0
+Universitas Jambi,Indonesia,1,3,3,0,11.0
+Education Research Consultant,United States,1,3,3,3,1.0
+Escuela de Posgrado Newman,Peru,1,3,3,0,10.0
+Eurasian National University named Gumilev L.N.,Kazakhstan,1,3,3,0,6.0
+Kazakh University of Transport Communication,Kazakhstan,1,3,3,0,6.0
+Universidad Nacional Jorge Basadre Grohmann,Peru,1,3,3,0,10.0
+Universidad Nacional de San Agustín,Peru,1,3,3,0,10.0
+Universidad Privada de Tacna,Peru,1,3,3,0,10.0
+Emerson University Multan,Pakistan,1,3,3,2,1.0
+King’s College London,United Kingdom,1,3,3,2,1.0
+Linköping University,Sweden,1,3,3,3,8.0
+University College South Denmark,Denmark,1,3,3,2,8.0
+University of Management and Technology,Pakistan,1,3,3,2,1.0
+VIA University College,Denmark,1,3,3,2,8.0
+Amsterdam University of Applied Sciences,Netherlands,3,2,2,0,13.0
+Western Sydney University,Australia,2,2,2,0,19.0
+Windesheim University of Applied Sciences,Netherlands,2,2,2,0,14.0
+Universidad Autónoma de Madrid,Spain,2,1,2,0,35.0
+Cukurova University,Turkey,2,2,2,0,20.0
+Christ University,India,2,2,2,2,18.0
+Centro Universitário Euro-Americano,Brazil,1,2,2,2,16.0
+Universidad César Vallejo,Peru,1,2,2,1,16.0
+Universidad Peruana de Ciencias Aplicadas,Peru,1,2,2,1,16.0
+Arnhem & Nijmegen University of Applied Sciences,Netherlands,1,2,2,0,14.0
+Fontys University,Netherlands,1,2,2,0,14.0
+Catholic University of Health and Allied Sciences,Tanzania,1,2,2,0,5.0
+Kilimanjaro Christian Medical University College,Tanzania,1,2,2,0,5.0
+Sichuan Agricultural University,China,1,2,2,1,32.0
+University of Auckland,New Zealand,1,2,2,2,32.0
+University of Electronic Science and Technology of China,China,1,2,2,1,32.0
+La Trobe University,Australia,1,2,2,2,30.0
+Sanata Dharma University,Indonesia,1,2,2,2,30.0
+Swinburne University of Technology Sarawak,Malaysia,1,2,2,2,30.0
+China University of Geosciences (Wuhan),China,1,2,2,0,17.0
+Curtin Elementary School (Philippines),Philippines,1,2,2,0,21.0
+Hokkaido University of Education,Japan,1,2,2,1,29.0
+INTI International University,Malaysia,1,2,2,2,18.0
+Japan Society for Promotion of Science (JSPS),Japan,1,2,2,1,29.0
+Jimei University,China,1,2,2,0,17.0
+Northern Iloilo Polytechnic State College,Philippines,1,2,2,2,29.0
+Shantou University,China,1,2,2,0,17.0
+Southern Leyte State University,Philippines,1,2,2,0,21.0
+University of Mount Union,United States,1,2,2,2,18.0
+University of Northern Philippines,Philippines,1,2,2,0,21.0
+Aga Khan University,Tanzania,1,2,2,0,5.0
+Emirates College for Advanced Education,United Arab Emirates,1,2,2,2,23.0
+Kairuki University,Tanzania,1,2,2,0,5.0
+Mahidol University,Thailand,1,2,2,2,23.0
+Western Oregon University,United States,1,2,2,2,23.0
+Henan University of Engineering,China,1,2,2,2,27.0
+Universiti Malaysia Sarawak,Malaysia,1,2,2,1,27.0
+Universiti Teknologi MARA,Malaysia,1,2,2,1,27.0
+Beijing Normal University,China,1,2,2,2,15.0
+Escuela Superior Politécnica de Chimborazo,Ecuador,1,2,2,1,24.0
+Especialista en Gestión Universitaria,Ecuador,1,2,2,1,25.0
+National Chi Nan University,Taiwan,1,2,2,2,15.0
+New York University,United States,1,2,2,2,15.0
+Turan University,Kazakhstan,1,2,2,1,1.0
+Universidad Nacional Experimental Francisco de Miranda (UNEFM),Venezuela,1,2,2,2,25.0
+Universidad Nacional de Chimborazo,Ecuador,1,2,2,1,24.0
+Universidad Regional Autónoma de los Andes (UNIANDES),Ecuador,1,2,2,1,25.0
+Universidad de Granada,Spain,1,2,2,2,24.0
+Al Ain University,United Arab Emirates,1,2,2,1,12.0
+Connect Child and Family Services,Australia,1,2,2,0,19.0
+Guiyang University,China,1,2,2,2,26.0
+Hashemite University,Jordan,1,2,2,2,12.0
+Higher Education Evaluation & Accreditation Council of Taiwan,Taiwan,1,2,2,1,28.0
+Liverpool Hope University,United Kingdom,1,2,2,0,31.0
+Ministry of Education - National School Uae,United Arab Emirates,1,2,2,1,12.0
+National Chengchi University,Taiwan,1,2,2,1,28.0
+Rajamangala University of Technology Krungthep,Thailand,1,2,2,1,26.0
+Rajamangala University of Technology Thanyaburi,Thailand,1,2,2,1,26.0
+Suan Sunandha Rajabhat University,Thailand,1,2,2,2,33.0
+Technical University of Manabí,Ecuador,1,2,2,2,34.0
+University of Aberdeen,United Kingdom,1,2,2,0,31.0
+University of Iowa,United States,1,2,2,2,28.0
+University of Jaén,Spain,1,2,2,1,34.0
+University of Newcastle (Australia),Australia,1,2,2,0,19.0
+University of Seville,Spain,1,2,2,1,34.0
+York St John University,United Kingdom,1,2,2,0,31.0
+Zhejiang Provincial Special Education Guidance Center,China,1,2,2,1,33.0
+Zhengzhou Tourism College,China,1,2,2,1,33.0
+Sultan Idris Education University,Malaysia,3,1,1,0,63.0
+University of the Philippines,Philippines,3,1,1,0,38.0
+University of Edinburgh,United Kingdom,2,1,1,0,1.0
+Cebu Technological University,Philippines,2,1,1,0,38.0
+Lucerne University of Applied Sciences and Arts,Switzerland,2,1,1,1,51.0
+Philippine Normal University,Philippines,2,1,1,0,56.0
+Mayo Clinic,United States,1,1,1,1,53.0
+McGill University,Canada,1,1,1,1,53.0
+Northern Arizona University,United States,1,1,1,0,55.0
+University of Arizona,United States,1,1,1,0,55.0
+University of Strathclyde,United Kingdom,1,1,1,0,1.0
+Mindanao State University,Philippines,1,1,1,1,54.0
+Walailak University,Thailand,1,1,1,1,54.0
+Keele University,United Kingdom,1,1,1,0,49.0
+Swansea University,United Kingdom,1,1,1,0,49.0
+University of Leeds,United Kingdom,1,1,1,0,71.0
+University of the West of Scotland,United Kingdom,1,1,1,0,71.0
+University of Almería,Spain,1,1,1,0,35.0
+Swansea Metropolitan University,United Kingdom,1,1,1,0,64.0
+Trinity University College,United Kingdom,1,1,1,0,64.0
+University of Georgia,United States,1,1,1,0,69.0
+University of Michigan,United States,1,1,1,0,69.0
+University of Portsmouth,United Kingdom,1,1,1,0,1.0
+Duke University,United States,1,1,1,0,43.0
+Durham VA Geriatrics Research Education and Clinical Center,United States,1,1,1,0,43.0
+University of Queensland,Australia,1,1,1,0,72.0
+University of Technology Sydney,Australia,1,1,1,0,72.0
+University of Amsterdam,Netherlands,1,1,1,0,13.0
+Durban University of Technology,South Africa,1,1,1,0,44.0
+Shanghai International Studies University,China,1,1,1,1,61.0
+University of Johannesburg,South Africa,1,1,1,0,44.0
+University of New South Wales,Australia,1,1,1,1,61.0
+Necmettin Erbakan University,Turkey,1,1,1,0,20.0
+KU Leuven,Belgium,1,1,1,1,1.0
+Kahramanmaras Sutcu Imam University,Turkey,1,1,1,0,20.0
+University of Ioannina,Greece,1,1,1,1,70.0
+University of Vienna,Austria,1,1,1,1,70.0
+Radboud University,Netherlands,1,1,1,0,58.0
+Universidad Autónoma Metropolitana,Mexico,1,1,1,0,67.0
+Universidad Nacional Autónoma de México,Mexico,1,1,1,0,67.0
+University of Twente,Netherlands,1,1,1,0,58.0
+Dr. B.R. Ambedkar National Institute of Technology,India,1,1,1,0,42.0
+Lovely Professional University,India,1,1,1,0,42.0
+Durham University,United Kingdom,1,1,1,1,45.0
+Inholland University of Applied Sciences,Netherlands,1,1,1,0,13.0
+Institute of Public Administration and Research in Civil Protection,Ukraine,1,1,1,0,48.0
+Sumy State Pedagogical University Named after A. S. Makarenko,Ukraine,1,1,1,0,48.0
+Taylor’s University Malaysia,Malaysia,1,1,1,0,63.0
+Universitat Autònoma de Barcelona,Spain,1,1,1,1,45.0
+Imam Khomeini International University,Iran,1,1,1,0,47.0
+Islamic Azad University,Iran,1,1,1,0,47.0
+S. Toraighyrov Pavlodar State University,Kazakhstan,1,1,1,0,1.0
+Technische Universität Dortmund,Germany,1,1,1,1,51.0
+University of Turku,Finland,1,1,1,1,8.0
+Changsha Normal University,China,1,1,1,0,39.0
+Gazi University,Turkey,1,1,1,0,46.0
+Hunan Normal University,China,1,1,1,0,39.0
+Ondokuz Mayis University,Turkey,1,1,1,0,46.0
+Sookmyung Women's University,South Korea,1,1,1,1,62.0
+Tarbiat Modares University,Iran,1,1,1,1,65.0
+University of California Santa Barbara,United States,1,1,1,1,62.0
+University of Malaya,Malaysia,1,1,1,1,65.0
+Aix-Marseille Université,France,1,1,1,1,36.0
+Department of Education (Philippines),Philippines,1,1,1,0,41.0
+Nueva Vizcaya State University,Philippines,1,1,1,0,41.0
+University of Bari,Italy,1,1,1,1,36.0
+Kazakh National Women's Pedagogical University,Kazakhstan,1,1,1,0,1.0
+King Salman Global Academy for Arabic Language,Saudi Arabia,1,1,1,0,50.0
+King Saud University,Saudi Arabia,1,1,1,0,50.0
+Salem State University,United States,1,1,1,1,60.0
+Towson University,United States,1,1,1,0,66.0
+Universidad de Guanajuato,Mexico,1,1,1,1,60.0
+Vanderbilt University,United States,1,1,1,0,66.0
+Visayas State University,Philippines,1,1,1,0,56.0
+Can Tho University,Viet Nam,1,1,1,0,37.0
+Damietta University,Egypt,1,1,1,1,40.0
+Mahasarakham University,Thailand,1,1,1,0,52.0
+Nam Can Tho University,Viet Nam,1,1,1,0,37.0
+Polytechnic University of Leiria,Portugal,1,1,1,0,57.0
+Prince Sattam bin Abdul Aziz University,Saudi Arabia,1,1,1,1,40.0
+Rīga Stradiņš University,Latvia,1,1,1,0,59.0
+Thailand National Sports University,Thailand,1,1,1,0,52.0
+Universitas Islam Negeri Sunan Kudus,Indonesia,1,1,1,0,68.0
+Universitas Negeri Malang,Indonesia,1,1,1,0,68.0
+University of Aveiro,Portugal,1,1,1,0,57.0
+University of Latvia,Latvia,1,1,1,0,59.0
+University of Melbourne,Australia,3,0,0,0,
+Charles Sturt University,Australia,2,0,0,0,
+Norwegian University of Science and Technology,Norway,2,0,0,0,
+University of Bisha,Saudi Arabia,2,0,0,0,
+Borys Grinchenko Kyiv Metropolitan University,Ukraine,2,0,0,0,
+Arizona State University,United States,1,0,0,0,
+Trinity College Dublin,Ireland,1,0,0,0,
+Sultan Qaboos University,Oman,1,0,0,0,
+University of Oxford,United Kingdom,1,0,0,0,
+University of Limerick,Ireland,1,0,0,0,
+Queen's University Belfast,United Kingdom,1,0,0,0,
+Universidad Católica de Cuenca,Ecuador,1,0,0,0,
+University of Alabama,United States,1,0,0,0,
+Weizmann Institute of Science,Israel,1,0,0,0,
+"Unspecified organisation (Bath, UK)",United Kingdom,1,0,0,0,
+University of KwaZulu-Natal,South Africa,1,0,0,0,
+Cape-Peninsula University of Technology,South Africa,1,0,0,0,
+Kingston University London,United Kingdom,1,0,0,0,
+University of Santo Tomas,Philippines,1,0,0,0,
+University of Southampton,United Kingdom,1,0,0,0,
+Deakin University,Australia,1,0,0,0,
+Bournemouth University,United Kingdom,1,0,0,0,
+Universidad Autonoma de Chile,Chile,1,0,0,0,
+Universitas Pendidikan Indonesia,Indonesia,1,0,0,0,
+Independent Consultant,Singapore,1,0,0,0,
+Kennesaw State University,United States,1,0,0,0,
+Saskatchewan Polytechnic,Canada,1,0,0,0,
+Australian Catholic University,Australia,1,0,0,0,
+Battambang Teacher Education College,Cambodia,1,0,0,0,
+Indian Institute of Technology Kanpur,India,1,0,0,0,
+Ministry of National Education of the Republic of Türkiye,Turkey,1,0,0,0,
+University of Thessaly,Greece,1,0,0,0,
+University of Delta,Nigeria,1,0,0,0,
+Adam Mickiewicz University,Poland,1,0,0,0,
+HU University of Applied Sciences Utrecht,Netherlands,1,0,0,0,
+Mkwawa University College of Education,Tanzania,1,0,0,0,
+Qatar University,Qatar,1,0,0,0,
+Sakhnin College,Israel,1,0,0,0,
+Shahid Beheshti University,Iran,1,0,0,0,
+Umeå University,Sweden,1,0,0,0,
+Universitas Mulawarman,Indonesia,1,0,0,0,
+University of Science and Technology of Southern Philippines,Philippines,1,0,0,0,
+University of Sunderland,United Kingdom,1,0,0,0,
+Canterbury Christ Church University,United Kingdom,1,0,0,0,
+Curtin University,Australia,1,0,0,0,
+Farhangian University,Iran,1,0,0,0,
+Florida Atlantic University,United States,1,0,0,0,
+Kerman University of Medical Sciences,Iran,1,0,0,0,
+Krirk University,Thailand,1,0,0,0,
+University of Oslo,Norway,1,0,0,0,
+Vietnam National University Ho Chi Minh City,Viet Nam,1,0,0,0,
+Wright State University,United States,1,0,0,0,
+Davao Oriental State University,Philippines,1,0,0,0,
+"Education Data, Research and Evaluation in Nigeria (EDOREN)",Nigeria,1,0,0,0,
+Isabela State University,Philippines,1,0,0,0,
+MSU—Tawi-Tawi College of Technology and Oceanography,Philippines,1,0,0,0,
+Maqsut Narikbayev University,Kazakhstan,1,0,0,0,
+National Institute of Technology Tiruchirappalli,India,1,0,0,0,
+Universiti Teknologi Malaysia,Malaysia,1,0,0,0,
+Western Mindanao State University,Philippines,1,0,0,0,
+Zhejiang Normal University,China,1,0,0,0,

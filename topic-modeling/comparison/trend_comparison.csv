@@ -1,0 +1,10 @@
+method,topic,n,share_2007_2021,share_2022_2024,share_2025_2026,OR_per_decade,OR_CI,p,mean_year,theta_slope_per_decade,theta_p,direction
+LDA,L1 Faculty research capacity (HE),48,27.8481,28.0702,22.7273,0.8916,0.49-1.62,0.7068,2019.8958,-0.0231,0.6225,no clear trend
+LDA,"L2 Action research & PD, school teachers",54,18.9873,28.0702,52.2727,3.6764,1.73-7.80,0.0007,2022.3704,0.1899,0.0,rising
+LDA,L3 Measuring research competence/literacy,23,8.8608,19.2982,11.3636,2.5972,0.94-7.16,0.0651,2022.1739,0.0863,0.0032,no clear trend
+LDA,"L4 Collaborative capacity building, teacher ed.",55,44.3038,24.5614,13.6364,0.2637,0.14-0.48,0.0,2017.3455,-0.2532,0.0,declining
+BERTopic,B0 Faculty research capacity & publishing,45,34.1772,19.2982,15.9091,0.399,0.22-0.73,0.0027,2017.9778,,,declining
+BERTopic,B1 Teachers' action research,30,8.8608,21.0526,25.0,2.8034,1.12-7.00,0.0271,2022.2333,,,rising
+BERTopic,B2 Measuring research competence,28,8.8608,24.5614,15.9091,3.2403,1.21-8.70,0.0196,2022.4643,,,rising
+BERTopic,B3 Teacher education research capacity,60,44.3038,21.0526,29.5455,0.5375,0.31-0.94,0.0297,2018.8833,,,declining
+BERTopic,B4 Digital research competence,17,3.7975,14.0351,13.6364,4.1325,1.05-16.20,0.0418,2022.8824,,,rising

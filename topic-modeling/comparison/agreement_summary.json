@@ -1,0 +1,41 @@
+{
+ "ARI": 0.193,
+ "NMI": 0.2393,
+ "AMI": 0.2202,
+ "CramersV": 0.4802,
+ "chi2_p": 0.0,
+ "purity_B_to_L": 0.5722,
+ "purity_L_to_B": 0.5389,
+ "hungarian_agreement": 0.5389,
+ "hungarian_pairs": [
+  [
+   "L1 Faculty research capacity (HE)",
+   "B0 Faculty research capacity & publishing"
+  ],
+  [
+   "L2 Action research & PD, school teachers",
+   "B1 Teachers' action research"
+  ],
+  [
+   "L3 Measuring research competence/literacy",
+   "B2 Measuring research competence"
+  ],
+  [
+   "L4 Collaborative capacity building, teacher ed.",
+   "B3 Teacher education research capacity"
+  ]
+ ],
+ "B_to_L_map": {
+  "B0 Faculty research capacity & publishing": "L1 Faculty research capacity (HE)",
+  "B1 Teachers' action research": "L2 Action research & PD, school teachers",
+  "B2 Measuring research competence": "L3 Measuring research competence/literacy",
+  "B3 Teacher education research capacity": "L4 Collaborative capacity building, teacher ed.",
+  "B4 Digital research competence": "L1 Faculty research capacity (HE)"
+ },
+ "n_conf": 129,
+ "ARI_conf": 0.3103,
+ "NMI_conf": 0.3638,
+ "ARI_null_95": 0.0158,
+ "ARI_k10": 0.1306,
+ "NMI_k10": 0.2521
+}

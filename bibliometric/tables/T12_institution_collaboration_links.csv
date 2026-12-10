@@ -1,0 +1,287 @@
+Institution A,Country A,Institution B,Country B,Co-authored documents,Cross-border
+Liverpool John Moores University,United Kingdom,University of East London,United Kingdom,5,False
+K. Zhubanov Aktobe Regional University,Kazakhstan,Kh. Dosmukhamedov Atyrau University,Kazakhstan,3,False
+Baishev University,Kazakhstan,K. Zhubanov Aktobe Regional University,Kazakhstan,3,False
+Liverpool John Moores University,United Kingdom,University of Manchester,United Kingdom,3,False
+University of East London,United Kingdom,University of Manchester,United Kingdom,3,False
+Leeds Metropolitan University,United Kingdom,Roehampton University,United Kingdom,2,False
+University College London,United Kingdom,University of Glasgow,United Kingdom,2,False
+University College London,United Kingdom,University of East London,United Kingdom,2,False
+Roehampton University,United Kingdom,University of Glasgow,United Kingdom,2,False
+Roehampton University,United Kingdom,University of East London,United Kingdom,2,False
+Roehampton University,United Kingdom,University College London,United Kingdom,2,False
+Liverpool John Moores University,United Kingdom,University of Glasgow,United Kingdom,2,False
+Liverpool John Moores University,United Kingdom,University College London,United Kingdom,2,False
+Liverpool John Moores University,United Kingdom,Roehampton University,United Kingdom,2,False
+Leeds Metropolitan University,United Kingdom,University of Glasgow,United Kingdom,2,False
+Kazan Federal University,Russian Federation,Kazan National Research Technical University named after A. N. Tupolev,Russian Federation,2,False
+Kazan Federal University,Russian Federation,Kazan State Conservatoire (Academy) named after N. Zhiganov,Russian Federation,2,False
+Kazan National Research Technical University named after A. N. Tupolev,Russian Federation,Kazan State Conservatoire (Academy) named after N. Zhiganov,Russian Federation,2,False
+Leeds Metropolitan University,United Kingdom,University of East London,United Kingdom,2,False
+Leeds Metropolitan University,United Kingdom,University College London,United Kingdom,2,False
+Leeds Metropolitan University,United Kingdom,Liverpool John Moores University,United Kingdom,2,False
+University of East London,United Kingdom,University of Glasgow,United Kingdom,2,False
+Universidad Autónoma de Madrid,Spain,University of Málaga,Spain,2,False
+"Kibbutzim College of Education, Technology and the Arts",Israel,MOFET Institute,Israel,2,False
+David Yellin Academic College of Education,Israel,MOFET Institute,Israel,2,False
+Baishev University,Kazakhstan,Kh. Dosmukhamedov Atyrau University,Kazakhstan,2,False
+David Yellin Academic College of Education,Israel,"Kibbutzim College of Education, Technology and the Arts",Israel,2,False
+Abai Kazakh National Pedagogical University,Kazakhstan,University of Cambridge,United Kingdom,2,True
+Universitas Indraprasta PGRI,Indonesia,Universitas Negeri Jakarta,Indonesia,2,False
+University of Queensland,Australia,University of Technology Sydney,Australia,1,False
+Duke University,United States,Durham VA Geriatrics Research Education and Clinical Center,United States,1,False
+Mindanao State University,Philippines,Walailak University,Thailand,1,True
+Northern Arizona University,United States,University of Arizona,United States,1,False
+Durban University of Technology,South Africa,University of Johannesburg,South Africa,1,False
+Japan Society for Promotion of Science (JSPS),Japan,Northern Iloilo Polytechnic State College,Philippines,1,True
+Hokkaido University of Education,Japan,Northern Iloilo Polytechnic State College,Philippines,1,True
+University College London,United Kingdom,University of Portsmouth,United Kingdom,1,False
+Damietta University,Egypt,Prince Sattam bin Abdul Aziz University,Saudi Arabia,1,True
+University of Cambridge,United Kingdom,University of Glasgow,United Kingdom,1,False
+University of Cambridge,United Kingdom,University of East London,United Kingdom,1,False
+University College London,United Kingdom,University of Cambridge,United Kingdom,1,False
+Cukurova University,Turkey,Kahramanmaras Sutcu Imam University,Turkey,1,False
+Leeds Metropolitan University,United Kingdom,University of Cambridge,United Kingdom,1,False
+Liverpool John Moores University,United Kingdom,University of Cambridge,United Kingdom,1,False
+Roehampton University,United Kingdom,University of Cambridge,United Kingdom,1,False
+Hokkaido University of Education,Japan,Japan Society for Promotion of Science (JSPS),Japan,1,False
+Center for Education Research and Development EdLab Aisa,Viet Nam,Dong Thap University,Viet Nam,1,False
+Center for Education Research and Development EdLab Aisa,Viet Nam,Duy Tan University,Viet Nam,1,False
+Center for Education Research and Development EdLab Aisa,Viet Nam,Phu Xuan University,Viet Nam,1,False
+Center for Education Research and Development EdLab Aisa,Viet Nam,Thai Nguyen University of Education,Viet Nam,1,False
+Center for Education Research and Development EdLab Aisa,Viet Nam,Vietnam Academy for Ethnic Minorities,Viet Nam,1,False
+Center for Education Research and Development EdLab Aisa,Viet Nam,Vietnam Journal of Education,Viet Nam,1,False
+Dong Thap University,Viet Nam,Duy Tan University,Viet Nam,1,False
+Dong Thap University,Viet Nam,Phu Xuan University,Viet Nam,1,False
+Dong Thap University,Viet Nam,Thai Nguyen University of Education,Viet Nam,1,False
+Dong Thap University,Viet Nam,Vietnam Academy for Ethnic Minorities,Viet Nam,1,False
+Dong Thap University,Viet Nam,Vietnam Journal of Education,Viet Nam,1,False
+Duy Tan University,Viet Nam,Phu Xuan University,Viet Nam,1,False
+Duy Tan University,Viet Nam,Thai Nguyen University of Education,Viet Nam,1,False
+Duy Tan University,Viet Nam,Vietnam Academy for Ethnic Minorities,Viet Nam,1,False
+Amur State University,Russian Federation,Kazan State Conservatoire (Academy) named after N. Zhiganov,Russian Federation,1,False
+Phu Xuan University,Viet Nam,Thai Nguyen University of Education,Viet Nam,1,False
+Phu Xuan University,Viet Nam,Vietnam Academy for Ethnic Minorities,Viet Nam,1,False
+Phu Xuan University,Viet Nam,Vietnam Journal of Education,Viet Nam,1,False
+Thai Nguyen University of Education,Viet Nam,Vietnam Academy for Ethnic Minorities,Viet Nam,1,False
+Thai Nguyen University of Education,Viet Nam,Vietnam Journal of Education,Viet Nam,1,False
+Vietnam Academy for Ethnic Minorities,Viet Nam,Vietnam Journal of Education,Viet Nam,1,False
+Education Research Consultant,United States,Liverpool John Moores University,United Kingdom,1,True
+Education Research Consultant,United States,University of East London,United Kingdom,1,True
+Education Research Consultant,United States,University of Manchester,United Kingdom,1,True
+University of Edinburgh,United Kingdom,University of Glasgow,United Kingdom,1,False
+Amur State University,Russian Federation,Kazan Federal University,Russian Federation,1,False
+Amur State University,Russian Federation,Kazan National Research Technical University named after A. N. Tupolev,Russian Federation,1,False
+Aix-Marseille Université,France,University of Bari,Italy,1,True
+Keele University,United Kingdom,Swansea University,United Kingdom,1,False
+Swansea Metropolitan University,United Kingdom,Trinity University College,United Kingdom,1,False
+Duy Tan University,Viet Nam,Vietnam Journal of Education,Viet Nam,1,False
+Department of Education (Philippines),Philippines,Nueva Vizcaya State University,Philippines,1,False
+Oslo Metropolitan University,Norway,University of Turku,Finland,1,True
+University College London,United Kingdom,University of Management and Technology,Pakistan,1,True
+Cebu Technological University,Philippines,University of the Philippines,Philippines,1,False
+King’s College London,United Kingdom,University College London,United Kingdom,1,False
+Emerson University Multan,Pakistan,University of Management and Technology,Pakistan,1,False
+Emerson University Multan,Pakistan,University College London,United Kingdom,1,True
+Association of American Medical Colleges,United States,Los Angeles Biomedical Research Institute,United States,1,False
+Jimei University,China,Shantou University,China,1,False
+China University of Geosciences (Wuhan),China,Shantou University,China,1,False
+China University of Geosciences (Wuhan),China,Jimei University,China,1,False
+Amsterdam University of Applied Sciences,Netherlands,Inholland University of Applied Sciences,Netherlands,1,False
+KU Leuven,Belgium,University of East London,United Kingdom,1,True
+Universidad Autónoma Metropolitana,Mexico,Universidad Nacional Autónoma de México,Mexico,1,False
+Kazan State Conservatoire (Academy) named after N. Zhiganov,Russian Federation,Naberezhnye Chelny Institute of Social-Pedagogical Technologies and Resources,Russian Federation,1,False
+Kazan National Research Technical University named after A. N. Tupolev,Russian Federation,Naberezhnye Chelny Institute of Social-Pedagogical Technologies and Resources,Russian Federation,1,False
+Emerson University Multan,Pakistan,King’s College London,United Kingdom,1,True
+Salem State University,United States,Universidad de Guanajuato,Mexico,1,True
+Tarbiat Modares University,Iran,University of Malaya,Malaysia,1,True
+Philippine Normal University,Philippines,Visayas State University,Philippines,1,False
+Mahidol University,Thailand,Western Oregon University,United States,1,True
+Emirates College for Advanced Education,United Arab Emirates,Western Oregon University,United States,1,True
+Emirates College for Advanced Education,United Arab Emirates,Mahidol University,Thailand,1,True
+Sultan Idris Education University,Malaysia,Taylor’s University Malaysia,Malaysia,1,False
+Catholic University of Health and Allied Sciences,Tanzania,Kilimanjaro Christian Medical University College,Tanzania,1,False
+Curtin Elementary School (Philippines),Philippines,University of Northern Philippines,Philippines,1,False
+Curtin Elementary School (Philippines),Philippines,Southern Leyte State University,Philippines,1,False
+Zhejiang Provincial Special Education Guidance Center,China,Zhengzhou Tourism College,China,1,False
+Suan Sunandha Rajabhat University,Thailand,Zhengzhou Tourism College,China,1,True
+Suan Sunandha Rajabhat University,Thailand,Zhejiang Provincial Special Education Guidance Center,China,1,True
+Rīga Stradiņš University,Latvia,University of Latvia,Latvia,1,False
+Kilimanjaro Christian Medical University College,Tanzania,Muhimbili University of Health and Allied Sciences,Tanzania,1,False
+Catholic University of Health and Allied Sciences,Tanzania,Muhimbili University of Health and Allied Sciences,Tanzania,1,False
+Southern Leyte State University,Philippines,University of Northern Philippines,Philippines,1,False
+Sanata Dharma University,Indonesia,Swinburne University of Technology Sarawak,Malaysia,1,True
+Dr. B.R. Ambedkar National Institute of Technology,India,Lovely Professional University,India,1,False
+Amsterdam University of Applied Sciences,Netherlands,University of Amsterdam,Netherlands,1,False
+"University of California, Los Angeles",United States,University of North Carolina at Chapel Hill,United States,1,False
+Stanford University,United States,University of North Carolina at Chapel Hill,United States,1,False
+Stanford University,United States,"University of California, Los Angeles",United States,1,False
+Partners Healthcare Office of Graduate Medical Education,United States,University of North Carolina at Chapel Hill,United States,1,False
+Kazan Federal University,Russian Federation,Naberezhnye Chelny Institute of Social-Pedagogical Technologies and Resources,Russian Federation,1,False
+Association of American Medical Colleges,United States,"University of California, Los Angeles",United States,1,False
+Association of American Medical Colleges,United States,Stanford University,United States,1,False
+Association of American Medical Colleges,United States,Partners Healthcare Office of Graduate Medical Education,United States,1,False
+Association of American Medical Colleges,United States,Michigan State University,United States,1,False
+Durham University,United Kingdom,Universitat Autònoma de Barcelona,Spain,1,True
+Association of American Medical Colleges,United States,Harvard University,United States,1,False
+Association of American Medical Colleges,United States,Georgetown University,United States,1,False
+Association of American Medical Colleges,United States,Emory University,United States,1,False
+Partners Healthcare Office of Graduate Medical Education,United States,"University of California, Los Angeles",United States,1,False
+Kazan Cooperative Institute (Branch) of the Russian University of Cooperation,Russian Federation,Naberezhnye Chelny Institute of Social-Pedagogical Technologies and Resources,Russian Federation,1,False
+Kazan Cooperative Institute (Branch) of the Russian University of Cooperation,Russian Federation,Kazan State Conservatoire (Academy) named after N. Zhiganov,Russian Federation,1,False
+Kazan Cooperative Institute (Branch) of the Russian University of Cooperation,Russian Federation,Kazan National Research Technical University named after A. N. Tupolev,Russian Federation,1,False
+Kazan Cooperative Institute (Branch) of the Russian University of Cooperation,Russian Federation,Kazan Federal University,Russian Federation,1,False
+Fontys University,Netherlands,Windesheim University of Applied Sciences,Netherlands,1,False
+Arnhem & Nijmegen University of Applied Sciences,Netherlands,Windesheim University of Applied Sciences,Netherlands,1,False
+Arnhem & Nijmegen University of Applied Sciences,Netherlands,Fontys University,Netherlands,1,False
+University of Colorado Denver,United States,University of Zimbabwe,Zimbabwe,1,True
+Mayo Clinic,United States,McGill University,Canada,1,True
+University of Colorado Anschutz Medical Campus,United States,University of Colorado Denver,United States,1,False
+Hivos,Zimbabwe,University of Zimbabwe,Zimbabwe,1,False
+Hivos,Zimbabwe,University of Colorado Denver,United States,1,True
+Hivos,Zimbabwe,University of Colorado Anschutz Medical Campus,United States,1,True
+Colorado Family Medicine Residencies,United States,University of Zimbabwe,Zimbabwe,1,True
+Colorado Family Medicine Residencies,United States,University of Colorado Denver,United States,1,False
+Colorado Family Medicine Residencies,United States,University of Colorado Anschutz Medical Campus,United States,1,False
+Colorado Family Medicine Residencies,United States,Hivos,Zimbabwe,1,True
+University of Colorado Anschutz Medical Campus,United States,University of Zimbabwe,Zimbabwe,1,True
+Los Angeles Biomedical Research Institute,United States,Stanford University,United States,1,False
+Los Angeles Biomedical Research Institute,United States,Partners Healthcare Office of Graduate Medical Education,United States,1,False
+Los Angeles Biomedical Research Institute,United States,Michigan State University,United States,1,False
+Harvard University,United States,University of North Carolina at Chapel Hill,United States,1,False
+Harvard University,United States,"University of California, Los Angeles",United States,1,False
+Harvard University,United States,Stanford University,United States,1,False
+Harvard University,United States,Partners Healthcare Office of Graduate Medical Education,United States,1,False
+Connect Child and Family Services,Australia,University of Newcastle (Australia),Australia,1,False
+Harvard University,United States,Los Angeles Biomedical Research Institute,United States,1,False
+Georgetown University,United States,University of North Carolina at Chapel Hill,United States,1,False
+Georgetown University,United States,"University of California, Los Angeles",United States,1,False
+Georgetown University,United States,Stanford University,United States,1,False
+Georgetown University,United States,Partners Healthcare Office of Graduate Medical Education,United States,1,False
+Georgetown University,United States,Michigan State University,United States,1,False
+Georgetown University,United States,Los Angeles Biomedical Research Institute,United States,1,False
+Georgetown University,United States,Harvard University,United States,1,False
+Harvard University,United States,Michigan State University,United States,1,False
+Oslo Metropolitan University,Norway,University College South Denmark,Denmark,1,True
+Linköping University,Sweden,VIA University College,Denmark,1,True
+Linköping University,Sweden,University College South Denmark,Denmark,1,True
+Linköping University,Sweden,Oslo Metropolitan University,Norway,1,True
+University of Auckland,New Zealand,University of Electronic Science and Technology of China,China,1,True
+Sichuan Agricultural University,China,University of Electronic Science and Technology of China,China,1,False
+Sichuan Agricultural University,China,University of Auckland,New Zealand,1,True
+Turan University,Kazakhstan,University of Cambridge,United Kingdom,1,True
+Los Angeles Biomedical Research Institute,United States,"University of California, Los Angeles",United States,1,False
+Abai Kazakh National Pedagogical University,Kazakhstan,Kazakh National Women's Pedagogical University,Kazakhstan,1,False
+Universitas Islam Negeri Sunan Kudus,Indonesia,Universitas Negeri Malang,Indonesia,1,False
+Imam Khomeini International University,Iran,Islamic Azad University,Iran,1,False
+Michigan State University,United States,University of North Carolina at Chapel Hill,United States,1,False
+Michigan State University,United States,"University of California, Los Angeles",United States,1,False
+Michigan State University,United States,Stanford University,United States,1,False
+Michigan State University,United States,Partners Healthcare Office of Graduate Medical Education,United States,1,False
+Los Angeles Biomedical Research Institute,United States,University of North Carolina at Chapel Hill,United States,1,False
+Abai Kazakh National Pedagogical University,Kazakhstan,Turan University,Kazakhstan,1,False
+University of Leeds,United Kingdom,University of the West of Scotland,United Kingdom,1,False
+King’s College London,United Kingdom,University of Management and Technology,Pakistan,1,True
+Partners Healthcare Office of Graduate Medical Education,United States,Stanford University,United States,1,False
+University of Glasgow,United Kingdom,University of Strathclyde,United Kingdom,1,False
+Lucerne University of Applied Sciences and Arts,Switzerland,Technische Universität Dortmund,Germany,1,True
+Emory University,United States,"University of California, Los Angeles",United States,1,False
+Can Tho University,Viet Nam,Nam Can Tho University,Viet Nam,1,False
+Emory University,United States,University of North Carolina at Chapel Hill,United States,1,False
+Leibniz Institute for Psychology,Germany,University of Tübingen,Germany,1,False
+Karlsruhe University of Education,Germany,University of Tübingen,Germany,1,False
+Karlsruhe University of Education,Germany,Leibniz Institute for Psychology,Germany,1,False
+ETH Zurich,Switzerland,University of Tübingen,Germany,1,True
+ETH Zurich,Switzerland,Leibniz Institute for Psychology,Germany,1,True
+ETH Zurich,Switzerland,Karlsruhe University of Education,Germany,1,True
+Mahasarakham University,Thailand,Thailand National Sports University,Thailand,1,False
+Polytechnic University of Leiria,Portugal,University of Aveiro,Portugal,1,False
+Towson University,United States,Vanderbilt University,United States,1,False
+Radboud University,Netherlands,University of Twente,Netherlands,1,False
+Emory University,United States,Stanford University,United States,1,False
+Emory University,United States,Partners Healthcare Office of Graduate Medical Education,United States,1,False
+Emory University,United States,Michigan State University,United States,1,False
+Emory University,United States,Los Angeles Biomedical Research Institute,United States,1,False
+Emory University,United States,Harvard University,United States,1,False
+Emory University,United States,Georgetown University,United States,1,False
+Association of American Medical Colleges,United States,University of North Carolina at Chapel Hill,United States,1,False
+Changsha Normal University,China,Hunan Normal University,China,1,False
+La Trobe University,Australia,Sanata Dharma University,Indonesia,1,True
+Nazarbayev Intellectual Schools,Kazakhstan,S. Toraighyrov Pavlodar State University,Kazakhstan,1,False
+University of Almería,Spain,University of Málaga,Spain,1,False
+Universitas Jambi,Indonesia,Universitas Negeri Jakarta,Indonesia,1,False
+Universitas Islam Negeri Sumatera Utara,Indonesia,Universitas Negeri Jakarta,Indonesia,1,False
+Universitas Islam Negeri Sumatera Utara,Indonesia,Universitas Jambi,Indonesia,1,False
+Universitas Indraprasta PGRI,Indonesia,Universitas Jambi,Indonesia,1,False
+Universitas Indraprasta PGRI,Indonesia,Universitas Islam Negeri Sumatera Utara,Indonesia,1,False
+La Trobe University,Australia,Swinburne University of Technology Sarawak,Malaysia,1,True
+Shanghai International Studies University,China,University of New South Wales,Australia,1,True
+National Chi Nan University,Taiwan,New York University,United States,1,True
+Beijing Normal University,China,New York University,United States,1,True
+Beijing Normal University,China,National Chi Nan University,Taiwan,1,True
+University of Aberdeen,United Kingdom,York St John University,United Kingdom,1,False
+Liverpool Hope University,United Kingdom,York St John University,United Kingdom,1,False
+Liverpool Hope University,United Kingdom,University of Aberdeen,United Kingdom,1,False
+Oslo Metropolitan University,Norway,VIA University College,Denmark,1,True
+Murdoch University,Australia,University College London,United Kingdom,1,True
+Murdoch University,Australia,Queensland University of Technology,Australia,1,False
+Charles Darwin University,Australia,University College London,United Kingdom,1,True
+Charles Darwin University,Australia,Queensland University of Technology,Australia,1,False
+Charles Darwin University,Australia,Murdoch University,Australia,1,False
+INTI International University,Malaysia,University of Mount Union,United States,1,True
+Christ University,India,University of Mount Union,United States,1,True
+Christ University,India,INTI International University,Malaysia,1,True
+Queensland University of Technology,Australia,University College London,United Kingdom,1,True
+University of Newcastle (Australia),Australia,Western Sydney University,Australia,1,False
+Connect Child and Family Services,Australia,Western Sydney University,Australia,1,False
+Cukurova University,Turkey,Necmettin Erbakan University,Turkey,1,False
+Kazakh University of Transport Communication,Kazakhstan,Kh. Dosmukhamedov Atyrau University,Kazakhstan,1,False
+K. Zhubanov Aktobe Regional University,Kazakhstan,Kazakh University of Transport Communication,Kazakhstan,1,False
+Eurasian National University named Gumilev L.N.,Kazakhstan,Kh. Dosmukhamedov Atyrau University,Kazakhstan,1,False
+Eurasian National University named Gumilev L.N.,Kazakhstan,Kazakh University of Transport Communication,Kazakhstan,1,False
+Eurasian National University named Gumilev L.N.,Kazakhstan,K. Zhubanov Aktobe Regional University,Kazakhstan,1,False
+Escuela Superior Politécnica de Chimborazo,Ecuador,Universidad Nacional de Chimborazo,Ecuador,1,False
+Higher Education Evaluation & Accreditation Council of Taiwan,Taiwan,University of Iowa,United States,1,True
+Higher Education Evaluation & Accreditation Council of Taiwan,Taiwan,National Chengchi University,Taiwan,1,False
+Kairuki University,Tanzania,Muhimbili University of Health and Allied Sciences,Tanzania,1,False
+Aga Khan University,Tanzania,Muhimbili University of Health and Allied Sciences,Tanzania,1,False
+Aga Khan University,Tanzania,Kairuki University,Tanzania,1,False
+Gazi University,Turkey,Ondokuz Mayis University,Turkey,1,False
+Universidad Nacional de Chimborazo,Ecuador,Universidad de Granada,Spain,1,True
+Escuela Superior Politécnica de Chimborazo,Ecuador,Universidad de Granada,Spain,1,True
+National Chengchi University,Taiwan,University of Iowa,United States,1,True
+Universidad Nacional Jorge Basadre Grohmann,Peru,Universidad Privada de Tacna,Peru,1,False
+Universidad Nacional Jorge Basadre Grohmann,Peru,Universidad Nacional de San Agustín,Peru,1,False
+Escuela de Posgrado Newman,Peru,Universidad Privada de Tacna,Peru,1,False
+Escuela de Posgrado Newman,Peru,Universidad Nacional de San Agustín,Peru,1,False
+Escuela de Posgrado Newman,Peru,Universidad Nacional Jorge Basadre Grohmann,Peru,1,False
+University of Ioannina,Greece,University of Vienna,Austria,1,True
+University of Georgia,United States,University of Michigan,United States,1,False
+Rajamangala University of Technology Krungthep,Thailand,Rajamangala University of Technology Thanyaburi,Thailand,1,False
+Technical University of Manabí,Ecuador,University of Seville,Spain,1,True
+Technical University of Manabí,Ecuador,University of Jaén,Spain,1,True
+Sookmyung Women's University,South Korea,University of California Santa Barbara,United States,1,True
+King Salman Global Academy for Arabic Language,Saudi Arabia,King Saud University,Saudi Arabia,1,False
+Universidad César Vallejo,Peru,Universidad Peruana de Ciencias Aplicadas,Peru,1,False
+Centro Universitário Euro-Americano,Brazil,Universidad Peruana de Ciencias Aplicadas,Peru,1,True
+Centro Universitário Euro-Americano,Brazil,Universidad César Vallejo,Peru,1,True
+University College South Denmark,Denmark,VIA University College,Denmark,1,False
+University of Jaén,Spain,University of Seville,Spain,1,False
+Guiyang University,China,Rajamangala University of Technology Thanyaburi,Thailand,1,True
+Guiyang University,China,Rajamangala University of Technology Krungthep,Thailand,1,True
+Universidad Nacional Experimental Francisco de Miranda (UNEFM),Venezuela,Universidad Regional Autónoma de los Andes (UNIANDES),Ecuador,1,True
+Especialista en Gestión Universitaria,Ecuador,Universidad Regional Autónoma de los Andes (UNIANDES),Ecuador,1,False
+Especialista en Gestión Universitaria,Ecuador,Universidad Nacional Experimental Francisco de Miranda (UNEFM),Venezuela,1,True
+Institute of Public Administration and Research in Civil Protection,Ukraine,Sumy State Pedagogical University Named after A. S. Makarenko,Ukraine,1,False
+Nazarbayev Intellectual Schools,Kazakhstan,University of Cambridge,United Kingdom,1,True
+Almaty Branch of St. Petersburg University of Trade Unions,Kazakhstan,University of Cambridge,United Kingdom,1,True
+Universidad Nacional de San Agustín,Peru,Universidad Privada de Tacna,Peru,1,False
+Abai Kazakh National Pedagogical University,Kazakhstan,Nazarbayev Intellectual Schools,Kazakhstan,1,False
+Abai Kazakh National Pedagogical University,Kazakhstan,Almaty Branch of St. Petersburg University of Trade Unions,Kazakhstan,1,False
+Universiti Malaysia Sarawak,Malaysia,Universiti Teknologi MARA,Malaysia,1,False
+Henan University of Engineering,China,Universiti Teknologi MARA,Malaysia,1,True
+Henan University of Engineering,China,Universiti Malaysia Sarawak,Malaysia,1,True
+Hashemite University,Jordan,Ministry of Education - National School Uae,United Arab Emirates,1,True
+Al Ain University,United Arab Emirates,Ministry of Education - National School Uae,United Arab Emirates,1,False
+Al Ain University,United Arab Emirates,Hashemite University,Jordan,1,True
+Almaty Branch of St. Petersburg University of Trade Unions,Kazakhstan,Nazarbayev Intellectual Schools,Kazakhstan,1,False

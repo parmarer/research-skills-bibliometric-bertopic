@@ -1,0 +1,9 @@
+variant,vocab,Topic,mean_matched_jaccard
+unweighted fields,990,T1,0.521
+unweighted fields,990,T2,0.649
+unweighted fields,990,T3,0.472
+unweighted fields,990,T4,0.443
+max_df 0.50,990,T1,0.593
+max_df 0.50,990,T2,0.682
+max_df 0.50,990,T3,0.46
+max_df 0.50,990,T4,0.633

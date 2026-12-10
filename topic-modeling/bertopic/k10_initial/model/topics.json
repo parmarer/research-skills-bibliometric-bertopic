@@ -1,0 +1,1535 @@
+{
+  "topic_representations": {
+    "0": [
+      [
+        "faculty",
+        0.3712427998105647
+      ],
+      [
+        "medical",
+        0.36086219739591646
+      ],
+      [
+        "mentorship",
+        0.3445906495036013
+      ],
+      [
+        "funding",
+        0.3343651272224228
+      ],
+      [
+        "nursing",
+        0.3342735814078798
+      ],
+      [
+        "mentees",
+        0.3321861156057147
+      ],
+      [
+        "productivity",
+        0.33107198714104524
+      ],
+      [
+        "health",
+        0.3102946849392088
+      ],
+      [
+        "program",
+        0.306509310093909
+      ],
+      [
+        "interventions",
+        0.2970098712172053
+      ]
+    ],
+    "1": [
+      [
+        "action_research",
+        0.5590382397698497
+      ],
+      [
+        "action_research skills",
+        0.3703126071992479
+      ],
+      [
+        "mentoring",
+        0.3638428425473363
+      ],
+      [
+        "program",
+        0.36065066669828566
+      ],
+      [
+        "science",
+        0.3420102453335983
+      ],
+      [
+        "schools",
+        0.3388728240072525
+      ],
+      [
+        "professional_development program",
+        0.33828676192153057
+      ],
+      [
+        "professional_development",
+        0.3331014291678778
+      ],
+      [
+        "social",
+        0.3297364934479439
+      ],
+      [
+        "innovation",
+        0.32824704302419083
+      ]
+    ],
+    "2": [
+      [
+        "language",
+        0.45986240222784264
+      ],
+      [
+        "writing",
+        0.39980277922417906
+      ],
+      [
+        "chinese",
+        0.38776014404040277
+      ],
+      [
+        "agency",
+        0.37974984412014956
+      ],
+      [
+        "rural",
+        0.37102565315443875
+      ],
+      [
+        "english",
+        0.3565844987986371
+      ],
+      [
+        "academic writing",
+        0.33703957205121754
+      ],
+      [
+        "foreign",
+        0.33624801185855496
+      ],
+      [
+        "motivation",
+        0.33089965728641146
+      ],
+      [
+        "foreign language",
+        0.3264191088045027
+      ]
+    ],
+    "3": [
+      [
+        "research_competence",
+        0.4477230400910511
+      ],
+      [
+        "factor",
+        0.4241282768345724
+      ],
+      [
+        "competency",
+        0.3801094205782504
+      ],
+      [
+        "competence",
+        0.3700096846029788
+      ],
+      [
+        "scientific",
+        0.3648180385663025
+      ],
+      [
+        "validity",
+        0.36410900617540753
+      ],
+      [
+        "secondary",
+        0.3436417187424789
+      ],
+      [
+        "competencies",
+        0.3365037263118764
+      ],
+      [
+        "reliability",
+        0.3291121575534165
+      ],
+      [
+        "dimensions",
+        0.3219519253211914
+      ]
+    ],
+    "4": [
+      [
+        "student",
+        0.3967483120766538
+      ],
+      [
+        "modelling",
+        0.3882902400686211
+      ],
+      [
+        "teacher_educator",
+        0.38653533523961664
+      ],
+      [
+        "practitioner",
+        0.3730085907129705
+      ],
+      [
+        "research_literacy",
+        0.35014366768186095
+      ],
+      [
+        "practice",
+        0.33646755490316854
+      ],
+      [
+        "science",
+        0.3359779430315156
+      ],
+      [
+        "inquiry",
+        0.3297784569655299
+      ],
+      [
+        "role",
+        0.319711064424561
+      ],
+      [
+        "research_literacy science",
+        0.3050700219498743
+      ]
+    ],
+    "5": [
+      [
+        "digital",
+        0.5982779338350307
+      ],
+      [
+        "digital research_skill",
+        0.47608051736059065
+      ],
+      [
+        "information",
+        0.4668917438098495
+      ],
+      [
+        "technology",
+        0.4265914982072754
+      ],
+      [
+        "ict",
+        0.410559394076239
+      ],
+      [
+        "training",
+        0.3644780007102303
+      ],
+      [
+        "level",
+        0.35368926465178524
+      ],
+      [
+        "resources",
+        0.3524668702708347
+      ],
+      [
+        "virtual",
+        0.3443842999477627
+      ],
+      [
+        "confidence",
+        0.3432790228757314
+      ]
+    ],
+    "6": [
+      [
+        "teacher_education",
+        0.5807490313822143
+      ],
+      [
+        "research_capacity building",
+        0.569078428133245
+      ],
+      [
+        "building",
+        0.5489058319981889
+      ],
+      [
+        "research_capacity",
+        0.5238036932060072
+      ],
+      [
+        "building teacher_education",
+        0.4922151567163588
+      ],
+      [
+        "policy",
+        0.4706705066560161
+      ],
+      [
+        "research_capacity teacher_education",
+        0.4669562982241258
+      ],
+      [
+        "capacity_building",
+        0.4527088029848473
+      ],
+      [
+        "northern",
+        0.4464382596795902
+      ],
+      [
+        "teacher_education network",
+        0.42405240082181744
+      ]
+    ],
+    "7": [
+      [
+        "teacher_educator",
+        0.39297602758369227
+      ],
+      [
+        "profession",
+        0.38053774188010936
+      ],
+      [
+        "practice",
+        0.3789734503553377
+      ],
+      [
+        "teaching profession",
+        0.3765683870326819
+      ],
+      [
+        "learning",
+        0.3470749398314374
+      ],
+      [
+        "inclusive",
+        0.34597795178047364
+      ],
+      [
+        "informed",
+        0.3417751290437424
+      ],
+      [
+        "expansive learning",
+        0.3415468480872027
+      ],
+      [
+        "teacher_education",
+        0.3366366036352634
+      ],
+      [
+        "australian",
+        0.33379094907135104
+      ]
+    ],
+    "8": [
+      [
+        "publication",
+        0.5532472586579568
+      ],
+      [
+        "international",
+        0.5247078214088727
+      ],
+      [
+        "journals",
+        0.4893519586561402
+      ],
+      [
+        "workshop",
+        0.4379231334391832
+      ],
+      [
+        "academic staff",
+        0.4371276093293677
+      ],
+      [
+        "academic",
+        0.42049352423220704
+      ],
+      [
+        "reputable",
+        0.4142933506688404
+      ],
+      [
+        "writing",
+        0.41321817978121594
+      ],
+      [
+        "writing publication",
+        0.4048855127434675
+      ],
+      [
+        "staff",
+        0.4017259179462464
+      ]
+    ],
+    "9": [
+      [
+        "lecturers",
+        0.6966495102867867
+      ],
+      [
+        "non",
+        0.5848215818360548
+      ],
+      [
+        "non traditional",
+        0.5341065375962842
+      ],
+      [
+        "lecturers non",
+        0.519112801969162
+      ],
+      [
+        "staff competence",
+        0.519112801969162
+      ],
+      [
+        "models",
+        0.5066413739937883
+      ],
+      [
+        "profiles",
+        0.5041342639269901
+      ],
+      [
+        "traditional",
+        0.4882356933057789
+      ],
+      [
+        "traditional higher_education",
+        0.4878821499812807
+      ],
+      [
+        "swiss",
+        0.4878821499812807
+      ]
+    ]
+  },
+  "topics": [
+    2,
+    0,
+    0,
+    7,
+    2,
+    5,
+    3,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    5,
+    1,
+    0,
+    0,
+    0,
+    4,
+    4,
+    3,
+    5,
+    2,
+    8,
+    2,
+    2,
+    8,
+    3,
+    2,
+    4,
+    3,
+    0,
+    1,
+    9,
+    3,
+    3,
+    0,
+    7,
+    5,
+    0,
+    4,
+    3,
+    3,
+    6,
+    3,
+    7,
+    3,
+    4,
+    4,
+    0,
+    1,
+    1,
+    5,
+    1,
+    9,
+    8,
+    0,
+    4,
+    2,
+    3,
+    3,
+    9,
+    2,
+    4,
+    3,
+    1,
+    2,
+    4,
+    5,
+    5,
+    1,
+    2,
+    2,
+    4,
+    0,
+    9,
+    1,
+    5,
+    3,
+    3,
+    2,
+    0,
+    3,
+    3,
+    2,
+    7,
+    3,
+    2,
+    1,
+    5,
+    3,
+    0,
+    1,
+    5,
+    2,
+    2,
+    7,
+    5,
+    1,
+    7,
+    6,
+    7,
+    1,
+    2,
+    4,
+    2,
+    5,
+    2,
+    5,
+    3,
+    0,
+    8,
+    5,
+    1,
+    7,
+    1,
+    8,
+    7,
+    8,
+    6,
+    1,
+    0,
+    7,
+    7,
+    0,
+    6,
+    2,
+    2,
+    6,
+    0,
+    7,
+    2,
+    0,
+    4,
+    0,
+    7,
+    6,
+    4,
+    0,
+    0,
+    0,
+    2,
+    6,
+    5,
+    7,
+    7,
+    1,
+    0,
+    0,
+    2,
+    0,
+    6,
+    4,
+    6,
+    9,
+    0,
+    2,
+    7,
+    0,
+    7,
+    8,
+    0,
+    9,
+    3,
+    6,
+    0,
+    0,
+    1,
+    4,
+    1,
+    4,
+    0,
+    7,
+    4,
+    3,
+    4,
+    6,
+    9,
+    6,
+    6
+  ],
+  "topic_sizes": {
+    "2": 25,
+    "0": 31,
+    "7": 18,
+    "5": 15,
+    "3": 22,
+    "1": 22,
+    "4": 20,
+    "8": 7,
+    "9": 7,
+    "6": 13
+  },
+  "topic_mapper": [
+    [
+      -1,
+      -1,
+      -1
+    ],
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      2,
+      2,
+      8
+    ],
+    [
+      3,
+      3,
+      2
+    ],
+    [
+      4,
+      4,
+      9
+    ],
+    [
+      5,
+      5,
+      3
+    ],
+    [
+      6,
+      6,
+      5
+    ],
+    [
+      7,
+      7,
+      4
+    ],
+    [
+      8,
+      8,
+      7
+    ],
+    [
+      9,
+      9,
+      6
+    ]
+  ],
+  "topic_labels": {
+    "0": "0_faculty_medical_mentorship_funding",
+    "1": "1_action_research_action_research skills_mentoring_program",
+    "2": "2_language_writing_chinese_agency",
+    "3": "3_research_competence_factor_competency_competence",
+    "4": "4_student_modelling_teacher_educator_practitioner",
+    "5": "5_digital_digital research_skill_information_technology",
+    "6": "6_teacher_education_research_capacity building_building_research_capacity",
+    "7": "7_teacher_educator_profession_practice_teaching profession",
+    "8": "8_publication_international_journals_workshop",
+    "9": "9_lecturers_non_non traditional_lecturers non"
+  },
+  "custom_labels": null,
+  "_outliers": 0,
+  "topic_aspects": {
+    "KeyBERT": {
+      "0": [
+        [
+          "research_self_efficacy",
+          0.5418879985809326
+        ],
+        [
+          "academic staff",
+          0.49380648136138916
+        ],
+        [
+          "research_capacity",
+          0.4649272561073303
+        ],
+        [
+          "research_skill",
+          0.46130767464637756
+        ],
+        [
+          "faculty productivity",
+          0.4508424401283264
+        ],
+        [
+          "academics",
+          0.44746994972229004
+        ],
+        [
+          "junior faculty",
+          0.43905651569366455
+        ],
+        [
+          "academic",
+          0.42203977704048157
+        ],
+        [
+          "faculty members",
+          0.4212658703327179
+        ],
+        [
+          "mentors",
+          0.41004008054733276
+        ]
+      ],
+      "1": [
+        [
+          "practice action_research",
+          0.624014675617218
+        ],
+        [
+          "schools action_research",
+          0.6071624755859375
+        ],
+        [
+          "action_research practice",
+          0.603812038898468
+        ],
+        [
+          "action_research professional_development",
+          0.5934538245201111
+        ],
+        [
+          "skills action_research",
+          0.5693072080612183
+        ],
+        [
+          "participatory action_research",
+          0.5586916208267212
+        ],
+        [
+          "teaching practices",
+          0.543932318687439
+        ],
+        [
+          "teaching practice",
+          0.5380567312240601
+        ],
+        [
+          "action_research skills",
+          0.5359909534454346
+        ],
+        [
+          "pedagogical practices",
+          0.5357279777526855
+        ]
+      ],
+      "2": [
+        [
+          "teaching research_competence",
+          0.5910324454307556
+        ],
+        [
+          "research_literacy",
+          0.555708110332489
+        ],
+        [
+          "academic writing",
+          0.44619518518447876
+        ],
+        [
+          "language teacher_education",
+          0.42429250478744507
+        ],
+        [
+          "research_skill",
+          0.4053667187690735
+        ],
+        [
+          "academic",
+          0.38345178961753845
+        ],
+        [
+          "scholarly",
+          0.375593364238739
+        ],
+        [
+          "teaching",
+          0.3628914952278137
+        ],
+        [
+          "dissertation",
+          0.3537445366382599
+        ],
+        [
+          "language teaching",
+          0.3532527983188629
+        ]
+      ],
+      "3": [
+        [
+          "research_competence",
+          0.5019810795783997
+        ],
+        [
+          "functional research_competence",
+          0.4937446713447571
+        ],
+        [
+          "research_competence modern",
+          0.4744699001312256
+        ],
+        [
+          "pedagogical psychology",
+          0.4743543267250061
+        ],
+        [
+          "competencies",
+          0.47343116998672485
+        ],
+        [
+          "components research_competence",
+          0.4733782410621643
+        ],
+        [
+          "competency",
+          0.46897783875465393
+        ],
+        [
+          "competences",
+          0.4510654807090759
+        ],
+        [
+          "educational leaders",
+          0.44320887327194214
+        ],
+        [
+          "scientific research_skill",
+          0.4346466064453125
+        ]
+      ],
+      "4": [
+        [
+          "research_literacy science",
+          0.6107469797134399
+        ],
+        [
+          "research_literacy",
+          0.540737509727478
+        ],
+        [
+          "science teaching",
+          0.5320616364479065
+        ],
+        [
+          "teacher_educator professional_development",
+          0.5101916193962097
+        ],
+        [
+          "research_competence",
+          0.4975087344646454
+        ],
+        [
+          "institutes teacher_education",
+          0.4667901396751404
+        ],
+        [
+          "research_skill",
+          0.45627492666244507
+        ],
+        [
+          "fostering teacher_educator",
+          0.44863903522491455
+        ],
+        [
+          "teaching teacher_educator",
+          0.44848310947418213
+        ],
+        [
+          "professional growth",
+          0.44171881675720215
+        ]
+      ],
+      "5": [
+        [
+          "digital research_competence",
+          0.7223266363143921
+        ],
+        [
+          "digital research_skill",
+          0.6998989582061768
+        ],
+        [
+          "digital competencies",
+          0.6254140138626099
+        ],
+        [
+          "digital competences",
+          0.5994167923927307
+        ],
+        [
+          "digital competence",
+          0.5788891315460205
+        ],
+        [
+          "research_skill training",
+          0.5424661040306091
+        ],
+        [
+          "competencies research_competence",
+          0.5286094546318054
+        ],
+        [
+          "research_competence",
+          0.5193848609924316
+        ],
+        [
+          "research_skill",
+          0.4787331819534302
+        ],
+        [
+          "teaching competency",
+          0.45356836915016174
+        ]
+      ],
+      "6": [
+        [
+          "research_capacity teacher_education",
+          0.7909815311431885
+        ],
+        [
+          "educational research_capacity",
+          0.7089828252792358
+        ],
+        [
+          "capacity_building teacher_education",
+          0.7082405686378479
+        ],
+        [
+          "research_capacity building",
+          0.6351882219314575
+        ],
+        [
+          "learning research_capacity",
+          0.6307725310325623
+        ],
+        [
+          "professional_development research_capacity",
+          0.58770751953125
+        ],
+        [
+          "building teacher_education",
+          0.5547404289245605
+        ],
+        [
+          "capacity_building initiatives",
+          0.5463812351226807
+        ],
+        [
+          "build research_capacity",
+          0.5064495205879211
+        ],
+        [
+          "issues research_capacity",
+          0.4782501757144928
+        ]
+      ],
+      "7": [
+        [
+          "research_literacy",
+          0.53587406873703
+        ],
+        [
+          "pedagogy",
+          0.5144203901290894
+        ],
+        [
+          "academic practice",
+          0.5092276334762573
+        ],
+        [
+          "evidence teaching",
+          0.5024428367614746
+        ],
+        [
+          "teaching profession",
+          0.5019307136535645
+        ],
+        [
+          "educational practice",
+          0.48813050985336304
+        ],
+        [
+          "educational leadership",
+          0.47243955731391907
+        ],
+        [
+          "teaching",
+          0.43836843967437744
+        ],
+        [
+          "professional learning",
+          0.43209996819496155
+        ],
+        [
+          "teacher_education",
+          0.42744797468185425
+        ]
+      ],
+      "8": [
+        [
+          "writing publication",
+          0.5514636635780334
+        ],
+        [
+          "international publications",
+          0.5108835697174072
+        ],
+        [
+          "publication",
+          0.49258172512054443
+        ],
+        [
+          "publications",
+          0.4862719774246216
+        ],
+        [
+          "international academic",
+          0.4691191017627716
+        ],
+        [
+          "publication activities",
+          0.4624544382095337
+        ],
+        [
+          "academics",
+          0.4620972275733948
+        ],
+        [
+          "academic",
+          0.4511628746986389
+        ],
+        [
+          "academic staff",
+          0.43727266788482666
+        ],
+        [
+          "scholars",
+          0.42559903860092163
+        ]
+      ],
+      "9": [
+        [
+          "research_competence lecturers",
+          0.705819845199585
+        ],
+        [
+          "research_competence",
+          0.5697084069252014
+        ],
+        [
+          "universities teacher_education",
+          0.5531052350997925
+        ],
+        [
+          "academic staff",
+          0.5095638632774353
+        ],
+        [
+          "universities sciences",
+          0.49808162450790405
+        ],
+        [
+          "higher_education institutions",
+          0.4824971854686737
+        ],
+        [
+          "lecturers",
+          0.469110369682312
+        ],
+        [
+          "research_self_efficacy",
+          0.46207451820373535
+        ],
+        [
+          "academic",
+          0.4532724916934967
+        ],
+        [
+          "build research_capacity",
+          0.45155104994773865
+        ]
+      ]
+    },
+    "MMR": {
+      "0": [
+        [
+          "research_self_efficacy",
+          0.5418879985809326
+        ],
+        [
+          "academic staff",
+          0.49380648136138916
+        ],
+        [
+          "research_skill",
+          0.46130767464637756
+        ],
+        [
+          "faculty productivity",
+          0.4508424401283264
+        ],
+        [
+          "academics",
+          0.44746994972229004
+        ],
+        [
+          "junior faculty",
+          0.43905651569366455
+        ],
+        [
+          "mentors",
+          0.41004008054733276
+        ],
+        [
+          "supervision postgraduate",
+          0.3676953613758087
+        ],
+        [
+          "higher_education institutions",
+          0.3379465639591217
+        ],
+        [
+          "early career",
+          0.30076032876968384
+        ]
+      ],
+      "1": [
+        [
+          "practice action_research",
+          0.624014675617218
+        ],
+        [
+          "schools action_research",
+          0.6071624755859375
+        ],
+        [
+          "action_research practice",
+          0.603812038898468
+        ],
+        [
+          "action_research professional_development",
+          0.5934538245201111
+        ],
+        [
+          "skills action_research",
+          0.5693072080612183
+        ],
+        [
+          "participatory action_research",
+          0.5586916208267212
+        ],
+        [
+          "teaching practices",
+          0.543932318687439
+        ],
+        [
+          "training action_research",
+          0.5173473358154297
+        ],
+        [
+          "pedagogical",
+          0.46639329195022583
+        ],
+        [
+          "activity university",
+          0.33416086435317993
+        ]
+      ],
+      "2": [
+        [
+          "teaching research_competence",
+          0.5910324454307556
+        ],
+        [
+          "research_literacy",
+          0.555708110332489
+        ],
+        [
+          "academic writing",
+          0.44619518518447876
+        ],
+        [
+          "language teacher_education",
+          0.42429250478744507
+        ],
+        [
+          "academic",
+          0.38345178961753845
+        ],
+        [
+          "educational challenges",
+          0.3279237747192383
+        ],
+        [
+          "learning community",
+          0.30163195729255676
+        ],
+        [
+          "professional_development",
+          0.2343665361404419
+        ],
+        [
+          "professional identities",
+          0.23149603605270386
+        ],
+        [
+          "chinese university",
+          0.23030009865760803
+        ]
+      ],
+      "3": [
+        [
+          "research_competence",
+          0.5019810795783997
+        ],
+        [
+          "functional research_competence",
+          0.4937446713447571
+        ],
+        [
+          "pedagogical psychology",
+          0.4743543267250061
+        ],
+        [
+          "competencies",
+          0.47343116998672485
+        ],
+        [
+          "competences",
+          0.4510654807090759
+        ],
+        [
+          "scientific research_skill",
+          0.4346466064453125
+        ],
+        [
+          "interactive competency",
+          0.39979419112205505
+        ],
+        [
+          "psychology assessment",
+          0.38066738843917847
+        ],
+        [
+          "psychology",
+          0.2919269800186157
+        ],
+        [
+          "learning mentoring",
+          0.2653826177120209
+        ]
+      ],
+      "4": [
+        [
+          "research_literacy science",
+          0.6107469797134399
+        ],
+        [
+          "research_literacy",
+          0.540737509727478
+        ],
+        [
+          "science teaching",
+          0.5320616364479065
+        ],
+        [
+          "teacher_educator professional_development",
+          0.5101916193962097
+        ],
+        [
+          "research_competence",
+          0.4975087344646454
+        ],
+        [
+          "institutes teacher_education",
+          0.4667901396751404
+        ],
+        [
+          "fostering teacher_educator",
+          0.44863903522491455
+        ],
+        [
+          "teaching teacher_educator",
+          0.44848310947418213
+        ],
+        [
+          "professional growth",
+          0.44171881675720215
+        ],
+        [
+          "university science",
+          0.36834654211997986
+        ]
+      ],
+      "5": [
+        [
+          "digital research_competence",
+          0.7223266363143921
+        ],
+        [
+          "digital research_skill",
+          0.6998989582061768
+        ],
+        [
+          "digital competencies",
+          0.6254140138626099
+        ],
+        [
+          "digital competences",
+          0.5994167923927307
+        ],
+        [
+          "research_skill training",
+          0.5424661040306091
+        ],
+        [
+          "competencies research_competence",
+          0.5286094546318054
+        ],
+        [
+          "research_competence",
+          0.5193848609924316
+        ],
+        [
+          "information literacy",
+          0.36042749881744385
+        ],
+        [
+          "teaching staff",
+          0.33833396434783936
+        ],
+        [
+          "facto higher_education",
+          0.2883067727088928
+        ]
+      ],
+      "6": [
+        [
+          "research_capacity teacher_education",
+          0.7909815311431885
+        ],
+        [
+          "educational research_capacity",
+          0.7089828252792358
+        ],
+        [
+          "capacity_building teacher_education",
+          0.7082405686378479
+        ],
+        [
+          "research_capacity building",
+          0.6351882219314575
+        ],
+        [
+          "learning research_capacity",
+          0.6307725310325623
+        ],
+        [
+          "professional_development research_capacity",
+          0.58770751953125
+        ],
+        [
+          "building teacher_education",
+          0.5547404289245605
+        ],
+        [
+          "capacity_building initiatives",
+          0.5463812351226807
+        ],
+        [
+          "context teacher_education",
+          0.46816039085388184
+        ],
+        [
+          "initiative teacher_education",
+          0.4328243136405945
+        ]
+      ],
+      "7": [
+        [
+          "research_literacy",
+          0.53587406873703
+        ],
+        [
+          "pedagogy",
+          0.5144203901290894
+        ],
+        [
+          "academic practice",
+          0.5092276334762573
+        ],
+        [
+          "evidence teaching",
+          0.5024428367614746
+        ],
+        [
+          "teaching profession",
+          0.5019307136535645
+        ],
+        [
+          "educational practice",
+          0.48813050985336304
+        ],
+        [
+          "educational leadership",
+          0.47243955731391907
+        ],
+        [
+          "professional learning",
+          0.43209996819496155
+        ],
+        [
+          "teacher_education school",
+          0.4213666617870331
+        ],
+        [
+          "early childhood",
+          0.2529556453227997
+        ]
+      ],
+      "8": [
+        [
+          "writing publication",
+          0.5514636635780334
+        ],
+        [
+          "international publications",
+          0.5108835697174072
+        ],
+        [
+          "publications",
+          0.4862719774246216
+        ],
+        [
+          "international academic",
+          0.4691191017627716
+        ],
+        [
+          "academics",
+          0.4620972275733948
+        ],
+        [
+          "reputable journals",
+          0.4171590805053711
+        ],
+        [
+          "peer review",
+          0.41245779395103455
+        ],
+        [
+          "institutional support",
+          0.33848220109939575
+        ],
+        [
+          "internationalization",
+          0.2790481448173523
+        ],
+        [
+          "english",
+          0.2534888982772827
+        ]
+      ],
+      "9": [
+        [
+          "research_competence lecturers",
+          0.705819845199585
+        ],
+        [
+          "research_competence",
+          0.5697084069252014
+        ],
+        [
+          "universities teacher_education",
+          0.5531052350997925
+        ],
+        [
+          "academic staff",
+          0.5095638632774353
+        ],
+        [
+          "universities sciences",
+          0.49808162450790405
+        ],
+        [
+          "higher_education institutions",
+          0.4824971854686737
+        ],
+        [
+          "academic",
+          0.4532724916934967
+        ],
+        [
+          "traditional higher_education",
+          0.44963470101356506
+        ],
+        [
+          "universities support",
+          0.3845321536064148
+        ],
+        [
+          "vocational training",
+          0.32546335458755493
+        ]
+      ]
+    }
+  }
+}

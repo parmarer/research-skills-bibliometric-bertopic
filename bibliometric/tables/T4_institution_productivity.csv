@@ -1,0 +1,288 @@
+Institution,Rank,TP,TC,h_index,First_year,Last_year,CPP,Country,Intl_papers
+University of East London,1,6,115,5,2008,2019,19.17,United Kingdom,2
+Liverpool John Moores University,2,5,103,5,2008,2013,20.6,United Kingdom,1
+University College London,3,5,103,4,2008,2026,20.6,United Kingdom,2
+University of Glasgow,4,4,112,4,2008,2013,28.0,United Kingdom,0
+K. Zhubanov Aktobe Regional University,5,4,18,4,2022,2025,4.5,Kazakhstan,0
+University of Málaga,6,3,72,3,2020,2024,24.0,Spain,0
+Amsterdam University of Applied Sciences,7,3,45,3,2013,2021,15.0,Netherlands,0
+Queensland University of Technology,8,3,43,3,2014,2021,14.33,Australia,1
+University of Manchester,9,3,39,3,2009,2013,13.0,United Kingdom,1
+University of Cambridge,10,3,38,2,2008,2024,12.67,United Kingdom,2
+University of Melbourne,11,3,33,3,2009,2014,11.0,Australia,0
+Sultan Idris Education University,12,3,32,3,2022,2023,10.67,Malaysia,0
+University of the Philippines,13,3,20,3,2019,2024,6.67,Philippines,0
+Abai Kazakh National Pedagogical University,14,3,17,1,2023,2026,5.67,Kazakhstan,2
+Oslo Metropolitan University,15,3,16,2,2020,2026,5.33,Norway,2
+Baishev University,16,3,14,3,2022,2025,4.67,Kazakhstan,0
+Kh. Dosmukhamedov Atyrau University,17,3,12,3,2022,2025,4.0,Kazakhstan,0
+Charles Sturt University,18,2,122,2,2012,2016,61.0,Australia,0
+Western Sydney University,19,2,70,1,2009,2024,35.0,Australia,0
+Leeds Metropolitan University,20,2,64,2,2008,2009,32.0,United Kingdom,0
+Roehampton University,21,2,64,2,2008,2009,32.0,United Kingdom,0
+Windesheim University of Applied Sciences,22,2,57,2,2016,2016,28.5,Netherlands,0
+Norwegian University of Science and Technology,23,2,53,2,2016,2020,26.5,Norway,0
+University of Edinburgh,24,2,46,2,2008,2013,23.0,United Kingdom,0
+Universidad Autónoma de Madrid,25,2,45,2,2024,2024,22.5,Spain,0
+Kazan Federal University,26,2,36,2,2015,2015,18.0,Russian Federation,0
+Kazan National Research Technical University named after A. N. Tupolev,27,2,36,2,2015,2015,18.0,Russian Federation,0
+Kazan State Conservatoire (Academy) named after N. Zhiganov,28,2,36,2,2015,2015,18.0,Russian Federation,0
+Cukurova University,29,2,24,2,2015,2022,12.0,Turkey,0
+Muhimbili University of Health and Allied Sciences,30,2,21,2,2023,2025,10.5,Tanzania,0
+Nazarbayev Intellectual Schools,31,2,19,2,2023,2023,9.5,Kazakhstan,1
+Universitas Indraprasta PGRI,32,2,16,2,2020,2024,8.0,Indonesia,0
+Universitas Negeri Jakarta,33,2,16,2,2020,2024,8.0,Indonesia,0
+Cebu Technological University,34,2,12,2,2024,2025,6.0,Philippines,0
+Lucerne University of Applied Sciences and Arts,35,2,8,2,2022,2022,4.0,Switzerland,1
+Christ University,36,2,4,1,2024,2024,2.0,India,1
+University of Bisha,37,2,3,1,2023,2025,1.5,Saudi Arabia,0
+David Yellin Academic College of Education,38,2,2,1,2022,2024,1.0,Israel,0
+"Kibbutzim College of Education, Technology and the Arts",39,2,2,1,2022,2024,1.0,Israel,0
+MOFET Institute,40,2,2,1,2022,2024,1.0,Israel,0
+Philippine Normal University,41,2,2,1,2024,2025,1.0,Philippines,0
+Borys Grinchenko Kyiv Metropolitan University,42,2,0,0,2026,2027,0.0,Ukraine,0
+Mayo Clinic,43,1,120,1,2013,2013,120.0,United States,1
+McGill University,44,1,120,1,2013,2013,120.0,Canada,1
+Northern Arizona University,45,1,73,1,2017,2017,73.0,United States,0
+University of Arizona,46,1,73,1,2017,2017,73.0,United States,0
+Arizona State University,47,1,43,1,2021,2021,43.0,United States,0
+University of Strathclyde,48,1,42,1,2009,2009,42.0,United Kingdom,0
+Mindanao State University,49,1,36,1,2018,2018,36.0,Philippines,1
+Walailak University,50,1,36,1,2018,2018,36.0,Thailand,1
+Center for Education Research and Development EdLab Aisa,51,1,33,1,2020,2020,33.0,Viet Nam,0
+Dong Thap University,52,1,33,1,2020,2020,33.0,Viet Nam,0
+Duy Tan University,53,1,33,1,2020,2020,33.0,Viet Nam,0
+Phu Xuan University,54,1,33,1,2020,2020,33.0,Viet Nam,0
+Thai Nguyen University of Education,55,1,33,1,2020,2020,33.0,Viet Nam,0
+Vietnam Academy for Ethnic Minorities,56,1,33,1,2020,2020,33.0,Viet Nam,0
+Vietnam Journal of Education,57,1,33,1,2020,2020,33.0,Viet Nam,0
+Keele University,58,1,32,1,2007,2007,32.0,United Kingdom,0
+Swansea University,59,1,32,1,2007,2007,32.0,United Kingdom,0
+Trinity College Dublin,60,1,31,1,2014,2014,31.0,Ireland,0
+University of Leeds,61,1,31,1,2011,2011,31.0,United Kingdom,0
+University of the West of Scotland,62,1,31,1,2011,2011,31.0,United Kingdom,0
+Association of American Medical Colleges,63,1,30,1,2010,2010,30.0,United States,0
+Emory University,64,1,30,1,2010,2010,30.0,United States,0
+Georgetown University,65,1,30,1,2010,2010,30.0,United States,0
+Harvard University,66,1,30,1,2010,2010,30.0,United States,0
+Los Angeles Biomedical Research Institute,67,1,30,1,2010,2010,30.0,United States,0
+Michigan State University,68,1,30,1,2010,2010,30.0,United States,0
+Partners Healthcare Office of Graduate Medical Education,69,1,30,1,2010,2010,30.0,United States,0
+Stanford University,70,1,30,1,2010,2010,30.0,United States,0
+Sultan Qaboos University,71,1,30,1,2021,2021,30.0,Oman,0
+"University of California, Los Angeles",72,1,30,1,2010,2010,30.0,United States,0
+University of North Carolina at Chapel Hill,73,1,30,1,2010,2010,30.0,United States,0
+University of Oxford,74,1,29,1,2021,2021,29.0,United Kingdom,0
+University of Almería,75,1,27,1,2020,2020,27.0,Spain,0
+Centro Universitário Euro-Americano,76,1,23,1,2022,2022,23.0,Brazil,1
+Universidad César Vallejo,77,1,23,1,2022,2022,23.0,Peru,1
+Universidad Peruana de Ciencias Aplicadas,78,1,23,1,2022,2022,23.0,Peru,1
+Amur State University,79,1,22,1,2015,2015,22.0,Russian Federation,0
+Arnhem & Nijmegen University of Applied Sciences,80,1,21,1,2016,2016,21.0,Netherlands,0
+Fontys University,81,1,21,1,2016,2016,21.0,Netherlands,0
+Swansea Metropolitan University,82,1,21,1,2009,2009,21.0,United Kingdom,0
+Trinity University College,83,1,21,1,2009,2009,21.0,United Kingdom,0
+University of Georgia,84,1,21,1,2024,2024,21.0,United States,0
+University of Michigan,85,1,21,1,2024,2024,21.0,United States,0
+University of Portsmouth,86,1,21,1,2009,2009,21.0,United Kingdom,0
+Duke University,87,1,19,1,2012,2012,19.0,United States,0
+Durham VA Geriatrics Research Education and Clinical Center,88,1,19,1,2012,2012,19.0,United States,0
+University of Queensland,89,1,19,1,2017,2017,19.0,Australia,0
+University of Technology Sydney,90,1,19,1,2017,2017,19.0,Australia,0
+Catholic University of Health and Allied Sciences,91,1,18,1,2023,2023,18.0,Tanzania,0
+Charles Darwin University,92,1,18,1,2021,2021,18.0,Australia,1
+Kilimanjaro Christian Medical University College,93,1,18,1,2023,2023,18.0,Tanzania,0
+Murdoch University,94,1,18,1,2021,2021,18.0,Australia,1
+University of Amsterdam,95,1,18,1,2013,2013,18.0,Netherlands,0
+University of Limerick,96,1,18,1,2015,2015,18.0,Ireland,0
+Sichuan Agricultural University,97,1,17,1,2024,2024,17.0,China,1
+University of Auckland,98,1,17,1,2024,2024,17.0,New Zealand,1
+University of Electronic Science and Technology of China,99,1,17,1,2024,2024,17.0,China,1
+Almaty Branch of St. Petersburg University of Trade Unions,100,1,15,1,2023,2023,15.0,Kazakhstan,1
+Durban University of Technology,101,1,15,1,2012,2012,15.0,South Africa,0
+Shanghai International Studies University,102,1,15,1,2022,2022,15.0,China,1
+University of Johannesburg,103,1,15,1,2012,2012,15.0,South Africa,0
+University of New South Wales,104,1,15,1,2022,2022,15.0,Australia,1
+Kazan Cooperative Institute (Branch) of the Russian University of Cooperation,105,1,14,1,2015,2015,14.0,Russian Federation,0
+Naberezhnye Chelny Institute of Social-Pedagogical Technologies and Resources,106,1,14,1,2015,2015,14.0,Russian Federation,0
+Queen's University Belfast,107,1,14,1,2009,2009,14.0,United Kingdom,0
+Universidad Católica de Cuenca,108,1,14,1,2024,2024,14.0,Ecuador,0
+University of Alabama,109,1,14,1,2011,2011,14.0,United States,0
+Weizmann Institute of Science,110,1,14,1,2018,2018,14.0,Israel,0
+Necmettin Erbakan University,111,1,13,1,2022,2022,13.0,Turkey,0
+"Unspecified organisation (Bath, UK)",112,1,13,1,2012,2012,13.0,United Kingdom,0
+KU Leuven,113,1,12,1,2019,2019,12.0,Belgium,1
+ETH Zurich,114,1,11,1,2023,2023,11.0,Switzerland,1
+Kahramanmaras Sutcu Imam University,115,1,11,1,2015,2015,11.0,Turkey,0
+Karlsruhe University of Education,116,1,11,1,2023,2023,11.0,Germany,1
+Leibniz Institute for Psychology,117,1,11,1,2023,2023,11.0,Germany,1
+University of KwaZulu-Natal,118,1,11,1,2014,2014,11.0,South Africa,0
+University of Tübingen,119,1,11,1,2023,2023,11.0,Germany,1
+Cape-Peninsula University of Technology,120,1,9,1,2021,2021,9.0,South Africa,0
+Kingston University London,121,1,9,1,2023,2023,9.0,United Kingdom,0
+University of Ioannina,122,1,9,1,2024,2024,9.0,Greece,1
+University of Santo Tomas,123,1,9,1,2021,2021,9.0,Philippines,0
+University of Southampton,124,1,9,1,2017,2017,9.0,United Kingdom,0
+University of Vienna,125,1,9,1,2024,2024,9.0,Austria,1
+Deakin University,126,1,8,1,2019,2019,8.0,Australia,0
+Universitas Islam Negeri Sumatera Utara,127,1,8,1,2024,2024,8.0,Indonesia,0
+Universitas Jambi,128,1,8,1,2024,2024,8.0,Indonesia,0
+Radboud University,129,1,7,1,2025,2025,7.0,Netherlands,0
+Universidad Autónoma Metropolitana,130,1,7,1,2013,2013,7.0,Mexico,0
+Universidad Nacional Autónoma de México,131,1,7,1,2013,2013,7.0,Mexico,0
+University of Twente,132,1,7,1,2025,2025,7.0,Netherlands,0
+Bournemouth University,133,1,6,1,2012,2012,6.0,United Kingdom,0
+Dr. B.R. Ambedkar National Institute of Technology,134,1,6,1,2019,2019,6.0,India,0
+La Trobe University,135,1,6,1,2024,2024,6.0,Australia,1
+Lovely Professional University,136,1,6,1,2019,2019,6.0,India,0
+Sanata Dharma University,137,1,6,1,2024,2024,6.0,Indonesia,1
+Swinburne University of Technology Sarawak,138,1,6,1,2024,2024,6.0,Malaysia,1
+Universidad Autonoma de Chile,139,1,6,1,2023,2023,6.0,Chile,0
+Universitas Pendidikan Indonesia,140,1,6,1,2022,2022,6.0,Indonesia,0
+Colorado Family Medicine Residencies,141,1,5,1,2017,2017,5.0,United States,1
+Durham University,142,1,5,1,2022,2022,5.0,United Kingdom,1
+Education Research Consultant,143,1,5,1,2013,2013,5.0,United States,1
+Hivos,144,1,5,1,2017,2017,5.0,Zimbabwe,1
+Independent Consultant,145,1,5,1,2011,2011,5.0,Singapore,0
+Inholland University of Applied Sciences,146,1,5,1,2021,2021,5.0,Netherlands,0
+Institute of Public Administration and Research in Civil Protection,147,1,5,1,2024,2024,5.0,Ukraine,0
+Kennesaw State University,148,1,5,1,2022,2022,5.0,United States,0
+Saskatchewan Polytechnic,149,1,5,1,2019,2019,5.0,Canada,0
+Sumy State Pedagogical University Named after A. S. Makarenko,150,1,5,1,2024,2024,5.0,Ukraine,0
+Taylor’s University Malaysia,151,1,5,1,2022,2022,5.0,Malaysia,0
+Universitat Autònoma de Barcelona,152,1,5,1,2022,2022,5.0,Spain,1
+University of Colorado Anschutz Medical Campus,153,1,5,1,2017,2017,5.0,United States,1
+University of Colorado Denver,154,1,5,1,2017,2017,5.0,United States,1
+University of Zimbabwe,155,1,5,1,2017,2017,5.0,Zimbabwe,1
+Australian Catholic University,156,1,4,1,2012,2012,4.0,Australia,0
+Battambang Teacher Education College,157,1,4,1,2025,2025,4.0,Cambodia,0
+China University of Geosciences (Wuhan),158,1,4,1,2025,2025,4.0,China,0
+Curtin Elementary School (Philippines),159,1,4,1,2024,2024,4.0,Philippines,0
+Escuela de Posgrado Newman,160,1,4,1,2024,2024,4.0,Peru,0
+Eurasian National University named Gumilev L.N.,161,1,4,1,2022,2022,4.0,Kazakhstan,0
+Hokkaido University of Education,162,1,4,1,2019,2019,4.0,Japan,1
+INTI International University,163,1,4,1,2024,2024,4.0,Malaysia,1
+Imam Khomeini International University,164,1,4,1,2025,2025,4.0,Iran,0
+Indian Institute of Technology Kanpur,165,1,4,1,2025,2025,4.0,India,0
+Islamic Azad University,166,1,4,1,2025,2025,4.0,Iran,0
+Japan Society for Promotion of Science (JSPS),167,1,4,1,2019,2019,4.0,Japan,1
+Jimei University,168,1,4,1,2025,2025,4.0,China,0
+Kazakh University of Transport Communication,169,1,4,1,2022,2022,4.0,Kazakhstan,0
+Ministry of National Education of the Republic of Türkiye,170,1,4,1,2025,2025,4.0,Turkey,0
+Northern Iloilo Polytechnic State College,171,1,4,1,2019,2019,4.0,Philippines,1
+S. Toraighyrov Pavlodar State University,172,1,4,1,2023,2023,4.0,Kazakhstan,0
+Shantou University,173,1,4,1,2025,2025,4.0,China,0
+Southern Leyte State University,174,1,4,1,2024,2024,4.0,Philippines,0
+Technische Universität Dortmund,175,1,4,1,2022,2022,4.0,Germany,1
+Universidad Nacional Jorge Basadre Grohmann,176,1,4,1,2024,2024,4.0,Peru,0
+Universidad Nacional de San Agustín,177,1,4,1,2024,2024,4.0,Peru,0
+Universidad Privada de Tacna,178,1,4,1,2024,2024,4.0,Peru,0
+University of Mount Union,179,1,4,1,2024,2024,4.0,United States,1
+University of Northern Philippines,180,1,4,1,2024,2024,4.0,Philippines,0
+University of Thessaly,181,1,4,1,2026,2026,4.0,Greece,0
+University of Turku,182,1,4,1,2024,2024,4.0,Finland,1
+Aga Khan University,183,1,3,1,2025,2025,3.0,Tanzania,0
+Changsha Normal University,184,1,3,1,2023,2023,3.0,China,0
+Emirates College for Advanced Education,185,1,3,1,2022,2022,3.0,United Arab Emirates,1
+Gazi University,186,1,3,1,2023,2023,3.0,Turkey,0
+Hunan Normal University,187,1,3,1,2023,2023,3.0,China,0
+Kairuki University,188,1,3,1,2025,2025,3.0,Tanzania,0
+Mahidol University,189,1,3,1,2022,2022,3.0,Thailand,1
+Ondokuz Mayis University,190,1,3,1,2023,2023,3.0,Turkey,0
+Sookmyung Women's University,191,1,3,1,2025,2025,3.0,South Korea,1
+Tarbiat Modares University,192,1,3,1,2025,2025,3.0,Iran,1
+University of California Santa Barbara,193,1,3,1,2025,2025,3.0,United States,1
+University of Delta,194,1,3,1,2024,2024,3.0,Nigeria,0
+University of Malaya,195,1,3,1,2025,2025,3.0,Malaysia,1
+Western Oregon University,196,1,3,1,2022,2022,3.0,United States,1
+Adam Mickiewicz University,197,1,2,1,2014,2014,2.0,Poland,0
+Aix-Marseille Université,198,1,2,1,2016,2016,2.0,France,1
+Department of Education (Philippines),199,1,2,1,2021,2021,2.0,Philippines,0
+HU University of Applied Sciences Utrecht,200,1,2,1,2025,2025,2.0,Netherlands,0
+Henan University of Engineering,201,1,2,1,2024,2024,2.0,China,1
+Mkwawa University College of Education,202,1,2,1,2025,2025,2.0,Tanzania,0
+Nueva Vizcaya State University,203,1,2,1,2021,2021,2.0,Philippines,0
+Qatar University,204,1,2,1,2025,2025,2.0,Qatar,0
+Sakhnin College,205,1,2,1,2018,2018,2.0,Israel,0
+Shahid Beheshti University,206,1,2,1,2024,2024,2.0,Iran,0
+Umeå University,207,1,2,1,2008,2008,2.0,Sweden,0
+Universitas Mulawarman,208,1,2,1,2022,2022,2.0,Indonesia,0
+Universiti Malaysia Sarawak,209,1,2,1,2024,2024,2.0,Malaysia,1
+Universiti Teknologi MARA,210,1,2,1,2024,2024,2.0,Malaysia,1
+University of Bari,211,1,2,1,2016,2016,2.0,Italy,1
+University of Science and Technology of Southern Philippines,212,1,2,1,2025,2025,2.0,Philippines,0
+University of Sunderland,213,1,2,1,2020,2020,2.0,United Kingdom,0
+Beijing Normal University,214,1,1,1,2020,2020,1.0,China,1
+Canterbury Christ Church University,215,1,1,1,2012,2012,1.0,United Kingdom,0
+Curtin University,216,1,1,1,2011,2011,1.0,Australia,0
+Escuela Superior Politécnica de Chimborazo,217,1,1,1,2024,2024,1.0,Ecuador,1
+Especialista en Gestión Universitaria,218,1,1,1,2025,2025,1.0,Ecuador,1
+Farhangian University,219,1,1,1,2024,2024,1.0,Iran,0
+Florida Atlantic University,220,1,1,1,2024,2024,1.0,United States,0
+Kazakh National Women's Pedagogical University,221,1,1,1,2026,2026,1.0,Kazakhstan,0
+Kerman University of Medical Sciences,222,1,1,1,2020,2020,1.0,Iran,0
+King Salman Global Academy for Arabic Language,223,1,1,1,2025,2025,1.0,Saudi Arabia,0
+King Saud University,224,1,1,1,2025,2025,1.0,Saudi Arabia,0
+Krirk University,225,1,1,1,2024,2024,1.0,Thailand,0
+National Chi Nan University,226,1,1,1,2020,2020,1.0,Taiwan,1
+New York University,227,1,1,1,2020,2020,1.0,United States,1
+Salem State University,228,1,1,1,2025,2025,1.0,United States,1
+Towson University,229,1,1,1,2023,2023,1.0,United States,0
+Turan University,230,1,1,1,2024,2024,1.0,Kazakhstan,1
+Universidad Nacional Experimental Francisco de Miranda (UNEFM),231,1,1,1,2025,2025,1.0,Venezuela,1
+Universidad Nacional de Chimborazo,232,1,1,1,2024,2024,1.0,Ecuador,1
+Universidad Regional Autónoma de los Andes (UNIANDES),233,1,1,1,2025,2025,1.0,Ecuador,1
+Universidad de Granada,234,1,1,1,2024,2024,1.0,Spain,1
+Universidad de Guanajuato,235,1,1,1,2025,2025,1.0,Mexico,1
+University of Oslo,236,1,1,1,2024,2024,1.0,Norway,0
+Vanderbilt University,237,1,1,1,2023,2023,1.0,United States,0
+Vietnam National University Ho Chi Minh City,238,1,1,1,2025,2025,1.0,Viet Nam,0
+Visayas State University,239,1,1,1,2025,2025,1.0,Philippines,0
+Wright State University,240,1,1,1,2010,2010,1.0,United States,0
+Al Ain University,241,1,0,0,2022,2022,0.0,United Arab Emirates,1
+Can Tho University,242,1,0,0,2026,2026,0.0,Viet Nam,0
+Connect Child and Family Services,243,1,0,0,2024,2024,0.0,Australia,0
+Damietta University,244,1,0,0,2017,2017,0.0,Egypt,1
+Davao Oriental State University,245,1,0,0,2025,2025,0.0,Philippines,0
+"Education Data, Research and Evaluation in Nigeria (EDOREN)",246,1,0,0,2023,2023,0.0,Nigeria,0
+Emerson University Multan,247,1,0,0,2026,2026,0.0,Pakistan,1
+Guiyang University,248,1,0,0,2026,2026,0.0,China,1
+Hashemite University,249,1,0,0,2022,2022,0.0,Jordan,1
+Higher Education Evaluation & Accreditation Council of Taiwan,250,1,0,0,2026,2026,0.0,Taiwan,1
+Isabela State University,251,1,0,0,2026,2026,0.0,Philippines,0
+King’s College London,252,1,0,0,2026,2026,0.0,United Kingdom,1
+Linköping University,253,1,0,0,2026,2026,0.0,Sweden,1
+Liverpool Hope University,254,1,0,0,2026,2026,0.0,United Kingdom,0
+MSU—Tawi-Tawi College of Technology and Oceanography,255,1,0,0,2025,2025,0.0,Philippines,0
+Mahasarakham University,256,1,0,0,2026,2026,0.0,Thailand,0
+Maqsut Narikbayev University,257,1,0,0,2026,2026,0.0,Kazakhstan,0
+Ministry of Education - National School Uae,258,1,0,0,2022,2022,0.0,United Arab Emirates,1
+Nam Can Tho University,259,1,0,0,2026,2026,0.0,Viet Nam,0
+National Chengchi University,260,1,0,0,2026,2026,0.0,Taiwan,1
+National Institute of Technology Tiruchirappalli,261,1,0,0,2026,2026,0.0,India,0
+Polytechnic University of Leiria,262,1,0,0,2026,2026,0.0,Portugal,0
+Prince Sattam bin Abdul Aziz University,263,1,0,0,2017,2017,0.0,Saudi Arabia,1
+Rajamangala University of Technology Krungthep,264,1,0,0,2026,2026,0.0,Thailand,1
+Rajamangala University of Technology Thanyaburi,265,1,0,0,2026,2026,0.0,Thailand,1
+Rīga Stradiņš University,266,1,0,0,2026,2026,0.0,Latvia,0
+Suan Sunandha Rajabhat University,267,1,0,0,2026,2026,0.0,Thailand,1
+Technical University of Manabí,268,1,0,0,2026,2026,0.0,Ecuador,1
+Thailand National Sports University,269,1,0,0,2026,2026,0.0,Thailand,0
+Universitas Islam Negeri Sunan Kudus,270,1,0,0,2026,2026,0.0,Indonesia,0
+Universitas Negeri Malang,271,1,0,0,2026,2026,0.0,Indonesia,0
+Universiti Teknologi Malaysia,272,1,0,0,2015,2015,0.0,Malaysia,0
+University College South Denmark,273,1,0,0,2026,2026,0.0,Denmark,1
+University of Aberdeen,274,1,0,0,2026,2026,0.0,United Kingdom,0
+University of Aveiro,275,1,0,0,2026,2026,0.0,Portugal,0
+University of Iowa,276,1,0,0,2026,2026,0.0,United States,1
+University of Jaén,277,1,0,0,2026,2026,0.0,Spain,1
+University of Latvia,278,1,0,0,2026,2026,0.0,Latvia,0
+University of Management and Technology,279,1,0,0,2026,2026,0.0,Pakistan,1
+University of Newcastle (Australia),280,1,0,0,2024,2024,0.0,Australia,0
+University of Seville,281,1,0,0,2026,2026,0.0,Spain,1
+VIA University College,282,1,0,0,2026,2026,0.0,Denmark,1
+Western Mindanao State University,283,1,0,0,2026,2026,0.0,Philippines,0
+York St John University,284,1,0,0,2026,2026,0.0,United Kingdom,0
+Zhejiang Normal University,285,1,0,0,2026,2026,0.0,China,0
+Zhejiang Provincial Special Education Guidance Center,286,1,0,0,2026,2026,0.0,China,1
+Zhengzhou Tourism College,287,1,0,0,2026,2026,0.0,China,1

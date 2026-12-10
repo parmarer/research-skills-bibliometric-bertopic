@@ -1,0 +1,1994 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="weight" attr.type="long"/>
+<key id="d2" for="node" attr.name="cluster" attr.type="long"/>
+<key id="d1" for="node" attr.name="country" attr.type="string"/>
+<key id="d0" for="node" attr.name="documents" attr.type="long"/>
+<graph edgedefault="undirected"><node id="University of East London">
+  <data key="d0">6</data>
+  <data key="d1">United Kingdom</data>
+  <data key="d2">1</data>
+</node>
+<node id="Liverpool John Moores University">
+  <data key="d0">5</data>
+  <data key="d1">United Kingdom</data>
+  <data key="d2">1</data>
+</node>
+<node id="University College London">
+  <data key="d0">5</data>
+  <data key="d1">United Kingdom</data>
+  <data key="d2">1</data>
+</node>
+<node id="University of Glasgow">
+  <data key="d0">4</data>
+  <data key="d1">United Kingdom</data>
+  <data key="d2">1</data>
+</node>
+<node id="K. Zhubanov Aktobe Regional University">
+  <data key="d0">4</data>
+  <data key="d1">Kazakhstan</data>
+  <data key="d2">6</data>
+</node>
+<node id="University of Málaga">
+  <data key="d0">3</data>
+  <data key="d1">Spain</data>
+  <data key="d2">35</data>
+</node>
+<node id="Amsterdam University of Applied Sciences">
+  <data key="d0">3</data>
+  <data key="d1">Netherlands</data>
+  <data key="d2">13</data>
+</node>
+<node id="Queensland University of Technology">
+  <data key="d0">3</data>
+  <data key="d1">Australia</data>
+  <data key="d2">1</data>
+</node>
+<node id="University of Manchester">
+  <data key="d0">3</data>
+  <data key="d1">United Kingdom</data>
+  <data key="d2">1</data>
+</node>
+<node id="University of Cambridge">
+  <data key="d0">3</data>
+  <data key="d1">United Kingdom</data>
+  <data key="d2">1</data>
+</node>
+<node id="Sultan Idris Education University">
+  <data key="d0">3</data>
+  <data key="d1">Malaysia</data>
+  <data key="d2">63</data>
+</node>
+<node id="University of the Philippines">
+  <data key="d0">3</data>
+  <data key="d1">Philippines</data>
+  <data key="d2">38</data>
+</node>
+<node id="Abai Kazakh National Pedagogical University">
+  <data key="d0">3</data>
+  <data key="d1">Kazakhstan</data>
+  <data key="d2">1</data>
+</node>
+<node id="Oslo Metropolitan University">
+  <data key="d0">3</data>
+  <data key="d1">Norway</data>
+  <data key="d2">8</data>
+</node>
+<node id="Baishev University">
+  <data key="d0">3</data>
+  <data key="d1">Kazakhstan</data>
+  <data key="d2">6</data>
+</node>
+<node id="Kh. Dosmukhamedov Atyrau University">
+  <data key="d0">3</data>
+  <data key="d1">Kazakhstan</data>
+  <data key="d2">6</data>
+</node>
+<node id="Western Sydney University">
+  <data key="d0">2</data>
+  <data key="d1">Australia</data>
+  <data key="d2">19</data>
+</node>
+<node id="Leeds Metropolitan University">
+  <data key="d0">2</data>
+  <data key="d1">United Kingdom</data>
+  <data key="d2">1</data>
+</node>
+<node id="Roehampton University">
+  <data key="d0">2</data>
+  <data key="d1">United Kingdom</data>
+  <data key="d2">1</data>
+</node>
+<node id="Windesheim University of Applied Sciences">
+  <data key="d0">2</data>
+  <data key="d1">Netherlands</data>
+  <data key="d2">14</data>
+</node>
+<node id="University of Edinburgh">
+  <data key="d0">2</data>
+  <data key="d1">United Kingdom</data>
+  <data key="d2">1</data>
+</node>
+<node id="Universidad Autónoma de Madrid">
+  <data key="d0">2</data>
+  <data key="d1">Spain</data>
+  <data key="d2">35</data>
+</node>
+<node id="Kazan Federal University">
+  <data key="d0">2</data>
+  <data key="d1">Russian Federation</data>
+  <data key="d2">4</data>
+</node>
+<node id="Kazan National Research Technical University named after A. N. Tupolev">
+  <data key="d0">2</data>
+  <data key="d1">Russian Federation</data>
+  <data key="d2">4</data>
+</node>
+<node id="Kazan State Conservatoire (Academy) named after N. Zhiganov">
+  <data key="d0">2</data>
+  <data key="d1">Russian Federation</data>
+  <data key="d2">4</data>
+</node>
+<node id="Cukurova University">
+  <data key="d0">2</data>
+  <data key="d1">Turkey</data>
+  <data key="d2">20</data>
+</node>
+<node id="Muhimbili University of Health and Allied Sciences">
+  <data key="d0">2</data>
+  <data key="d1">Tanzania</data>
+  <data key="d2">5</data>
+</node>
+<node id="Nazarbayev Intellectual Schools">
+  <data key="d0">2</data>
+  <data key="d1">Kazakhstan</data>
+  <data key="d2">1</data>
+</node>
+<node id="Universitas Indraprasta PGRI">
+  <data key="d0">2</data>
+  <data key="d1">Indonesia</data>
+  <data key="d2">11</data>
+</node>
+<node id="Universitas Negeri Jakarta">
+  <data key="d0">2</data>
+  <data key="d1">Indonesia</data>
+  <data key="d2">11</data>
+</node>
+<node id="Cebu Technological University">
+  <data key="d0">2</data>
+  <data key="d1">Philippines</data>
+  <data key="d2">38</data>
+</node>
+<node id="Lucerne University of Applied Sciences and Arts">
+  <data key="d0">2</data>
+  <data key="d1">Switzerland</data>
+  <data key="d2">51</data>
+</node>
+<node id="Christ University">
+  <data key="d0">2</data>
+  <data key="d1">India</data>
+  <data key="d2">18</data>
+</node>
+<node id="David Yellin Academic College of Education">
+  <data key="d0">2</data>
+  <data key="d1">Israel</data>
+  <data key="d2">22</data>
+</node>
+<node id="Kibbutzim College of Education, Technology and the Arts">
+  <data key="d0">2</data>
+  <data key="d1">Israel</data>
+  <data key="d2">22</data>
+</node>
+<node id="MOFET Institute">
+  <data key="d0">2</data>
+  <data key="d1">Israel</data>
+  <data key="d2">22</data>
+</node>
+<node id="Philippine Normal University">
+  <data key="d0">2</data>
+  <data key="d1">Philippines</data>
+  <data key="d2">56</data>
+</node>
+<node id="Mayo Clinic">
+  <data key="d0">1</data>
+  <data key="d1">United States</data>
+  <data key="d2">53</data>
+</node>
+<node id="McGill University">
+  <data key="d0">1</data>
+  <data key="d1">Canada</data>
+  <data key="d2">53</data>
+</node>
+<node id="Northern Arizona University">
+  <data key="d0">1</data>
+  <data key="d1">United States</data>
+  <data key="d2">55</data>
+</node>
+<node id="University of Arizona">
+  <data key="d0">1</data>
+  <data key="d1">United States</data>
+  <data key="d2">55</data>
+</node>
+<node id="University of Strathclyde">
+  <data key="d0">1</data>
+  <data key="d1">United Kingdom</data>
+  <data key="d2">1</data>
+</node>
+<node id="Mindanao State University">
+  <data key="d0">1</data>
+  <data key="d1">Philippines</data>
+  <data key="d2">54</data>
+</node>
+<node id="Walailak University">
+  <data key="d0">1</data>
+  <data key="d1">Thailand</data>
+  <data key="d2">54</data>
+</node>
+<node id="Center for Education Research and Development EdLab Aisa">
+  <data key="d0">1</data>
+  <data key="d1">Viet Nam</data>
+  <data key="d2">3</data>
+</node>
+<node id="Dong Thap University">
+  <data key="d0">1</data>
+  <data key="d1">Viet Nam</data>
+  <data key="d2">3</data>
+</node>
+<node id="Duy Tan University">
+  <data key="d0">1</data>
+  <data key="d1">Viet Nam</data>
+  <data key="d2">3</data>
+</node>
+<node id="Phu Xuan University">
+  <data key="d0">1</data>
+  <data key="d1">Viet Nam</data>
+  <data key="d2">3</data>
+</node>
+<node id="Thai Nguyen University of Education">
+  <data key="d0">1</data>
+  <data key="d1">Viet Nam</data>
+  <data key="d2">3</data>
+</node>
+<node id="Vietnam Academy for Ethnic Minorities">
+  <data key="d0">1</data>
+  <data key="d1">Viet Nam</data>
+  <data key="d2">3</data>
+</node>
+<node id="Vietnam Journal of Education">
+  <data key="d0">1</data>
+  <data key="d1">Viet Nam</data>
+  <data key="d2">3</data>
+</node>
+<node id="Keele University">
+  <data key="d0">1</data>
+  <data key="d1">United Kingdom</data>
+  <data key="d2">49</data>
+</node>
+<node id="Swansea University">
+  <data key="d0">1</data>
+  <data key="d1">United Kingdom</data>
+  <data key="d2">49</data>
+</node>
+<node id="University of Leeds">
+  <data key="d0">1</data>
+  <data key="d1">United Kingdom</data>
+  <data key="d2">71</data>
+</node>
+<node id="University of the West of Scotland">
+  <data key="d0">1</data>
+  <data key="d1">United Kingdom</data>
+  <data key="d2">71</data>
+</node>
+<node id="Association of American Medical Colleges">
+  <data key="d0">1</data>
+  <data key="d1">United States</data>
+  <data key="d2">2</data>
+</node>
+<node id="Emory University">
+  <data key="d0">1</data>
+  <data key="d1">United States</data>
+  <data key="d2">2</data>
+</node>
+<node id="Georgetown University">
+  <data key="d0">1</data>
+  <data key="d1">United States</data>
+  <data key="d2">2</data>
+</node>
+<node id="Harvard University">
+  <data key="d0">1</data>
+  <data key="d1">United States</data>
+  <data key="d2">2</data>
+</node>
+<node id="Los Angeles Biomedical Research Institute">
+  <data key="d0">1</data>
+  <data key="d1">United States</data>
+  <data key="d2">2</data>
+</node>
+<node id="Michigan State University">
+  <data key="d0">1</data>
+  <data key="d1">United States</data>
+  <data key="d2">2</data>
+</node>
+<node id="Partners Healthcare Office of Graduate Medical Education">
+  <data key="d0">1</data>
+  <data key="d1">United States</data>
+  <data key="d2">2</data>
+</node>
+<node id="Stanford University">
+  <data key="d0">1</data>
+  <data key="d1">United States</data>
+  <data key="d2">2</data>
+</node>
+<node id="University of California, Los Angeles">
+  <data key="d0">1</data>
+  <data key="d1">United States</data>
+  <data key="d2">2</data>
+</node>
+<node id="University of North Carolina at Chapel Hill">
+  <data key="d0">1</data>
+  <data key="d1">United States</data>
+  <data key="d2">2</data>
+</node>
+<node id="University of Almería">
+  <data key="d0">1</data>
+  <data key="d1">Spain</data>
+  <data key="d2">35</data>
+</node>
+<node id="Centro Universitário Euro-Americano">
+  <data key="d0">1</data>
+  <data key="d1">Brazil</data>
+  <data key="d2">16</data>
+</node>
+<node id="Universidad César Vallejo">
+  <data key="d0">1</data>
+  <data key="d1">Peru</data>
+  <data key="d2">16</data>
+</node>
+<node id="Universidad Peruana de Ciencias Aplicadas">
+  <data key="d0">1</data>
+  <data key="d1">Peru</data>
+  <data key="d2">16</data>
+</node>
+<node id="Amur State University">
+  <data key="d0">1</data>
+  <data key="d1">Russian Federation</data>
+  <data key="d2">4</data>
+</node>
+<node id="Arnhem &amp; Nijmegen University of Applied Sciences">
+  <data key="d0">1</data>
+  <data key="d1">Netherlands</data>
+  <data key="d2">14</data>
+</node>
+<node id="Fontys University">
+  <data key="d0">1</data>
+  <data key="d1">Netherlands</data>
+  <data key="d2">14</data>
+</node>
+<node id="Swansea Metropolitan University">
+  <data key="d0">1</data>
+  <data key="d1">United Kingdom</data>
+  <data key="d2">64</data>
+</node>
+<node id="Trinity University College">
+  <data key="d0">1</data>
+  <data key="d1">United Kingdom</data>
+  <data key="d2">64</data>
+</node>
+<node id="University of Georgia">
+  <data key="d0">1</data>
+  <data key="d1">United States</data>
+  <data key="d2">69</data>
+</node>
+<node id="University of Michigan">
+  <data key="d0">1</data>
+  <data key="d1">United States</data>
+  <data key="d2">69</data>
+</node>
+<node id="University of Portsmouth">
+  <data key="d0">1</data>
+  <data key="d1">United Kingdom</data>
+  <data key="d2">1</data>
+</node>
+<node id="Duke University">
+  <data key="d0">1</data>
+  <data key="d1">United States</data>
+  <data key="d2">43</data>
+</node>
+<node id="Durham VA Geriatrics Research Education and Clinical Center">
+  <data key="d0">1</data>
+  <data key="d1">United States</data>
+  <data key="d2">43</data>
+</node>
+<node id="University of Queensland">
+  <data key="d0">1</data>
+  <data key="d1">Australia</data>
+  <data key="d2">72</data>
+</node>
+<node id="University of Technology Sydney">
+  <data key="d0">1</data>
+  <data key="d1">Australia</data>
+  <data key="d2">72</data>
+</node>
+<node id="Catholic University of Health and Allied Sciences">
+  <data key="d0">1</data>
+  <data key="d1">Tanzania</data>
+  <data key="d2">5</data>
+</node>
+<node id="Charles Darwin University">
+  <data key="d0">1</data>
+  <data key="d1">Australia</data>
+  <data key="d2">1</data>
+</node>
+<node id="Kilimanjaro Christian Medical University College">
+  <data key="d0">1</data>
+  <data key="d1">Tanzania</data>
+  <data key="d2">5</data>
+</node>
+<node id="Murdoch University">
+  <data key="d0">1</data>
+  <data key="d1">Australia</data>
+  <data key="d2">1</data>
+</node>
+<node id="University of Amsterdam">
+  <data key="d0">1</data>
+  <data key="d1">Netherlands</data>
+  <data key="d2">13</data>
+</node>
+<node id="Sichuan Agricultural University">
+  <data key="d0">1</data>
+  <data key="d1">China</data>
+  <data key="d2">32</data>
+</node>
+<node id="University of Auckland">
+  <data key="d0">1</data>
+  <data key="d1">New Zealand</data>
+  <data key="d2">32</data>
+</node>
+<node id="University of Electronic Science and Technology of China">
+  <data key="d0">1</data>
+  <data key="d1">China</data>
+  <data key="d2">32</data>
+</node>
+<node id="Almaty Branch of St. Petersburg University of Trade Unions">
+  <data key="d0">1</data>
+  <data key="d1">Kazakhstan</data>
+  <data key="d2">1</data>
+</node>
+<node id="Durban University of Technology">
+  <data key="d0">1</data>
+  <data key="d1">South Africa</data>
+  <data key="d2">44</data>
+</node>
+<node id="Shanghai International Studies University">
+  <data key="d0">1</data>
+  <data key="d1">China</data>
+  <data key="d2">61</data>
+</node>
+<node id="University of Johannesburg">
+  <data key="d0">1</data>
+  <data key="d1">South Africa</data>
+  <data key="d2">44</data>
+</node>
+<node id="University of New South Wales">
+  <data key="d0">1</data>
+  <data key="d1">Australia</data>
+  <data key="d2">61</data>
+</node>
+<node id="Kazan Cooperative Institute (Branch) of the Russian University of Cooperation">
+  <data key="d0">1</data>
+  <data key="d1">Russian Federation</data>
+  <data key="d2">4</data>
+</node>
+<node id="Naberezhnye Chelny Institute of Social-Pedagogical Technologies and Resources">
+  <data key="d0">1</data>
+  <data key="d1">Russian Federation</data>
+  <data key="d2">4</data>
+</node>
+<node id="Necmettin Erbakan University">
+  <data key="d0">1</data>
+  <data key="d1">Turkey</data>
+  <data key="d2">20</data>
+</node>
+<node id="KU Leuven">
+  <data key="d0">1</data>
+  <data key="d1">Belgium</data>
+  <data key="d2">1</data>
+</node>
+<node id="ETH Zurich">
+  <data key="d0">1</data>
+  <data key="d1">Switzerland</data>
+  <data key="d2">9</data>
+</node>
+<node id="Kahramanmaras Sutcu Imam University">
+  <data key="d0">1</data>
+  <data key="d1">Turkey</data>
+  <data key="d2">20</data>
+</node>
+<node id="Karlsruhe University of Education">
+  <data key="d0">1</data>
+  <data key="d1">Germany</data>
+  <data key="d2">9</data>
+</node>
+<node id="Leibniz Institute for Psychology">
+  <data key="d0">1</data>
+  <data key="d1">Germany</data>
+  <data key="d2">9</data>
+</node>
+<node id="University of Tübingen">
+  <data key="d0">1</data>
+  <data key="d1">Germany</data>
+  <data key="d2">9</data>
+</node>
+<node id="University of Ioannina">
+  <data key="d0">1</data>
+  <data key="d1">Greece</data>
+  <data key="d2">70</data>
+</node>
+<node id="University of Vienna">
+  <data key="d0">1</data>
+  <data key="d1">Austria</data>
+  <data key="d2">70</data>
+</node>
+<node id="Universitas Islam Negeri Sumatera Utara">
+  <data key="d0">1</data>
+  <data key="d1">Indonesia</data>
+  <data key="d2">11</data>
+</node>
+<node id="Universitas Jambi">
+  <data key="d0">1</data>
+  <data key="d1">Indonesia</data>
+  <data key="d2">11</data>
+</node>
+<node id="Radboud University">
+  <data key="d0">1</data>
+  <data key="d1">Netherlands</data>
+  <data key="d2">58</data>
+</node>
+<node id="Universidad Autónoma Metropolitana">
+  <data key="d0">1</data>
+  <data key="d1">Mexico</data>
+  <data key="d2">67</data>
+</node>
+<node id="Universidad Nacional Autónoma de México">
+  <data key="d0">1</data>
+  <data key="d1">Mexico</data>
+  <data key="d2">67</data>
+</node>
+<node id="University of Twente">
+  <data key="d0">1</data>
+  <data key="d1">Netherlands</data>
+  <data key="d2">58</data>
+</node>
+<node id="Dr. B.R. Ambedkar National Institute of Technology">
+  <data key="d0">1</data>
+  <data key="d1">India</data>
+  <data key="d2">42</data>
+</node>
+<node id="La Trobe University">
+  <data key="d0">1</data>
+  <data key="d1">Australia</data>
+  <data key="d2">30</data>
+</node>
+<node id="Lovely Professional University">
+  <data key="d0">1</data>
+  <data key="d1">India</data>
+  <data key="d2">42</data>
+</node>
+<node id="Sanata Dharma University">
+  <data key="d0">1</data>
+  <data key="d1">Indonesia</data>
+  <data key="d2">30</data>
+</node>
+<node id="Swinburne University of Technology Sarawak">
+  <data key="d0">1</data>
+  <data key="d1">Malaysia</data>
+  <data key="d2">30</data>
+</node>
+<node id="Colorado Family Medicine Residencies">
+  <data key="d0">1</data>
+  <data key="d1">United States</data>
+  <data key="d2">7</data>
+</node>
+<node id="Durham University">
+  <data key="d0">1</data>
+  <data key="d1">United Kingdom</data>
+  <data key="d2">45</data>
+</node>
+<node id="Education Research Consultant">
+  <data key="d0">1</data>
+  <data key="d1">United States</data>
+  <data key="d2">1</data>
+</node>
+<node id="Hivos">
+  <data key="d0">1</data>
+  <data key="d1">Zimbabwe</data>
+  <data key="d2">7</data>
+</node>
+<node id="Inholland University of Applied Sciences">
+  <data key="d0">1</data>
+  <data key="d1">Netherlands</data>
+  <data key="d2">13</data>
+</node>
+<node id="Institute of Public Administration and Research in Civil Protection">
+  <data key="d0">1</data>
+  <data key="d1">Ukraine</data>
+  <data key="d2">48</data>
+</node>
+<node id="Sumy State Pedagogical University Named after A. S. Makarenko">
+  <data key="d0">1</data>
+  <data key="d1">Ukraine</data>
+  <data key="d2">48</data>
+</node>
+<node id="Taylor’s University Malaysia">
+  <data key="d0">1</data>
+  <data key="d1">Malaysia</data>
+  <data key="d2">63</data>
+</node>
+<node id="Universitat Autònoma de Barcelona">
+  <data key="d0">1</data>
+  <data key="d1">Spain</data>
+  <data key="d2">45</data>
+</node>
+<node id="University of Colorado Anschutz Medical Campus">
+  <data key="d0">1</data>
+  <data key="d1">United States</data>
+  <data key="d2">7</data>
+</node>
+<node id="University of Colorado Denver">
+  <data key="d0">1</data>
+  <data key="d1">United States</data>
+  <data key="d2">7</data>
+</node>
+<node id="University of Zimbabwe">
+  <data key="d0">1</data>
+  <data key="d1">Zimbabwe</data>
+  <data key="d2">7</data>
+</node>
+<node id="China University of Geosciences (Wuhan)">
+  <data key="d0">1</data>
+  <data key="d1">China</data>
+  <data key="d2">17</data>
+</node>
+<node id="Curtin Elementary School (Philippines)">
+  <data key="d0">1</data>
+  <data key="d1">Philippines</data>
+  <data key="d2">21</data>
+</node>
+<node id="Escuela de Posgrado Newman">
+  <data key="d0">1</data>
+  <data key="d1">Peru</data>
+  <data key="d2">10</data>
+</node>
+<node id="Eurasian National University named Gumilev L.N.">
+  <data key="d0">1</data>
+  <data key="d1">Kazakhstan</data>
+  <data key="d2">6</data>
+</node>
+<node id="Hokkaido University of Education">
+  <data key="d0">1</data>
+  <data key="d1">Japan</data>
+  <data key="d2">29</data>
+</node>
+<node id="INTI International University">
+  <data key="d0">1</data>
+  <data key="d1">Malaysia</data>
+  <data key="d2">18</data>
+</node>
+<node id="Imam Khomeini International University">
+  <data key="d0">1</data>
+  <data key="d1">Iran</data>
+  <data key="d2">47</data>
+</node>
+<node id="Islamic Azad University">
+  <data key="d0">1</data>
+  <data key="d1">Iran</data>
+  <data key="d2">47</data>
+</node>
+<node id="Japan Society for Promotion of Science (JSPS)">
+  <data key="d0">1</data>
+  <data key="d1">Japan</data>
+  <data key="d2">29</data>
+</node>
+<node id="Jimei University">
+  <data key="d0">1</data>
+  <data key="d1">China</data>
+  <data key="d2">17</data>
+</node>
+<node id="Kazakh University of Transport Communication">
+  <data key="d0">1</data>
+  <data key="d1">Kazakhstan</data>
+  <data key="d2">6</data>
+</node>
+<node id="Northern Iloilo Polytechnic State College">
+  <data key="d0">1</data>
+  <data key="d1">Philippines</data>
+  <data key="d2">29</data>
+</node>
+<node id="S. Toraighyrov Pavlodar State University">
+  <data key="d0">1</data>
+  <data key="d1">Kazakhstan</data>
+  <data key="d2">1</data>
+</node>
+<node id="Shantou University">
+  <data key="d0">1</data>
+  <data key="d1">China</data>
+  <data key="d2">17</data>
+</node>
+<node id="Southern Leyte State University">
+  <data key="d0">1</data>
+  <data key="d1">Philippines</data>
+  <data key="d2">21</data>
+</node>
+<node id="Technische Universität Dortmund">
+  <data key="d0">1</data>
+  <data key="d1">Germany</data>
+  <data key="d2">51</data>
+</node>
+<node id="Universidad Nacional Jorge Basadre Grohmann">
+  <data key="d0">1</data>
+  <data key="d1">Peru</data>
+  <data key="d2">10</data>
+</node>
+<node id="Universidad Nacional de San Agustín">
+  <data key="d0">1</data>
+  <data key="d1">Peru</data>
+  <data key="d2">10</data>
+</node>
+<node id="Universidad Privada de Tacna">
+  <data key="d0">1</data>
+  <data key="d1">Peru</data>
+  <data key="d2">10</data>
+</node>
+<node id="University of Mount Union">
+  <data key="d0">1</data>
+  <data key="d1">United States</data>
+  <data key="d2">18</data>
+</node>
+<node id="University of Northern Philippines">
+  <data key="d0">1</data>
+  <data key="d1">Philippines</data>
+  <data key="d2">21</data>
+</node>
+<node id="University of Turku">
+  <data key="d0">1</data>
+  <data key="d1">Finland</data>
+  <data key="d2">8</data>
+</node>
+<node id="Aga Khan University">
+  <data key="d0">1</data>
+  <data key="d1">Tanzania</data>
+  <data key="d2">5</data>
+</node>
+<node id="Changsha Normal University">
+  <data key="d0">1</data>
+  <data key="d1">China</data>
+  <data key="d2">39</data>
+</node>
+<node id="Emirates College for Advanced Education">
+  <data key="d0">1</data>
+  <data key="d1">United Arab Emirates</data>
+  <data key="d2">23</data>
+</node>
+<node id="Gazi University">
+  <data key="d0">1</data>
+  <data key="d1">Turkey</data>
+  <data key="d2">46</data>
+</node>
+<node id="Hunan Normal University">
+  <data key="d0">1</data>
+  <data key="d1">China</data>
+  <data key="d2">39</data>
+</node>
+<node id="Kairuki University">
+  <data key="d0">1</data>
+  <data key="d1">Tanzania</data>
+  <data key="d2">5</data>
+</node>
+<node id="Mahidol University">
+  <data key="d0">1</data>
+  <data key="d1">Thailand</data>
+  <data key="d2">23</data>
+</node>
+<node id="Ondokuz Mayis University">
+  <data key="d0">1</data>
+  <data key="d1">Turkey</data>
+  <data key="d2">46</data>
+</node>
+<node id="Sookmyung Women's University">
+  <data key="d0">1</data>
+  <data key="d1">South Korea</data>
+  <data key="d2">62</data>
+</node>
+<node id="Tarbiat Modares University">
+  <data key="d0">1</data>
+  <data key="d1">Iran</data>
+  <data key="d2">65</data>
+</node>
+<node id="University of California Santa Barbara">
+  <data key="d0">1</data>
+  <data key="d1">United States</data>
+  <data key="d2">62</data>
+</node>
+<node id="University of Malaya">
+  <data key="d0">1</data>
+  <data key="d1">Malaysia</data>
+  <data key="d2">65</data>
+</node>
+<node id="Western Oregon University">
+  <data key="d0">1</data>
+  <data key="d1">United States</data>
+  <data key="d2">23</data>
+</node>
+<node id="Aix-Marseille Université">
+  <data key="d0">1</data>
+  <data key="d1">France</data>
+  <data key="d2">36</data>
+</node>
+<node id="Department of Education (Philippines)">
+  <data key="d0">1</data>
+  <data key="d1">Philippines</data>
+  <data key="d2">41</data>
+</node>
+<node id="Henan University of Engineering">
+  <data key="d0">1</data>
+  <data key="d1">China</data>
+  <data key="d2">27</data>
+</node>
+<node id="Nueva Vizcaya State University">
+  <data key="d0">1</data>
+  <data key="d1">Philippines</data>
+  <data key="d2">41</data>
+</node>
+<node id="Universiti Malaysia Sarawak">
+  <data key="d0">1</data>
+  <data key="d1">Malaysia</data>
+  <data key="d2">27</data>
+</node>
+<node id="Universiti Teknologi MARA">
+  <data key="d0">1</data>
+  <data key="d1">Malaysia</data>
+  <data key="d2">27</data>
+</node>
+<node id="University of Bari">
+  <data key="d0">1</data>
+  <data key="d1">Italy</data>
+  <data key="d2">36</data>
+</node>
+<node id="Beijing Normal University">
+  <data key="d0">1</data>
+  <data key="d1">China</data>
+  <data key="d2">15</data>
+</node>
+<node id="Escuela Superior Politécnica de Chimborazo">
+  <data key="d0">1</data>
+  <data key="d1">Ecuador</data>
+  <data key="d2">24</data>
+</node>
+<node id="Especialista en Gestión Universitaria">
+  <data key="d0">1</data>
+  <data key="d1">Ecuador</data>
+  <data key="d2">25</data>
+</node>
+<node id="Kazakh National Women's Pedagogical University">
+  <data key="d0">1</data>
+  <data key="d1">Kazakhstan</data>
+  <data key="d2">1</data>
+</node>
+<node id="King Salman Global Academy for Arabic Language">
+  <data key="d0">1</data>
+  <data key="d1">Saudi Arabia</data>
+  <data key="d2">50</data>
+</node>
+<node id="King Saud University">
+  <data key="d0">1</data>
+  <data key="d1">Saudi Arabia</data>
+  <data key="d2">50</data>
+</node>
+<node id="National Chi Nan University">
+  <data key="d0">1</data>
+  <data key="d1">Taiwan</data>
+  <data key="d2">15</data>
+</node>
+<node id="New York University">
+  <data key="d0">1</data>
+  <data key="d1">United States</data>
+  <data key="d2">15</data>
+</node>
+<node id="Salem State University">
+  <data key="d0">1</data>
+  <data key="d1">United States</data>
+  <data key="d2">60</data>
+</node>
+<node id="Towson University">
+  <data key="d0">1</data>
+  <data key="d1">United States</data>
+  <data key="d2">66</data>
+</node>
+<node id="Turan University">
+  <data key="d0">1</data>
+  <data key="d1">Kazakhstan</data>
+  <data key="d2">1</data>
+</node>
+<node id="Universidad Nacional Experimental Francisco de Miranda (UNEFM)">
+  <data key="d0">1</data>
+  <data key="d1">Venezuela</data>
+  <data key="d2">25</data>
+</node>
+<node id="Universidad Nacional de Chimborazo">
+  <data key="d0">1</data>
+  <data key="d1">Ecuador</data>
+  <data key="d2">24</data>
+</node>
+<node id="Universidad Regional Autónoma de los Andes (UNIANDES)">
+  <data key="d0">1</data>
+  <data key="d1">Ecuador</data>
+  <data key="d2">25</data>
+</node>
+<node id="Universidad de Granada">
+  <data key="d0">1</data>
+  <data key="d1">Spain</data>
+  <data key="d2">24</data>
+</node>
+<node id="Universidad de Guanajuato">
+  <data key="d0">1</data>
+  <data key="d1">Mexico</data>
+  <data key="d2">60</data>
+</node>
+<node id="Vanderbilt University">
+  <data key="d0">1</data>
+  <data key="d1">United States</data>
+  <data key="d2">66</data>
+</node>
+<node id="Visayas State University">
+  <data key="d0">1</data>
+  <data key="d1">Philippines</data>
+  <data key="d2">56</data>
+</node>
+<node id="Al Ain University">
+  <data key="d0">1</data>
+  <data key="d1">United Arab Emirates</data>
+  <data key="d2">12</data>
+</node>
+<node id="Can Tho University">
+  <data key="d0">1</data>
+  <data key="d1">Viet Nam</data>
+  <data key="d2">37</data>
+</node>
+<node id="Connect Child and Family Services">
+  <data key="d0">1</data>
+  <data key="d1">Australia</data>
+  <data key="d2">19</data>
+</node>
+<node id="Damietta University">
+  <data key="d0">1</data>
+  <data key="d1">Egypt</data>
+  <data key="d2">40</data>
+</node>
+<node id="Emerson University Multan">
+  <data key="d0">1</data>
+  <data key="d1">Pakistan</data>
+  <data key="d2">1</data>
+</node>
+<node id="Guiyang University">
+  <data key="d0">1</data>
+  <data key="d1">China</data>
+  <data key="d2">26</data>
+</node>
+<node id="Hashemite University">
+  <data key="d0">1</data>
+  <data key="d1">Jordan</data>
+  <data key="d2">12</data>
+</node>
+<node id="Higher Education Evaluation &amp; Accreditation Council of Taiwan">
+  <data key="d0">1</data>
+  <data key="d1">Taiwan</data>
+  <data key="d2">28</data>
+</node>
+<node id="King’s College London">
+  <data key="d0">1</data>
+  <data key="d1">United Kingdom</data>
+  <data key="d2">1</data>
+</node>
+<node id="Linköping University">
+  <data key="d0">1</data>
+  <data key="d1">Sweden</data>
+  <data key="d2">8</data>
+</node>
+<node id="Liverpool Hope University">
+  <data key="d0">1</data>
+  <data key="d1">United Kingdom</data>
+  <data key="d2">31</data>
+</node>
+<node id="Mahasarakham University">
+  <data key="d0">1</data>
+  <data key="d1">Thailand</data>
+  <data key="d2">52</data>
+</node>
+<node id="Ministry of Education - National School Uae">
+  <data key="d0">1</data>
+  <data key="d1">United Arab Emirates</data>
+  <data key="d2">12</data>
+</node>
+<node id="Nam Can Tho University">
+  <data key="d0">1</data>
+  <data key="d1">Viet Nam</data>
+  <data key="d2">37</data>
+</node>
+<node id="National Chengchi University">
+  <data key="d0">1</data>
+  <data key="d1">Taiwan</data>
+  <data key="d2">28</data>
+</node>
+<node id="Polytechnic University of Leiria">
+  <data key="d0">1</data>
+  <data key="d1">Portugal</data>
+  <data key="d2">57</data>
+</node>
+<node id="Prince Sattam bin Abdul Aziz University">
+  <data key="d0">1</data>
+  <data key="d1">Saudi Arabia</data>
+  <data key="d2">40</data>
+</node>
+<node id="Rajamangala University of Technology Krungthep">
+  <data key="d0">1</data>
+  <data key="d1">Thailand</data>
+  <data key="d2">26</data>
+</node>
+<node id="Rajamangala University of Technology Thanyaburi">
+  <data key="d0">1</data>
+  <data key="d1">Thailand</data>
+  <data key="d2">26</data>
+</node>
+<node id="Rīga Stradiņš University">
+  <data key="d0">1</data>
+  <data key="d1">Latvia</data>
+  <data key="d2">59</data>
+</node>
+<node id="Suan Sunandha Rajabhat University">
+  <data key="d0">1</data>
+  <data key="d1">Thailand</data>
+  <data key="d2">33</data>
+</node>
+<node id="Technical University of Manabí">
+  <data key="d0">1</data>
+  <data key="d1">Ecuador</data>
+  <data key="d2">34</data>
+</node>
+<node id="Thailand National Sports University">
+  <data key="d0">1</data>
+  <data key="d1">Thailand</data>
+  <data key="d2">52</data>
+</node>
+<node id="Universitas Islam Negeri Sunan Kudus">
+  <data key="d0">1</data>
+  <data key="d1">Indonesia</data>
+  <data key="d2">68</data>
+</node>
+<node id="Universitas Negeri Malang">
+  <data key="d0">1</data>
+  <data key="d1">Indonesia</data>
+  <data key="d2">68</data>
+</node>
+<node id="University College South Denmark">
+  <data key="d0">1</data>
+  <data key="d1">Denmark</data>
+  <data key="d2">8</data>
+</node>
+<node id="University of Aberdeen">
+  <data key="d0">1</data>
+  <data key="d1">United Kingdom</data>
+  <data key="d2">31</data>
+</node>
+<node id="University of Aveiro">
+  <data key="d0">1</data>
+  <data key="d1">Portugal</data>
+  <data key="d2">57</data>
+</node>
+<node id="University of Iowa">
+  <data key="d0">1</data>
+  <data key="d1">United States</data>
+  <data key="d2">28</data>
+</node>
+<node id="University of Jaén">
+  <data key="d0">1</data>
+  <data key="d1">Spain</data>
+  <data key="d2">34</data>
+</node>
+<node id="University of Latvia">
+  <data key="d0">1</data>
+  <data key="d1">Latvia</data>
+  <data key="d2">59</data>
+</node>
+<node id="University of Management and Technology">
+  <data key="d0">1</data>
+  <data key="d1">Pakistan</data>
+  <data key="d2">1</data>
+</node>
+<node id="University of Newcastle (Australia)">
+  <data key="d0">1</data>
+  <data key="d1">Australia</data>
+  <data key="d2">19</data>
+</node>
+<node id="University of Seville">
+  <data key="d0">1</data>
+  <data key="d1">Spain</data>
+  <data key="d2">34</data>
+</node>
+<node id="VIA University College">
+  <data key="d0">1</data>
+  <data key="d1">Denmark</data>
+  <data key="d2">8</data>
+</node>
+<node id="York St John University">
+  <data key="d0">1</data>
+  <data key="d1">United Kingdom</data>
+  <data key="d2">31</data>
+</node>
+<node id="Zhejiang Provincial Special Education Guidance Center">
+  <data key="d0">1</data>
+  <data key="d1">China</data>
+  <data key="d2">33</data>
+</node>
+<node id="Zhengzhou Tourism College">
+  <data key="d0">1</data>
+  <data key="d1">China</data>
+  <data key="d2">33</data>
+</node>
+<edge source="University of East London" target="Education Research Consultant">
+  <data key="d3">1</data>
+</edge>
+<edge source="University of East London" target="Liverpool John Moores University">
+  <data key="d3">5</data>
+</edge>
+<edge source="University of East London" target="University of Manchester">
+  <data key="d3">3</data>
+</edge>
+<edge source="University of East London" target="Leeds Metropolitan University">
+  <data key="d3">2</data>
+</edge>
+<edge source="University of East London" target="Roehampton University">
+  <data key="d3">2</data>
+</edge>
+<edge source="University of East London" target="University College London">
+  <data key="d3">2</data>
+</edge>
+<edge source="University of East London" target="University of Glasgow">
+  <data key="d3">2</data>
+</edge>
+<edge source="University of East London" target="University of Cambridge">
+  <data key="d3">1</data>
+</edge>
+<edge source="University of East London" target="KU Leuven">
+  <data key="d3">1</data>
+</edge>
+<edge source="Liverpool John Moores University" target="Education Research Consultant">
+  <data key="d3">1</data>
+</edge>
+<edge source="Liverpool John Moores University" target="University of Manchester">
+  <data key="d3">3</data>
+</edge>
+<edge source="Liverpool John Moores University" target="Leeds Metropolitan University">
+  <data key="d3">2</data>
+</edge>
+<edge source="Liverpool John Moores University" target="Roehampton University">
+  <data key="d3">2</data>
+</edge>
+<edge source="Liverpool John Moores University" target="University College London">
+  <data key="d3">2</data>
+</edge>
+<edge source="Liverpool John Moores University" target="University of Glasgow">
+  <data key="d3">2</data>
+</edge>
+<edge source="Liverpool John Moores University" target="University of Cambridge">
+  <data key="d3">1</data>
+</edge>
+<edge source="University College London" target="Emerson University Multan">
+  <data key="d3">1</data>
+</edge>
+<edge source="University College London" target="King’s College London">
+  <data key="d3">1</data>
+</edge>
+<edge source="University College London" target="University of Management and Technology">
+  <data key="d3">1</data>
+</edge>
+<edge source="University College London" target="Charles Darwin University">
+  <data key="d3">1</data>
+</edge>
+<edge source="University College London" target="Murdoch University">
+  <data key="d3">1</data>
+</edge>
+<edge source="University College London" target="Queensland University of Technology">
+  <data key="d3">1</data>
+</edge>
+<edge source="University College London" target="Leeds Metropolitan University">
+  <data key="d3">2</data>
+</edge>
+<edge source="University College London" target="Roehampton University">
+  <data key="d3">2</data>
+</edge>
+<edge source="University College London" target="University of Glasgow">
+  <data key="d3">2</data>
+</edge>
+<edge source="University College London" target="University of Cambridge">
+  <data key="d3">1</data>
+</edge>
+<edge source="University College London" target="University of Portsmouth">
+  <data key="d3">1</data>
+</edge>
+<edge source="University of Glasgow" target="University of Edinburgh">
+  <data key="d3">1</data>
+</edge>
+<edge source="University of Glasgow" target="Leeds Metropolitan University">
+  <data key="d3">2</data>
+</edge>
+<edge source="University of Glasgow" target="Roehampton University">
+  <data key="d3">2</data>
+</edge>
+<edge source="University of Glasgow" target="University of Cambridge">
+  <data key="d3">1</data>
+</edge>
+<edge source="University of Glasgow" target="University of Strathclyde">
+  <data key="d3">1</data>
+</edge>
+<edge source="K. Zhubanov Aktobe Regional University" target="Baishev University">
+  <data key="d3">3</data>
+</edge>
+<edge source="K. Zhubanov Aktobe Regional University" target="Kh. Dosmukhamedov Atyrau University">
+  <data key="d3">3</data>
+</edge>
+<edge source="K. Zhubanov Aktobe Regional University" target="Eurasian National University named Gumilev L.N.">
+  <data key="d3">1</data>
+</edge>
+<edge source="K. Zhubanov Aktobe Regional University" target="Kazakh University of Transport Communication">
+  <data key="d3">1</data>
+</edge>
+<edge source="University of Málaga" target="University of Almería">
+  <data key="d3">1</data>
+</edge>
+<edge source="University of Málaga" target="Universidad Autónoma de Madrid">
+  <data key="d3">2</data>
+</edge>
+<edge source="Amsterdam University of Applied Sciences" target="Inholland University of Applied Sciences">
+  <data key="d3">1</data>
+</edge>
+<edge source="Amsterdam University of Applied Sciences" target="University of Amsterdam">
+  <data key="d3">1</data>
+</edge>
+<edge source="Queensland University of Technology" target="Charles Darwin University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Queensland University of Technology" target="Murdoch University">
+  <data key="d3">1</data>
+</edge>
+<edge source="University of Manchester" target="Education Research Consultant">
+  <data key="d3">1</data>
+</edge>
+<edge source="University of Cambridge" target="Abai Kazakh National Pedagogical University">
+  <data key="d3">2</data>
+</edge>
+<edge source="University of Cambridge" target="Turan University">
+  <data key="d3">1</data>
+</edge>
+<edge source="University of Cambridge" target="Almaty Branch of St. Petersburg University of Trade Unions">
+  <data key="d3">1</data>
+</edge>
+<edge source="University of Cambridge" target="Nazarbayev Intellectual Schools">
+  <data key="d3">1</data>
+</edge>
+<edge source="University of Cambridge" target="Leeds Metropolitan University">
+  <data key="d3">1</data>
+</edge>
+<edge source="University of Cambridge" target="Roehampton University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Sultan Idris Education University" target="Taylor’s University Malaysia">
+  <data key="d3">1</data>
+</edge>
+<edge source="University of the Philippines" target="Cebu Technological University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Abai Kazakh National Pedagogical University" target="Kazakh National Women's Pedagogical University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Abai Kazakh National Pedagogical University" target="Turan University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Abai Kazakh National Pedagogical University" target="Almaty Branch of St. Petersburg University of Trade Unions">
+  <data key="d3">1</data>
+</edge>
+<edge source="Abai Kazakh National Pedagogical University" target="Nazarbayev Intellectual Schools">
+  <data key="d3">1</data>
+</edge>
+<edge source="Oslo Metropolitan University" target="University of Turku">
+  <data key="d3">1</data>
+</edge>
+<edge source="Oslo Metropolitan University" target="Linköping University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Oslo Metropolitan University" target="University College South Denmark">
+  <data key="d3">1</data>
+</edge>
+<edge source="Oslo Metropolitan University" target="VIA University College">
+  <data key="d3">1</data>
+</edge>
+<edge source="Baishev University" target="Kh. Dosmukhamedov Atyrau University">
+  <data key="d3">2</data>
+</edge>
+<edge source="Kh. Dosmukhamedov Atyrau University" target="Eurasian National University named Gumilev L.N.">
+  <data key="d3">1</data>
+</edge>
+<edge source="Kh. Dosmukhamedov Atyrau University" target="Kazakh University of Transport Communication">
+  <data key="d3">1</data>
+</edge>
+<edge source="Western Sydney University" target="Connect Child and Family Services">
+  <data key="d3">1</data>
+</edge>
+<edge source="Western Sydney University" target="University of Newcastle (Australia)">
+  <data key="d3">1</data>
+</edge>
+<edge source="Leeds Metropolitan University" target="Roehampton University">
+  <data key="d3">2</data>
+</edge>
+<edge source="Windesheim University of Applied Sciences" target="Arnhem &amp; Nijmegen University of Applied Sciences">
+  <data key="d3">1</data>
+</edge>
+<edge source="Windesheim University of Applied Sciences" target="Fontys University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Kazan Federal University" target="Amur State University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Kazan Federal University" target="Kazan National Research Technical University named after A. N. Tupolev">
+  <data key="d3">2</data>
+</edge>
+<edge source="Kazan Federal University" target="Kazan State Conservatoire (Academy) named after N. Zhiganov">
+  <data key="d3">2</data>
+</edge>
+<edge source="Kazan Federal University" target="Kazan Cooperative Institute (Branch) of the Russian University of Cooperation">
+  <data key="d3">1</data>
+</edge>
+<edge source="Kazan Federal University" target="Naberezhnye Chelny Institute of Social-Pedagogical Technologies and Resources">
+  <data key="d3">1</data>
+</edge>
+<edge source="Kazan National Research Technical University named after A. N. Tupolev" target="Amur State University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Kazan National Research Technical University named after A. N. Tupolev" target="Kazan State Conservatoire (Academy) named after N. Zhiganov">
+  <data key="d3">2</data>
+</edge>
+<edge source="Kazan National Research Technical University named after A. N. Tupolev" target="Kazan Cooperative Institute (Branch) of the Russian University of Cooperation">
+  <data key="d3">1</data>
+</edge>
+<edge source="Kazan National Research Technical University named after A. N. Tupolev" target="Naberezhnye Chelny Institute of Social-Pedagogical Technologies and Resources">
+  <data key="d3">1</data>
+</edge>
+<edge source="Kazan State Conservatoire (Academy) named after N. Zhiganov" target="Amur State University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Kazan State Conservatoire (Academy) named after N. Zhiganov" target="Kazan Cooperative Institute (Branch) of the Russian University of Cooperation">
+  <data key="d3">1</data>
+</edge>
+<edge source="Kazan State Conservatoire (Academy) named after N. Zhiganov" target="Naberezhnye Chelny Institute of Social-Pedagogical Technologies and Resources">
+  <data key="d3">1</data>
+</edge>
+<edge source="Cukurova University" target="Necmettin Erbakan University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Cukurova University" target="Kahramanmaras Sutcu Imam University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Muhimbili University of Health and Allied Sciences" target="Catholic University of Health and Allied Sciences">
+  <data key="d3">1</data>
+</edge>
+<edge source="Muhimbili University of Health and Allied Sciences" target="Kilimanjaro Christian Medical University College">
+  <data key="d3">1</data>
+</edge>
+<edge source="Muhimbili University of Health and Allied Sciences" target="Aga Khan University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Muhimbili University of Health and Allied Sciences" target="Kairuki University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Nazarbayev Intellectual Schools" target="S. Toraighyrov Pavlodar State University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Nazarbayev Intellectual Schools" target="Almaty Branch of St. Petersburg University of Trade Unions">
+  <data key="d3">1</data>
+</edge>
+<edge source="Universitas Indraprasta PGRI" target="Universitas Islam Negeri Sumatera Utara">
+  <data key="d3">1</data>
+</edge>
+<edge source="Universitas Indraprasta PGRI" target="Universitas Jambi">
+  <data key="d3">1</data>
+</edge>
+<edge source="Universitas Indraprasta PGRI" target="Universitas Negeri Jakarta">
+  <data key="d3">2</data>
+</edge>
+<edge source="Universitas Negeri Jakarta" target="Universitas Islam Negeri Sumatera Utara">
+  <data key="d3">1</data>
+</edge>
+<edge source="Universitas Negeri Jakarta" target="Universitas Jambi">
+  <data key="d3">1</data>
+</edge>
+<edge source="Lucerne University of Applied Sciences and Arts" target="Technische Universität Dortmund">
+  <data key="d3">1</data>
+</edge>
+<edge source="Christ University" target="INTI International University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Christ University" target="University of Mount Union">
+  <data key="d3">1</data>
+</edge>
+<edge source="David Yellin Academic College of Education" target="Kibbutzim College of Education, Technology and the Arts">
+  <data key="d3">2</data>
+</edge>
+<edge source="David Yellin Academic College of Education" target="MOFET Institute">
+  <data key="d3">2</data>
+</edge>
+<edge source="Kibbutzim College of Education, Technology and the Arts" target="MOFET Institute">
+  <data key="d3">2</data>
+</edge>
+<edge source="Philippine Normal University" target="Visayas State University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Mayo Clinic" target="McGill University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Northern Arizona University" target="University of Arizona">
+  <data key="d3">1</data>
+</edge>
+<edge source="Mindanao State University" target="Walailak University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Center for Education Research and Development EdLab Aisa" target="Dong Thap University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Center for Education Research and Development EdLab Aisa" target="Duy Tan University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Center for Education Research and Development EdLab Aisa" target="Phu Xuan University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Center for Education Research and Development EdLab Aisa" target="Thai Nguyen University of Education">
+  <data key="d3">1</data>
+</edge>
+<edge source="Center for Education Research and Development EdLab Aisa" target="Vietnam Academy for Ethnic Minorities">
+  <data key="d3">1</data>
+</edge>
+<edge source="Center for Education Research and Development EdLab Aisa" target="Vietnam Journal of Education">
+  <data key="d3">1</data>
+</edge>
+<edge source="Dong Thap University" target="Duy Tan University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Dong Thap University" target="Phu Xuan University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Dong Thap University" target="Thai Nguyen University of Education">
+  <data key="d3">1</data>
+</edge>
+<edge source="Dong Thap University" target="Vietnam Academy for Ethnic Minorities">
+  <data key="d3">1</data>
+</edge>
+<edge source="Dong Thap University" target="Vietnam Journal of Education">
+  <data key="d3">1</data>
+</edge>
+<edge source="Duy Tan University" target="Phu Xuan University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Duy Tan University" target="Thai Nguyen University of Education">
+  <data key="d3">1</data>
+</edge>
+<edge source="Duy Tan University" target="Vietnam Academy for Ethnic Minorities">
+  <data key="d3">1</data>
+</edge>
+<edge source="Duy Tan University" target="Vietnam Journal of Education">
+  <data key="d3">1</data>
+</edge>
+<edge source="Phu Xuan University" target="Thai Nguyen University of Education">
+  <data key="d3">1</data>
+</edge>
+<edge source="Phu Xuan University" target="Vietnam Academy for Ethnic Minorities">
+  <data key="d3">1</data>
+</edge>
+<edge source="Phu Xuan University" target="Vietnam Journal of Education">
+  <data key="d3">1</data>
+</edge>
+<edge source="Thai Nguyen University of Education" target="Vietnam Academy for Ethnic Minorities">
+  <data key="d3">1</data>
+</edge>
+<edge source="Thai Nguyen University of Education" target="Vietnam Journal of Education">
+  <data key="d3">1</data>
+</edge>
+<edge source="Vietnam Academy for Ethnic Minorities" target="Vietnam Journal of Education">
+  <data key="d3">1</data>
+</edge>
+<edge source="Keele University" target="Swansea University">
+  <data key="d3">1</data>
+</edge>
+<edge source="University of Leeds" target="University of the West of Scotland">
+  <data key="d3">1</data>
+</edge>
+<edge source="Association of American Medical Colleges" target="Emory University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Association of American Medical Colleges" target="Georgetown University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Association of American Medical Colleges" target="Harvard University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Association of American Medical Colleges" target="Los Angeles Biomedical Research Institute">
+  <data key="d3">1</data>
+</edge>
+<edge source="Association of American Medical Colleges" target="Michigan State University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Association of American Medical Colleges" target="Partners Healthcare Office of Graduate Medical Education">
+  <data key="d3">1</data>
+</edge>
+<edge source="Association of American Medical Colleges" target="Stanford University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Association of American Medical Colleges" target="University of California, Los Angeles">
+  <data key="d3">1</data>
+</edge>
+<edge source="Association of American Medical Colleges" target="University of North Carolina at Chapel Hill">
+  <data key="d3">1</data>
+</edge>
+<edge source="Emory University" target="Georgetown University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Emory University" target="Harvard University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Emory University" target="Los Angeles Biomedical Research Institute">
+  <data key="d3">1</data>
+</edge>
+<edge source="Emory University" target="Michigan State University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Emory University" target="Partners Healthcare Office of Graduate Medical Education">
+  <data key="d3">1</data>
+</edge>
+<edge source="Emory University" target="Stanford University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Emory University" target="University of California, Los Angeles">
+  <data key="d3">1</data>
+</edge>
+<edge source="Emory University" target="University of North Carolina at Chapel Hill">
+  <data key="d3">1</data>
+</edge>
+<edge source="Georgetown University" target="Harvard University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Georgetown University" target="Los Angeles Biomedical Research Institute">
+  <data key="d3">1</data>
+</edge>
+<edge source="Georgetown University" target="Michigan State University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Georgetown University" target="Partners Healthcare Office of Graduate Medical Education">
+  <data key="d3">1</data>
+</edge>
+<edge source="Georgetown University" target="Stanford University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Georgetown University" target="University of California, Los Angeles">
+  <data key="d3">1</data>
+</edge>
+<edge source="Georgetown University" target="University of North Carolina at Chapel Hill">
+  <data key="d3">1</data>
+</edge>
+<edge source="Harvard University" target="Los Angeles Biomedical Research Institute">
+  <data key="d3">1</data>
+</edge>
+<edge source="Harvard University" target="Michigan State University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Harvard University" target="Partners Healthcare Office of Graduate Medical Education">
+  <data key="d3">1</data>
+</edge>
+<edge source="Harvard University" target="Stanford University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Harvard University" target="University of California, Los Angeles">
+  <data key="d3">1</data>
+</edge>
+<edge source="Harvard University" target="University of North Carolina at Chapel Hill">
+  <data key="d3">1</data>
+</edge>
+<edge source="Los Angeles Biomedical Research Institute" target="Michigan State University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Los Angeles Biomedical Research Institute" target="Partners Healthcare Office of Graduate Medical Education">
+  <data key="d3">1</data>
+</edge>
+<edge source="Los Angeles Biomedical Research Institute" target="Stanford University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Los Angeles Biomedical Research Institute" target="University of California, Los Angeles">
+  <data key="d3">1</data>
+</edge>
+<edge source="Los Angeles Biomedical Research Institute" target="University of North Carolina at Chapel Hill">
+  <data key="d3">1</data>
+</edge>
+<edge source="Michigan State University" target="Partners Healthcare Office of Graduate Medical Education">
+  <data key="d3">1</data>
+</edge>
+<edge source="Michigan State University" target="Stanford University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Michigan State University" target="University of California, Los Angeles">
+  <data key="d3">1</data>
+</edge>
+<edge source="Michigan State University" target="University of North Carolina at Chapel Hill">
+  <data key="d3">1</data>
+</edge>
+<edge source="Partners Healthcare Office of Graduate Medical Education" target="Stanford University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Partners Healthcare Office of Graduate Medical Education" target="University of California, Los Angeles">
+  <data key="d3">1</data>
+</edge>
+<edge source="Partners Healthcare Office of Graduate Medical Education" target="University of North Carolina at Chapel Hill">
+  <data key="d3">1</data>
+</edge>
+<edge source="Stanford University" target="University of California, Los Angeles">
+  <data key="d3">1</data>
+</edge>
+<edge source="Stanford University" target="University of North Carolina at Chapel Hill">
+  <data key="d3">1</data>
+</edge>
+<edge source="University of California, Los Angeles" target="University of North Carolina at Chapel Hill">
+  <data key="d3">1</data>
+</edge>
+<edge source="Centro Universitário Euro-Americano" target="Universidad César Vallejo">
+  <data key="d3">1</data>
+</edge>
+<edge source="Centro Universitário Euro-Americano" target="Universidad Peruana de Ciencias Aplicadas">
+  <data key="d3">1</data>
+</edge>
+<edge source="Universidad César Vallejo" target="Universidad Peruana de Ciencias Aplicadas">
+  <data key="d3">1</data>
+</edge>
+<edge source="Arnhem &amp; Nijmegen University of Applied Sciences" target="Fontys University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Swansea Metropolitan University" target="Trinity University College">
+  <data key="d3">1</data>
+</edge>
+<edge source="University of Georgia" target="University of Michigan">
+  <data key="d3">1</data>
+</edge>
+<edge source="Duke University" target="Durham VA Geriatrics Research Education and Clinical Center">
+  <data key="d3">1</data>
+</edge>
+<edge source="University of Queensland" target="University of Technology Sydney">
+  <data key="d3">1</data>
+</edge>
+<edge source="Catholic University of Health and Allied Sciences" target="Kilimanjaro Christian Medical University College">
+  <data key="d3">1</data>
+</edge>
+<edge source="Charles Darwin University" target="Murdoch University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Sichuan Agricultural University" target="University of Auckland">
+  <data key="d3">1</data>
+</edge>
+<edge source="Sichuan Agricultural University" target="University of Electronic Science and Technology of China">
+  <data key="d3">1</data>
+</edge>
+<edge source="University of Auckland" target="University of Electronic Science and Technology of China">
+  <data key="d3">1</data>
+</edge>
+<edge source="Durban University of Technology" target="University of Johannesburg">
+  <data key="d3">1</data>
+</edge>
+<edge source="Shanghai International Studies University" target="University of New South Wales">
+  <data key="d3">1</data>
+</edge>
+<edge source="Kazan Cooperative Institute (Branch) of the Russian University of Cooperation" target="Naberezhnye Chelny Institute of Social-Pedagogical Technologies and Resources">
+  <data key="d3">1</data>
+</edge>
+<edge source="ETH Zurich" target="Karlsruhe University of Education">
+  <data key="d3">1</data>
+</edge>
+<edge source="ETH Zurich" target="Leibniz Institute for Psychology">
+  <data key="d3">1</data>
+</edge>
+<edge source="ETH Zurich" target="University of Tübingen">
+  <data key="d3">1</data>
+</edge>
+<edge source="Karlsruhe University of Education" target="Leibniz Institute for Psychology">
+  <data key="d3">1</data>
+</edge>
+<edge source="Karlsruhe University of Education" target="University of Tübingen">
+  <data key="d3">1</data>
+</edge>
+<edge source="Leibniz Institute for Psychology" target="University of Tübingen">
+  <data key="d3">1</data>
+</edge>
+<edge source="University of Ioannina" target="University of Vienna">
+  <data key="d3">1</data>
+</edge>
+<edge source="Universitas Islam Negeri Sumatera Utara" target="Universitas Jambi">
+  <data key="d3">1</data>
+</edge>
+<edge source="Radboud University" target="University of Twente">
+  <data key="d3">1</data>
+</edge>
+<edge source="Universidad Autónoma Metropolitana" target="Universidad Nacional Autónoma de México">
+  <data key="d3">1</data>
+</edge>
+<edge source="Dr. B.R. Ambedkar National Institute of Technology" target="Lovely Professional University">
+  <data key="d3">1</data>
+</edge>
+<edge source="La Trobe University" target="Sanata Dharma University">
+  <data key="d3">1</data>
+</edge>
+<edge source="La Trobe University" target="Swinburne University of Technology Sarawak">
+  <data key="d3">1</data>
+</edge>
+<edge source="Sanata Dharma University" target="Swinburne University of Technology Sarawak">
+  <data key="d3">1</data>
+</edge>
+<edge source="Colorado Family Medicine Residencies" target="Hivos">
+  <data key="d3">1</data>
+</edge>
+<edge source="Colorado Family Medicine Residencies" target="University of Colorado Anschutz Medical Campus">
+  <data key="d3">1</data>
+</edge>
+<edge source="Colorado Family Medicine Residencies" target="University of Colorado Denver">
+  <data key="d3">1</data>
+</edge>
+<edge source="Colorado Family Medicine Residencies" target="University of Zimbabwe">
+  <data key="d3">1</data>
+</edge>
+<edge source="Durham University" target="Universitat Autònoma de Barcelona">
+  <data key="d3">1</data>
+</edge>
+<edge source="Hivos" target="University of Colorado Anschutz Medical Campus">
+  <data key="d3">1</data>
+</edge>
+<edge source="Hivos" target="University of Colorado Denver">
+  <data key="d3">1</data>
+</edge>
+<edge source="Hivos" target="University of Zimbabwe">
+  <data key="d3">1</data>
+</edge>
+<edge source="Institute of Public Administration and Research in Civil Protection" target="Sumy State Pedagogical University Named after A. S. Makarenko">
+  <data key="d3">1</data>
+</edge>
+<edge source="University of Colorado Anschutz Medical Campus" target="University of Colorado Denver">
+  <data key="d3">1</data>
+</edge>
+<edge source="University of Colorado Anschutz Medical Campus" target="University of Zimbabwe">
+  <data key="d3">1</data>
+</edge>
+<edge source="University of Colorado Denver" target="University of Zimbabwe">
+  <data key="d3">1</data>
+</edge>
+<edge source="China University of Geosciences (Wuhan)" target="Jimei University">
+  <data key="d3">1</data>
+</edge>
+<edge source="China University of Geosciences (Wuhan)" target="Shantou University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Curtin Elementary School (Philippines)" target="Southern Leyte State University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Curtin Elementary School (Philippines)" target="University of Northern Philippines">
+  <data key="d3">1</data>
+</edge>
+<edge source="Escuela de Posgrado Newman" target="Universidad Nacional Jorge Basadre Grohmann">
+  <data key="d3">1</data>
+</edge>
+<edge source="Escuela de Posgrado Newman" target="Universidad Nacional de San Agustín">
+  <data key="d3">1</data>
+</edge>
+<edge source="Escuela de Posgrado Newman" target="Universidad Privada de Tacna">
+  <data key="d3">1</data>
+</edge>
+<edge source="Eurasian National University named Gumilev L.N." target="Kazakh University of Transport Communication">
+  <data key="d3">1</data>
+</edge>
+<edge source="Hokkaido University of Education" target="Japan Society for Promotion of Science (JSPS)">
+  <data key="d3">1</data>
+</edge>
+<edge source="Hokkaido University of Education" target="Northern Iloilo Polytechnic State College">
+  <data key="d3">1</data>
+</edge>
+<edge source="INTI International University" target="University of Mount Union">
+  <data key="d3">1</data>
+</edge>
+<edge source="Imam Khomeini International University" target="Islamic Azad University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Japan Society for Promotion of Science (JSPS)" target="Northern Iloilo Polytechnic State College">
+  <data key="d3">1</data>
+</edge>
+<edge source="Jimei University" target="Shantou University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Southern Leyte State University" target="University of Northern Philippines">
+  <data key="d3">1</data>
+</edge>
+<edge source="Universidad Nacional Jorge Basadre Grohmann" target="Universidad Nacional de San Agustín">
+  <data key="d3">1</data>
+</edge>
+<edge source="Universidad Nacional Jorge Basadre Grohmann" target="Universidad Privada de Tacna">
+  <data key="d3">1</data>
+</edge>
+<edge source="Universidad Nacional de San Agustín" target="Universidad Privada de Tacna">
+  <data key="d3">1</data>
+</edge>
+<edge source="Aga Khan University" target="Kairuki University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Changsha Normal University" target="Hunan Normal University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Emirates College for Advanced Education" target="Mahidol University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Emirates College for Advanced Education" target="Western Oregon University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Gazi University" target="Ondokuz Mayis University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Mahidol University" target="Western Oregon University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Sookmyung Women's University" target="University of California Santa Barbara">
+  <data key="d3">1</data>
+</edge>
+<edge source="Tarbiat Modares University" target="University of Malaya">
+  <data key="d3">1</data>
+</edge>
+<edge source="Aix-Marseille Université" target="University of Bari">
+  <data key="d3">1</data>
+</edge>
+<edge source="Department of Education (Philippines)" target="Nueva Vizcaya State University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Henan University of Engineering" target="Universiti Malaysia Sarawak">
+  <data key="d3">1</data>
+</edge>
+<edge source="Henan University of Engineering" target="Universiti Teknologi MARA">
+  <data key="d3">1</data>
+</edge>
+<edge source="Universiti Malaysia Sarawak" target="Universiti Teknologi MARA">
+  <data key="d3">1</data>
+</edge>
+<edge source="Beijing Normal University" target="National Chi Nan University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Beijing Normal University" target="New York University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Escuela Superior Politécnica de Chimborazo" target="Universidad Nacional de Chimborazo">
+  <data key="d3">1</data>
+</edge>
+<edge source="Escuela Superior Politécnica de Chimborazo" target="Universidad de Granada">
+  <data key="d3">1</data>
+</edge>
+<edge source="Especialista en Gestión Universitaria" target="Universidad Nacional Experimental Francisco de Miranda (UNEFM)">
+  <data key="d3">1</data>
+</edge>
+<edge source="Especialista en Gestión Universitaria" target="Universidad Regional Autónoma de los Andes (UNIANDES)">
+  <data key="d3">1</data>
+</edge>
+<edge source="King Salman Global Academy for Arabic Language" target="King Saud University">
+  <data key="d3">1</data>
+</edge>
+<edge source="National Chi Nan University" target="New York University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Salem State University" target="Universidad de Guanajuato">
+  <data key="d3">1</data>
+</edge>
+<edge source="Towson University" target="Vanderbilt University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Universidad Nacional Experimental Francisco de Miranda (UNEFM)" target="Universidad Regional Autónoma de los Andes (UNIANDES)">
+  <data key="d3">1</data>
+</edge>
+<edge source="Universidad Nacional de Chimborazo" target="Universidad de Granada">
+  <data key="d3">1</data>
+</edge>
+<edge source="Al Ain University" target="Hashemite University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Al Ain University" target="Ministry of Education - National School Uae">
+  <data key="d3">1</data>
+</edge>
+<edge source="Can Tho University" target="Nam Can Tho University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Connect Child and Family Services" target="University of Newcastle (Australia)">
+  <data key="d3">1</data>
+</edge>
+<edge source="Damietta University" target="Prince Sattam bin Abdul Aziz University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Emerson University Multan" target="King’s College London">
+  <data key="d3">1</data>
+</edge>
+<edge source="Emerson University Multan" target="University of Management and Technology">
+  <data key="d3">1</data>
+</edge>
+<edge source="Guiyang University" target="Rajamangala University of Technology Krungthep">
+  <data key="d3">1</data>
+</edge>
+<edge source="Guiyang University" target="Rajamangala University of Technology Thanyaburi">
+  <data key="d3">1</data>
+</edge>
+<edge source="Hashemite University" target="Ministry of Education - National School Uae">
+  <data key="d3">1</data>
+</edge>
+<edge source="Higher Education Evaluation &amp; Accreditation Council of Taiwan" target="National Chengchi University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Higher Education Evaluation &amp; Accreditation Council of Taiwan" target="University of Iowa">
+  <data key="d3">1</data>
+</edge>
+<edge source="King’s College London" target="University of Management and Technology">
+  <data key="d3">1</data>
+</edge>
+<edge source="Linköping University" target="University College South Denmark">
+  <data key="d3">1</data>
+</edge>
+<edge source="Linköping University" target="VIA University College">
+  <data key="d3">1</data>
+</edge>
+<edge source="Liverpool Hope University" target="University of Aberdeen">
+  <data key="d3">1</data>
+</edge>
+<edge source="Liverpool Hope University" target="York St John University">
+  <data key="d3">1</data>
+</edge>
+<edge source="Mahasarakham University" target="Thailand National Sports University">
+  <data key="d3">1</data>
+</edge>
+<edge source="National Chengchi University" target="University of Iowa">
+  <data key="d3">1</data>
+</edge>
+<edge source="Polytechnic University of Leiria" target="University of Aveiro">
+  <data key="d3">1</data>
+</edge>
+<edge source="Rajamangala University of Technology Krungthep" target="Rajamangala University of Technology Thanyaburi">
+  <data key="d3">1</data>
+</edge>
+<edge source="Rīga Stradiņš University" target="University of Latvia">
+  <data key="d3">1</data>
+</edge>
+<edge source="Suan Sunandha Rajabhat University" target="Zhejiang Provincial Special Education Guidance Center">
+  <data key="d3">1</data>
+</edge>
+<edge source="Suan Sunandha Rajabhat University" target="Zhengzhou Tourism College">
+  <data key="d3">1</data>
+</edge>
+<edge source="Technical University of Manabí" target="University of Jaén">
+  <data key="d3">1</data>
+</edge>
+<edge source="Technical University of Manabí" target="University of Seville">
+  <data key="d3">1</data>
+</edge>
+<edge source="Universitas Islam Negeri Sunan Kudus" target="Universitas Negeri Malang">
+  <data key="d3">1</data>
+</edge>
+<edge source="University College South Denmark" target="VIA University College">
+  <data key="d3">1</data>
+</edge>
+<edge source="University of Aberdeen" target="York St John University">
+  <data key="d3">1</data>
+</edge>
+<edge source="University of Jaén" target="University of Seville">
+  <data key="d3">1</data>
+</edge>
+<edge source="Zhejiang Provincial Special Education Guidance Center" target="Zhengzhou Tourism College">
+  <data key="d3">1</data>
+</edge>
+</graph></graphml>

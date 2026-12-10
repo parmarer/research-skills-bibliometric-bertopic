@@ -1,0 +1,14 @@
+{
+ "seed": 12353,
+ "agree": 0.5388888888888889,
+ "kappa": 0.38167370250807064,
+ "E_docfreq": {
+  "enhance": 57,
+  "improve": 46,
+  "increase": 30,
+  "promote": 26,
+  "foster": 25,
+  "strengthen": 24
+ },
+ "changed": 83
+}

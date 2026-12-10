@@ -1,0 +1,58 @@
+Country,Documents,Links (partners),Total link strength,Betweenness (normalised),Cluster,Partners (co-authored docs)
+United States,19,11,12,0.248,3.0,"Taiwan (2), Thailand (1), United Arab Emirates (1), Mexico (1), South Korea (1), India (1), Malaysia (1), China (1), United Kingdom (1), Canada (1), Zimbabwe (1)"
+United Kingdom,27,6,7,0.174,1.0,"Kazakhstan (2), Pakistan (1), Australia (1), Spain (1), United States (1), Belgium (1)"
+China,9,6,7,0.054,2.0,"Thailand (2), New Zealand (1), Malaysia (1), Taiwan (1), United States (1), Australia (1)"
+Malaysia,8,6,6,0.055,4.0,"Australia (1), Indonesia (1), Iran (1), China (1), India (1), United States (1)"
+Thailand,6,4,5,0.066,2.0,"China (2), United Arab Emirates (1), United States (1), Philippines (1)"
+Australia,16,4,4,0.033,4.0,"Indonesia (1), Malaysia (1), United Kingdom (1), China (1)"
+Spain,6,2,3,0.063,1.0,"Ecuador (2), United Kingdom (1)"
+Norway,6,3,3,0.003,5.0,"Finland (1), Denmark (1), Sweden (1)"
+Ecuador,4,2,3,0.033,1.0,"Spain (2), Venezuela (1)"
+United Arab Emirates,2,3,3,0.033,2.0,"Thailand (1), United States (1), Jordan (1)"
+Taiwan,2,2,3,0.0,3.0,"United States (2), China (1)"
+Philippines,16,2,2,0.033,2.0,"Japan (1), Thailand (1)"
+Kazakhstan,9,1,2,0.0,1.0,United Kingdom (2)
+Indonesia,6,2,2,0.0,4.0,"Australia (1), Malaysia (1)"
+India,5,2,2,0.0,4.0,"Malaysia (1), United States (1)"
+Switzerland,3,1,2,0.0,10.0,Germany (2)
+Germany,2,1,2,0.0,10.0,Switzerland (2)
+Sweden,2,2,2,0.0,5.0,"Denmark (1), Norway (1)"
+Denmark,1,2,2,0.0,5.0,"Norway (1), Sweden (1)"
+Iran,5,1,1,0.0,4.0,Malaysia (1)
+Saudi Arabia,4,1,1,0.0,8.0,Egypt (1)
+Canada,2,1,1,0.0,3.0,United States (1)
+Peru,2,1,1,0.0,7.0,Brazil (1)
+Greece,2,1,1,0.0,6.0,Austria (1)
+Mexico,2,1,1,0.0,3.0,United States (1)
+Brazil,1,1,1,0.0,7.0,Peru (1)
+New Zealand,1,1,1,0.0,2.0,China (1)
+Belgium,1,1,1,0.0,1.0,United Kingdom (1)
+Austria,1,1,1,0.0,6.0,Greece (1)
+Zimbabwe,1,1,1,0.0,3.0,United States (1)
+Finland,1,1,1,0.0,5.0,Norway (1)
+Japan,1,1,1,0.0,2.0,Philippines (1)
+South Korea,1,1,1,0.0,3.0,United States (1)
+France,1,1,1,0.0,9.0,Italy (1)
+Italy,1,1,1,0.0,9.0,France (1)
+Venezuela,1,1,1,0.0,1.0,Ecuador (1)
+Egypt,1,1,1,0.0,8.0,Saudi Arabia (1)
+Jordan,1,1,1,0.0,2.0,United Arab Emirates (1)
+Pakistan,1,1,1,0.0,1.0,United Kingdom (1)
+Netherlands,7,0,0,0.0,,
+Turkey,4,0,0,0.0,,
+Israel,4,0,0,0.0,,
+South Africa,3,0,0,0.0,,
+Viet Nam,3,0,0,0.0,,
+Tanzania,3,0,0,0.0,,
+Ukraine,3,0,0,0.0,,
+Ireland,2,0,0,0.0,,
+Russian Federation,2,0,0,0.0,,
+Nigeria,2,0,0,0.0,,
+Oman,1,0,0,0.0,,
+Chile,1,0,0,0.0,,
+Singapore,1,0,0,0.0,,
+Cambodia,1,0,0,0.0,,
+Poland,1,0,0,0.0,,
+Qatar,1,0,0,0.0,,
+Latvia,1,0,0,0.0,,
+Portugal,1,0,0,0.0,,

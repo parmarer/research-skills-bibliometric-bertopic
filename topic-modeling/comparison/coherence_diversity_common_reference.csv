@@ -1,0 +1,13 @@
+model,topic,c_v,c_npmi,u_mass,diversity_top10
+LDA K=4,L1 Faculty research capacity (HE),0.4381,0.0062,-1.9118,
+LDA K=4,"L2 Action research & PD, school teachers",0.3686,0.0033,-1.1997,
+LDA K=4,L3 Measuring research competence/literacy,0.3135,-0.0517,-1.7831,
+LDA K=4,"L4 Collaborative capacity building, teacher ed.",0.4166,0.0115,-1.4588,
+LDA K=4,MEAN,0.3842,-0.0077,-1.5883,0.75
+BERTopic K=5,B0 Faculty research capacity & publishing,0.375,-0.1293,-4.9843,
+BERTopic K=5,B1 Teachers' action research,0.4566,-0.0686,-3.3389,
+BERTopic K=5,B2 Measuring research competence,0.5467,-0.0792,-2.2117,
+BERTopic K=5,B3 Teacher education research capacity,0.3707,-0.057,-3.1398,
+BERTopic K=5,B4 Digital research competence,0.3858,-0.2955,-5.5099,
+BERTopic K=5,MEAN,0.427,-0.1259,-3.8369,0.92
+BERTopic K=10 (initial),MEAN,0.5111,-0.0977,-4.6788,0.92

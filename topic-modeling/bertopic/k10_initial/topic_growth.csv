@@ -1,0 +1,11 @@
+Topic,label,n,prevalence_pct,share_2007_2021,share_2022_2026,share_change_pp,mean_year,IRR_per_decade,IRR_CI95,p_value,quadrant
+1,Action research competence,22,12.2,6.3,16.8,10.5,2022.2,2.41,0.89-6.49,0.0828,Established and growing
+3,Measuring research competence,22,12.2,6.3,16.8,10.5,2022.9,3.77,1.18-12.01,0.0251,Established and growing
+5,Digital research competence,15,8.3,2.5,12.9,10.3,2023.3,5.46,1.10-27.04,0.0376,Emerging
+2,Language teachers' research engagement,25,13.9,8.9,17.8,9.0,2022.1,2.27,0.91-5.65,0.0785,Established and growing
+8,International publishing capacity,7,3.9,2.5,5.0,2.4,2021.7,1.85,0.37-9.26,0.4552,Emerging
+9,Non-traditional HE research profiles,7,3.9,5.1,3.0,-2.1,2018.0,0.53,0.16-1.80,0.3066,Niche or declining
+4,Practitioner research & supervision,20,11.1,12.7,9.9,-2.8,2021.2,1.44,0.60-3.49,0.4156,"Established, declining share"
+7,Research-rich teaching profession,18,10.0,15.2,5.9,-9.2,2018.2,0.56,0.26-1.21,0.1402,Niche or declining
+6,System-level capacity building,13,7.2,15.2,1.0,-14.2,2012.2,0.09,0.03-0.28,0.0,Niche or declining
+0,Faculty mentoring & capacity building,31,17.2,25.3,10.9,-14.4,2017.5,0.46,0.26-0.82,0.0089,"Established, declining share"

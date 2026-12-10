@@ -1,0 +1,479 @@
+Author,TP,TC
+"Murray, Jean",5,93
+"Jones, Marion",4,93
+"Menter, Ian",3,106
+"Ruiz-Palmero, Julio",3,72
+"Hulme, Moira",3,70
+"McNamara, Olwen",3,39
+"Stanley, Grant",3,39
+"Calma, Angelito",3,33
+"Omar, Abdull Kareem",3,32
+"Kuzembayeva, Gulzhana",3,14
+"Maydangalieva, Zhumagul",3,14
+"Hemmings, Brian",2,122
+"Campbell, Anne",2,64
+"Hextall, Ian",2,64
+"Mahony, Pat",2,64
+"Procter, Richard",2,64
+"Wall, Karl",2,64
+"Boei, Fer",2,57
+"Guillén-Gámez, Francisco D.",2,45
+"Gómez-García, Melchor",2,45
+"White, Simone",2,28
+"Assilbayeva, Fatima",2,16
+"Berikkhanova, Aiman",2,16
+"Sapargaliyeva, Bayan",2,16
+"Sarsenbayeva, Lyaziza",2,16
+"Wilson, Elaine",2,16
+"Cortes, Sylvester T.",2,12
+"Lorca, Anne S.",2,12
+"Pineda, Hedeliza A.",2,12
+"Tashmukhambetov, Bauyrzhan",2,10
+"Baumann, Sheron",2,8
+"Idrissov, Salamat",2,8
+"Tai, Mei Kin",2,8
+"Guberman, Ainat",2,2
+"Zuzovsky, Ruth",2,2
+"Hetmanenko, Liudmyla",2,0
+"Khoruzha, Liudmyla",2,0
+"Cook, David A.",1,120
+"Steinert, Yvonne",1,120
+"Huenneke, Laura F.",1,73
+"Laurila, Kelly",1,73
+"Martinez, Jesse D.",1,73
+"Stearns, Diane M.",1,73
+"Jackson, Debra",1,70
+"Kay, Russell",1,44
+"Tatto, Maria Teresa",1,43
+"Christie, Donald",1,42
+"Munn, Pamela",1,40
+"Pillen, Marieke",1,36
+"Ulla, Mark B.",1,36
+"Willemse, T. Martijn",1,36
+"Hoang, Linh-Khanh",1,33
+"Le, Cuong-Minh",1,33
+"Pham, Hiep-Hung",1,33
+"Postholm, May Britt",1,33
+"Tran, Trung",1,33
+"Trinh, Thao-Phuong-Thi",1,33
+"Green, Barbara",1,32
+"Priest, Helena",1,32
+"Rout, Amelia",1,32
+"Segrott, Jeremy",1,32
+"Begley, Cecily",1,31
+"Condell, Sarah",1,31
+"Higgins, Agnes",1,31
+"Holligan, Chris",1,31
+"Humes, Walter",1,31
+"Huntley-Moore, Sylvia",1,31
+"McCarron, Mary",1,31
+"Wilson, Michael",1,31
+"Al-Ani, Wajeha",1,30
+"Coates, Wendy C.",1,30
+"Farrell, Susan E.",1,30
+"Hammad, Waheed",1,30
+"Hobgood, Cherri D.",1,30
+"Love, Jeffrey N.",1,30
+"Maggio, Lauren A.",1,30
+"Mavis, Brian E.",1,30
+"Santen, Sally A.",1,30
+"Childs, Ann",1,29
+"Fancourt, Nigel",1,29
+"Nuseibeh, Nuzha",1,29
+"Oancea, Alis",1,29
+"Robson, James",1,29
+"Thompson, Ian",1,29
+"Colomo-Magaña, Ernesto",1,27
+"Guillén-Gámez, Francisco David",1,27
+"Sánchez-Rivas, Enrique",1,27
+"Ghouri, Arsalan Mujahid",1,24
+"Kin, Tai Mei",1,24
+"Musa, Khalip",1,24
+"Alvarado-Suyo, Sofía Almendra",1,23
+"Fernández-Bedoya, Víctor Hugo",1,23
+"Gago-Chávez, Johanna de Jesús Stephanie",1,23
+"Meneses-La-Riva, Monica Elisa",1,23
+"Miotto, Angélica Inês",1,23
+"Ocupa-Cabrera, Hitler Giovanni",1,23
+"Suyo-Vega, Josefina Amanda",1,23
+"da Costa Polonia, Ana",1,23
+"Borisov, Anatoly Mikhailovich",1,22
+"Demyanenko, Marina Alexandrovna",1,22
+"Galimzyanova, Ilkhamiya Iskhakovna",1,22
+"Griffioen, Didi",1,22
+"Leyfa, Irina Ilyinichna",1,22
+"Lopatina, Olga Vladimirovna",1,22
+"Masalimova, Alfiya Rafisovna",1,22
+"Murray, Jean M.F.",1,22
+"Yatsevich, Lyubov Pavlovna",1,22
+"Davies, Susan M.B.",1,21
+"Geerdink, Gerda",1,21
+"Hughes, Gwyneth",1,21
+"Jensen, Paul A.",1,21
+"Kools, Quinta",1,21
+"MacFarlane, Bruce",1,21
+"Martin, Julie P.",1,21
+"Suresh, Deepthi E.",1,21
+"Tanner, Howard",1,21
+"Van Vlokhoven, Haske",1,21
+"Willemse, Martijn",1,21
+"Smith, Kari",1,20
+"Bowlby, Lynn",1,19
+"Colón-Emeric, Cathleen S.",1,19
+"Hilton, Annette",1,19
+"Hilton, Geoff",1,19
+"Svetkey, Laura",1,19
+"Amour, Maryam",1,18
+"Down, Barry",1,18
+"Griffioen, D.M.E.",1,18
+"Jak, S.",1,18
+"MacPhail, Ann",1,18
+"Malindisa, Evangelista",1,18
+"Massawe, Honest H",1,18
+"Matiko, Mwita",1,18
+"Mills, Martin",1,18
+"Moody, Brigitte",1,18
+"Morris, Baraka",1,18
+"Mrema, Dorah",1,18
+"Mremi, Alex",1,18
+"Msanga, Delfina R",1,18
+"Mundamshimu, James S",1,18
+"Mwakyandile, Tosi",1,18
+"Nicholaus, Bartholomeo",1,18
+"Pancras, Godwin",1,18
+"Parker, Melissa",1,18
+"Shore, Sue",1,18
+"Tannehill, Deborah",1,18
+"Tindall, Daniel",1,18
+"Woods, Annette",1,18
+"de Jong, U.",1,18
+"Li, Yanping",1,17
+"Xu, Linlin",1,17
+"Bai, Li",1,15
+"Baidildinova, Dana",1,15
+"Dorasamy, Nirmala",1,15
+"Gao, Xuesong",1,15
+"Hudson, Peter",1,15
+"Ibraimova, Zhanar",1,15
+"Li, Citing",1,15
+"Millwater, Jan",1,15
+"Nundulall, Reetha",1,15
+"Yang, Weijia",1,15
+"Akhmetzyanov, Ildar G.",1,14
+"Andrade, Daniel Jacobo",1,14
+"Castellanos Herrera, Silvio José",1,14
+"Ivanenko, Nina A.",1,14
+"Khazratova, Firuza V.",1,14
+"Koichu, Boris",1,14
+"Leitch, Ruth",1,14
+"Mokeyeva, Ekaterina V.",1,14
+"Mustafina, Gulshat M.",1,14
+"Pinto, Alon",1,14
+"Rush, S. Craig",1,14
+"Sagitova, Viktoriya R.",1,14
+"Salakhova, Ilsiya T.",1,14
+"Serrano de Moreno, María Stella",1,14
+"Wheeler, Joanna",1,14
+"Dogan, Cemile",1,13
+"Fletcher, Sarah",1,13
+"Kirkgoz, Yasemin",1,13
+"Gillespie, Astrid",1,12
+"Smestad, Bjørn",1,12
+"Vanassche, Eline",1,12
+"Bobat, Raziya A.",1,11
+"Cramer, Colin",1,11
+"Edelsbrunner, Peter A.",1,11
+"Lalloo, Umesh G.",1,11
+"Merk, Samuel",1,11
+"Okan, Zühal",1,11
+"Pillay, Sandy",1,11
+"Rathert, Stefan",1,11
+"Rosman, Tom",1,11
+"Schmidt, Kirstin",1,11
+"Wassenaar, Douglas",1,11
+"Jones, Marion",1,10
+"Abe, Isaac",1,9
+"Bacon, Ingrid",1,9
+"Brady, Mary",1,9
+"Claustro, Judith Ma. Angelica S.",1,9
+"Dundas, Jane",1,9
+"Evans, Carol",1,9
+"Froehlich, Dominik E.",1,9
+"Gkaravelas, Konstantinos",1,9
+"Gutierez, Sally Baricaua",1,9
+"Heaton-Shrestha, Celayne",1,9
+"Hernandez, Philippe Jose S.",1,9
+"Mugobo, Virimai",1,9
+"Ooms, Ann",1,9
+"Pedley, Gillian",1,9
+"Raberger, Julia",1,9
+"Strong, Susan",1,9
+"Tarrayo, Veronico N.",1,9
+"Cassandra, Nina Wanda",1,8
+"Cloonan, Anne",1,8
+"Febriyanti, Rina Husnaini",1,8
+"Fithriani, Rahmah",1,8
+Leonard,1,8
+"Mukminin, Amirul",1,8
+"Wibawa, Basuki",1,8
+"Chamizo, J.A.",1,7
+"García-Franco, A.",1,7
+"Gijlers, Hannie",1,7
+"Janssen, Noortje",1,7
+"Lazonder, Ard W.",1,7
+"Tubog, Ryan",1,7
+"Vilbar, Aurelio",1,7
+"Walraven, Amber",1,7
+"Badiozaman, Ida Fatimawati Adi",1,6
+"Hakam, Kama Abdul",1,6
+"Jayadinata, Asep Kurnia",1,6
+"Julia, J.",1,6
+"Muhtar, Tatang",1,6
+"Pandher, Jagwinder Singh",1,6
+"Prabandari, Carla Sih",1,6
+"Sangster, Pauline",1,6
+"Sepulveda-Escobar, Paulina",1,6
+"Sharma, Payal",1,6
+"Supriyadi, Tedi",1,6
+"Turner, Kristina",1,6
+"Watson, Tom",1,6
+"Aagaard, Eva",1,5
+"Brown, Chris",1,5
+"Challender, Amelia",1,5
+"Connors, Susan C.",1,5
+"Enthoven, Mascha",1,5
+"Fowler, Zoe",1,5
+"Ha, Chau",1,5
+"Hakim, James",1,5
+"Ion, Georgeta",1,5
+"Khalip, Musa",1,5
+"Koz, Olga",1,5
+"Lobrigas, Maria Rowena S.",1,5
+"Lokey-Vega, Anissa",1,5
+"Nyaude, Shemiah",1,5
+"Oostdam, Ron",1,5
+"Press, Madeline",1,5
+"Sbruieva, Alina",1,5
+"Shykhnenko, Kateryna",1,5
+"Snoek, Marco",1,5
+"Soh, Kay Cheng",1,5
+"Van Veldhuizen, Bert",1,5
+"Velez, Christine",1,5
+"Abella, Janet Y.",1,4
+"Abilmazhinova, Bayan",1,4
+"Alcazaren, Holden Kenneth",1,4
+"Arefian, Mohammad Hossein",1,4
+"Axaule, Baibaktina",1,4
+"Barandino, Erlene",1,4
+"Bou, Da",1,4
+"Burdina, Elena I.",1,4
+"Caballero, Patricia Rosa Maria Nué",1,4
+"Cadorna, Edelyn A.",1,4
+"Campoamor-Olegario, Lizamarie",1,4
+"Chura, Edith Cristina Salamanca",1,4
+"Chura-Quispe, Gilber",1,4
+"Coblentz, Chanda R.",1,4
+"Eriksen, Andreas",1,4
+"Fang, Fan",1,4
+"Gulbaram, Mugauina",1,4
+"Heikkilä, Mirva",1,4
+"Jumagaliyeva, Uzim",1,4
+"Karas, Kaziyev",1,4
+"Katayev, Yerdan S.",1,4
+"Kenneth, Anthony",1,4
+"Kostoulas, Achilleas",1,4
+"Laura-De-la-cruz, Bianca Daisa",1,4
+"Leišytė, Liudvika",1,4
+"Motsiou, Eleni",1,4
+"Muthukrishnan, Priyadarshini",1,4
+"Nami, Hamide",1,4
+"Narvacan, Cristian",1,4
+"Nuttall, Joce",1,4
+"Orihuela, Héctor Octavio Guido Torres",1,4
+"Phorn, Phian",1,4
+"Pinninti, Lakshmana Rao",1,4
+"Prakasha, G.S.",1,4
+"Ramirez, Ludito V.",1,4
+"Rymshash, Toleubekova",1,4
+"Rysbek, Maussumbayev",1,4
+"Sran, Louth",1,4
+"Taban, Joseph G.",1,4
+"Tupas, Fernan P.",1,4
+"Varlık, Savaş",1,4
+"Vleioras, Georgios",1,4
+"Wang, Weihong",1,4
+"Wang, Yonghua (Yoka)",1,4
+"Yermekbayeva, Gulmira",1,4
+"Abeid, Muzdalifat",1,3
+"Agbenyega, Joseph Seyram",1,3
+"Ahmed, Rania Mohamed",1,3
+"Al-Zahrani, Amira Saad",1,3
+"Alordiah, Caroline Ochuko",1,3
+"Behnamnia, Najmeh",1,3
+"Feng, Luo",1,3
+"Hayati, Siavash",1,3
+"Jusabani, Ahmed Mussa",1,3
+"Kassamali, Sherin A.",1,3
+"Kazancı Tınmaz, Ayşe",1,3
+"Khalil, Ibrahim Alhussain",1,3
+"Klibthong, Sunanta",1,3
+"Lane, Danielle",1,3
+"Lee, Young Wha",1,3
+"Lihua, Qiu",1,3
+"Mbekenga, Columba",1,3
+"Mgonja, Miriam Lucy",1,3
+"Noorani, Mariam",1,3
+"Sezgin, Ferudun",1,3
+"Sibuma, Mwanaarab",1,3
+"Sirili, Nathanael",1,3
+"Webb, Marie",1,3
+"Yuxiang, Yao",1,3
+"Aghazadeh, Solmaz",1,2
+"Ahmed, Zubair",1,2
+"Al-Thani, Noora",1,2
+"Arar, Khalid",1,2
+"Arreman, Inger Erixon",1,2
+"Bhadra, Jolly",1,2
+"Dullas, Lany D.",1,2
+"Erixon, Per-Olof",1,2
+"Fussy, Daniel Sidney",1,2
+"Hakim, Abdul",1,2
+"Haviluddin, Haviluddin",1,2
+"Impedovo, Maria Antonietta",1,2
+"Jaafar, Norizan",1,2
+"Junhao, Chen",1,2
+"Ligorio, Maria Beatrice",1,2
+"Madronero, Jason M.",1,2
+"Malawi, Naurah M.",1,2
+"Munneke, E.L.",1,2
+"Ommering, B.W.C.",1,2
+"Sales, Glea Mae G.",1,2
+"Sarab, Mohammad Reza Anani",1,2
+"Soliven, Samuel R.",1,2
+"Spedding, Trish",1,2
+"Sudarman, Sudarman",1,2
+"Sunggingwati, Dyah",1,2
+"Tapay, Alyana Grace Q.",1,2
+"Wach, Aleksandra",1,2
+"Walag, Angelo Mark P.",1,2
+"Abdulhaleem, Ebtesam",1,1
+"Akram, Naila",1,1
+"Akzholova, Aliya",1,1
+"Aldana-Zavala, Julio Juvenal",1,1
+"Alimbekova, Gulshakhan",1,1
+"Alshehri, Asma",1,1
+"Berral-Ortiz, Blanca",1,1
+"Bitibayeva, Zhazira",1,1
+"Bonganciso, Ruel Taña",1,1
+"Cai, Qijie Vicky",1,1
+"Calabrese, Elisa",1,1
+"Dehghani, Mahmoodreza",1,1
+"Engelbrecht, Petra",1,1
+"González, Melanie",1,1
+"Hatlevik, Ida Katrine Riksaasen",1,1
+"Hong, Huili",1,1
+"Iranmanesh, Elham",1,1
+"Isea-Argüelles, Josía Jeseff",1,1
+"Iskakova, Aigul",1,1
+"Jenset, Inga Staal",1,1
+"Khatibi, Mohammad Bagher",1,1
+"Kuatbayeva, Dana",1,1
+"Lebedeva, Larissa",1,1
+"Mariani, Melissa",1,1
+"Markert, Ronald J.",1,1
+"Meredith, Tricia",1,1
+"Meymandi, Manzume Shamsi",1,1
+"Mobasher, Mina",1,1
+"Mora-Pablo, Irasema",1,1
+"Nguyen, Hong Sinh",1,1
+"Nie, Zhenxin",1,1
+"Ninh, Thi Kim Thoa",1,1
+"Okhovati, Maryam",1,1
+"Orleans, Antriman V.",1,1
+"Romero-Fernández, Ariel José",1,1
+"Roque-Herrera, Yosbanys",1,1
+"Sarmiento Benavides, Alejandra Salomé",1,1
+"Shakibi, Mohammadreza",1,1
+"Sharifpoor, Elham",1,1
+"Timar, Agnes",1,1
+"Treagust, David F.",1,1
+"Vaughan, Michelle",1,1
+"Vega, Mark Gil A.",1,1
+"Victoria-Maldonado, Juan José",1,1
+"Xiang, Yu",1,1
+"Yan, Guowei",1,1
+"Yang, Xingmei",1,1
+Abouelenein,1,0
+"Abusalma, Abdallah J.",1,0
+"Afzal, Ayesha",1,0
+"Akogun, Oladele",1,0
+"Al-Yateem, Tarek",1,0
+"Alfonzo-Marín, Arnoldo",1,0
+"Allsop, Terry",1,0
+"Almawi, Jamlaa",1,0
+"Alwaely, Suad Abdalkareem",1,0
+"Auning, Claus",1,0
+"Bahtilla, Marinette",1,0
+"Basthomi, Yazid",1,0
+"Cachón-Zagalaz, Javier",1,0
+"Cadima, Rita",1,0
+"Chen, Rongdi",1,0
+"Clarke, Matthew",1,0
+"Cojorn, Kanyarat",1,0
+"DelCastillo-Andrés, Óscar",1,0
+"Ellott, Ann-Marie",1,0
+"Enríquez, Lázaro",1,0
+"Fazel, Hesham",1,0
+"Flores, Berhana I.",1,0
+"Gillespie, Angela",1,0
+"Gul, Fariha",1,0
+"Hidayati, Maria",1,0
+"Hou, Angela Yung Chi",1,0
+"Hsiao, I-Chun Vera",1,0
+"Hsu, Yi-Ting",1,0
+"Huang, Xiao",1,0
+"Jansone, Nora",1,0
+"Jemsy, Alhisan",1,0
+"Jin, Tong-Yao",1,0
+"Karthika, V.K.",1,0
+"Kuchumova, Gulfiya",1,0
+"Kļave, Evija",1,0
+"Le, Thanh Thao",1,0
+"Liu, Yaoping",1,0
+"Lugo, Maria Gloria R.",1,0
+"Mariyam B, Humaira",1,0
+"Menino, Hugo",1,0
+"Minoza, Manilyn V.",1,0
+"Mohamed, Yousri Attia",1,0
+"Monteiro, Susana Sardinha",1,0
+"Mukhamejanova, Dinara",1,0
+"Newman, Linda",1,0
+"Nielsen, Birgitte Lund",1,0
+"Pham, Trut Thuy",1,0
+"Prakasha, G. S.",1,0
+"Rafiq, Shahid",1,0
+"Rojkiratikarn, Imthira",1,0
+"Rubene, Zanda",1,0
+"Saensra, Aranya",1,0
+"Sarsenbayeva, Aliya",1,0
+"Sayaf, Amer Mutrik",1,0
+"Seesom, Chaweewan",1,0
+"Shamsudin, Sarimah",1,0
+"Shi, Xinchuang",1,0
+"Sonsupap, Kanyarat",1,0
+"Spridzāne, Karīna",1,0
+"Srivastava, Kiran",1,0
+"Stolpe, Karin",1,0
+"Strods, Raimonds",1,0
+"Su, Feng",1,0
+"Suryati, Nunung",1,0
+"Tamayo, Paul Angelo Acag",1,0
+"Tavares, Dina",1,0
+"Thivviyah Sanmugam, S.",1,0
+"Wahyuningsih, Sri",1,0
+"Watts, Michael",1,0
+"Waziri, Nafisa",1,0
+"Windsor, William Espen",1,0
+"Wood, Margaret",1,0
+"Woodrow, Christine",1,0
+"Xiong, Rong",1,0

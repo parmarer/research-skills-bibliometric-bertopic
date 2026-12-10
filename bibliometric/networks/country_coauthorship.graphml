@@ -1,0 +1,364 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d4" for="edge" attr.name="weight" attr.type="long"/>
+<key id="d3" for="node" attr.name="cluster" attr.type="long"/>
+<key id="d2" for="node" attr.name="region" attr.type="string"/>
+<key id="d1" for="node" attr.name="citations" attr.type="long"/>
+<key id="d0" for="node" attr.name="documents" attr.type="long"/>
+<graph edgedefault="undirected"><node id="United Kingdom">
+  <data key="d0">27</data>
+  <data key="d1">430</data>
+  <data key="d2">Northern Europe</data>
+  <data key="d3">1</data>
+</node>
+<node id="United States">
+  <data key="d0">19</data>
+  <data key="d1">350</data>
+  <data key="d2">Northern America</data>
+  <data key="d3">3</data>
+</node>
+<node id="Australia">
+  <data key="d0">16</data>
+  <data key="d1">321</data>
+  <data key="d2">Oceania</data>
+  <data key="d3">4</data>
+</node>
+<node id="Philippines">
+  <data key="d0">16</data>
+  <data key="d1">84</data>
+  <data key="d2">South-eastern Asia</data>
+  <data key="d3">2</data>
+</node>
+<node id="China">
+  <data key="d0">9</data>
+  <data key="d1">42</data>
+  <data key="d2">Eastern Asia</data>
+  <data key="d3">2</data>
+</node>
+<node id="Kazakhstan">
+  <data key="d0">9</data>
+  <data key="d1">39</data>
+  <data key="d2">Central Asia</data>
+  <data key="d3">1</data>
+</node>
+<node id="Malaysia">
+  <data key="d0">8</data>
+  <data key="d1">47</data>
+  <data key="d2">South-eastern Asia</data>
+  <data key="d3">4</data>
+</node>
+<node id="Spain">
+  <data key="d0">6</data>
+  <data key="d1">78</data>
+  <data key="d2">Southern Europe</data>
+  <data key="d3">1</data>
+</node>
+<node id="Norway">
+  <data key="d0">6</data>
+  <data key="d1">70</data>
+  <data key="d2">Northern Europe</data>
+  <data key="d3">5</data>
+</node>
+<node id="Thailand">
+  <data key="d0">6</data>
+  <data key="d1">40</data>
+  <data key="d2">South-eastern Asia</data>
+  <data key="d3">2</data>
+</node>
+<node id="Indonesia">
+  <data key="d0">6</data>
+  <data key="d1">30</data>
+  <data key="d2">South-eastern Asia</data>
+  <data key="d3">4</data>
+</node>
+<node id="India">
+  <data key="d0">5</data>
+  <data key="d1">14</data>
+  <data key="d2">Southern Asia</data>
+  <data key="d3">4</data>
+</node>
+<node id="Iran">
+  <data key="d0">5</data>
+  <data key="d1">11</data>
+  <data key="d2">Southern Asia</data>
+  <data key="d3">4</data>
+</node>
+<node id="Ecuador">
+  <data key="d0">4</data>
+  <data key="d1">16</data>
+  <data key="d2">Latin America &amp; Caribbean</data>
+  <data key="d3">1</data>
+</node>
+<node id="Saudi Arabia">
+  <data key="d0">4</data>
+  <data key="d1">4</data>
+  <data key="d2">Western Asia</data>
+  <data key="d3">8</data>
+</node>
+<node id="Switzerland">
+  <data key="d0">3</data>
+  <data key="d1">19</data>
+  <data key="d2">Western Europe</data>
+  <data key="d3">10</data>
+</node>
+<node id="Canada">
+  <data key="d0">2</data>
+  <data key="d1">125</data>
+  <data key="d2">Northern America</data>
+  <data key="d3">3</data>
+</node>
+<node id="Peru">
+  <data key="d0">2</data>
+  <data key="d1">27</data>
+  <data key="d2">Latin America &amp; Caribbean</data>
+  <data key="d3">7</data>
+</node>
+<node id="Germany">
+  <data key="d0">2</data>
+  <data key="d1">15</data>
+  <data key="d2">Western Europe</data>
+  <data key="d3">10</data>
+</node>
+<node id="Greece">
+  <data key="d0">2</data>
+  <data key="d1">13</data>
+  <data key="d2">Southern Europe</data>
+  <data key="d3">6</data>
+</node>
+<node id="Mexico">
+  <data key="d0">2</data>
+  <data key="d1">8</data>
+  <data key="d2">Latin America &amp; Caribbean</data>
+  <data key="d3">3</data>
+</node>
+<node id="United Arab Emirates">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+  <data key="d2">Western Asia</data>
+  <data key="d3">2</data>
+</node>
+<node id="Sweden">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+  <data key="d2">Northern Europe</data>
+  <data key="d3">5</data>
+</node>
+<node id="Taiwan">
+  <data key="d0">2</data>
+  <data key="d1">1</data>
+  <data key="d2">Eastern Asia</data>
+  <data key="d3">3</data>
+</node>
+<node id="Brazil">
+  <data key="d0">1</data>
+  <data key="d1">23</data>
+  <data key="d2">Latin America &amp; Caribbean</data>
+  <data key="d3">7</data>
+</node>
+<node id="New Zealand">
+  <data key="d0">1</data>
+  <data key="d1">17</data>
+  <data key="d2">Oceania</data>
+  <data key="d3">2</data>
+</node>
+<node id="Belgium">
+  <data key="d0">1</data>
+  <data key="d1">12</data>
+  <data key="d2">Western Europe</data>
+  <data key="d3">1</data>
+</node>
+<node id="Austria">
+  <data key="d0">1</data>
+  <data key="d1">9</data>
+  <data key="d2">Western Europe</data>
+  <data key="d3">6</data>
+</node>
+<node id="Zimbabwe">
+  <data key="d0">1</data>
+  <data key="d1">5</data>
+  <data key="d2">Sub-Saharan Africa</data>
+  <data key="d3">3</data>
+</node>
+<node id="Finland">
+  <data key="d0">1</data>
+  <data key="d1">4</data>
+  <data key="d2">Northern Europe</data>
+  <data key="d3">5</data>
+</node>
+<node id="Japan">
+  <data key="d0">1</data>
+  <data key="d1">4</data>
+  <data key="d2">Eastern Asia</data>
+  <data key="d3">2</data>
+</node>
+<node id="South Korea">
+  <data key="d0">1</data>
+  <data key="d1">3</data>
+  <data key="d2">Eastern Asia</data>
+  <data key="d3">3</data>
+</node>
+<node id="France">
+  <data key="d0">1</data>
+  <data key="d1">2</data>
+  <data key="d2">Western Europe</data>
+  <data key="d3">9</data>
+</node>
+<node id="Italy">
+  <data key="d0">1</data>
+  <data key="d1">2</data>
+  <data key="d2">Southern Europe</data>
+  <data key="d3">9</data>
+</node>
+<node id="Venezuela">
+  <data key="d0">1</data>
+  <data key="d1">1</data>
+  <data key="d2">Latin America &amp; Caribbean</data>
+  <data key="d3">1</data>
+</node>
+<node id="Denmark">
+  <data key="d0">1</data>
+  <data key="d1">0</data>
+  <data key="d2">Northern Europe</data>
+  <data key="d3">5</data>
+</node>
+<node id="Egypt">
+  <data key="d0">1</data>
+  <data key="d1">0</data>
+  <data key="d2">Northern Africa</data>
+  <data key="d3">8</data>
+</node>
+<node id="Jordan">
+  <data key="d0">1</data>
+  <data key="d1">0</data>
+  <data key="d2">Western Asia</data>
+  <data key="d3">2</data>
+</node>
+<node id="Pakistan">
+  <data key="d0">1</data>
+  <data key="d1">0</data>
+  <data key="d2">Southern Asia</data>
+  <data key="d3">1</data>
+</node>
+<edge source="United Kingdom" target="Pakistan">
+  <data key="d4">1</data>
+</edge>
+<edge source="United Kingdom" target="Kazakhstan">
+  <data key="d4">2</data>
+</edge>
+<edge source="United Kingdom" target="Australia">
+  <data key="d4">1</data>
+</edge>
+<edge source="United Kingdom" target="Spain">
+  <data key="d4">1</data>
+</edge>
+<edge source="United Kingdom" target="United States">
+  <data key="d4">1</data>
+</edge>
+<edge source="United Kingdom" target="Belgium">
+  <data key="d4">1</data>
+</edge>
+<edge source="United States" target="Thailand">
+  <data key="d4">1</data>
+</edge>
+<edge source="United States" target="United Arab Emirates">
+  <data key="d4">1</data>
+</edge>
+<edge source="United States" target="Mexico">
+  <data key="d4">1</data>
+</edge>
+<edge source="United States" target="South Korea">
+  <data key="d4">1</data>
+</edge>
+<edge source="United States" target="India">
+  <data key="d4">1</data>
+</edge>
+<edge source="United States" target="Malaysia">
+  <data key="d4">1</data>
+</edge>
+<edge source="United States" target="China">
+  <data key="d4">1</data>
+</edge>
+<edge source="United States" target="Taiwan">
+  <data key="d4">2</data>
+</edge>
+<edge source="United States" target="Canada">
+  <data key="d4">1</data>
+</edge>
+<edge source="United States" target="Zimbabwe">
+  <data key="d4">1</data>
+</edge>
+<edge source="Australia" target="Indonesia">
+  <data key="d4">1</data>
+</edge>
+<edge source="Australia" target="Malaysia">
+  <data key="d4">1</data>
+</edge>
+<edge source="Australia" target="China">
+  <data key="d4">1</data>
+</edge>
+<edge source="Philippines" target="Japan">
+  <data key="d4">1</data>
+</edge>
+<edge source="Philippines" target="Thailand">
+  <data key="d4">1</data>
+</edge>
+<edge source="China" target="Thailand">
+  <data key="d4">2</data>
+</edge>
+<edge source="China" target="New Zealand">
+  <data key="d4">1</data>
+</edge>
+<edge source="China" target="Malaysia">
+  <data key="d4">1</data>
+</edge>
+<edge source="China" target="Taiwan">
+  <data key="d4">1</data>
+</edge>
+<edge source="Malaysia" target="Indonesia">
+  <data key="d4">1</data>
+</edge>
+<edge source="Malaysia" target="Iran">
+  <data key="d4">1</data>
+</edge>
+<edge source="Malaysia" target="India">
+  <data key="d4">1</data>
+</edge>
+<edge source="Spain" target="Ecuador">
+  <data key="d4">2</data>
+</edge>
+<edge source="Norway" target="Finland">
+  <data key="d4">1</data>
+</edge>
+<edge source="Norway" target="Denmark">
+  <data key="d4">1</data>
+</edge>
+<edge source="Norway" target="Sweden">
+  <data key="d4">1</data>
+</edge>
+<edge source="Thailand" target="United Arab Emirates">
+  <data key="d4">1</data>
+</edge>
+<edge source="Ecuador" target="Venezuela">
+  <data key="d4">1</data>
+</edge>
+<edge source="Saudi Arabia" target="Egypt">
+  <data key="d4">1</data>
+</edge>
+<edge source="Switzerland" target="Germany">
+  <data key="d4">2</data>
+</edge>
+<edge source="Peru" target="Brazil">
+  <data key="d4">1</data>
+</edge>
+<edge source="Greece" target="Austria">
+  <data key="d4">1</data>
+</edge>
+<edge source="United Arab Emirates" target="Jordan">
+  <data key="d4">1</data>
+</edge>
+<edge source="Sweden" target="Denmark">
+  <data key="d4">1</data>
+</edge>
+<edge source="France" target="Italy">
+  <data key="d4">1</data>
+</edge>
+</graph></graphml>

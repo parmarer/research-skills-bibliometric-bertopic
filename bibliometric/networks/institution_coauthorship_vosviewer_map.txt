@@ -1,0 +1,227 @@
+id	label	cluster	weight<Documents>	weight<Total link strength>
+1	University of East London	1	6	19
+2	Liverpool John Moores University	1	5	18
+3	University College London	1	5	18
+4	University of Glasgow	1	4	13
+5	K. Zhubanov Aktobe Regional University	6	4	8
+6	University of Málaga	35	3	3
+7	Amsterdam University of Applied Sciences	13	3	2
+8	Queensland University of Technology	1	3	3
+9	University of Manchester	1	3	7
+10	University of Cambridge	1	3	11
+11	Sultan Idris Education University	63	3	1
+12	University of the Philippines	38	3	1
+13	Abai Kazakh National Pedagogical University	1	3	6
+14	Oslo Metropolitan University	8	3	4
+15	Baishev University	6	3	5
+16	Kh. Dosmukhamedov Atyrau University	6	3	7
+17	Western Sydney University	19	2	2
+18	Leeds Metropolitan University	1	2	11
+19	Roehampton University	1	2	11
+20	Windesheim University of Applied Sciences	14	2	2
+21	University of Edinburgh	1	2	1
+22	Universidad Autónoma de Madrid	35	2	2
+23	Kazan Federal University	4	2	7
+24	Kazan National Research Technical University named after A. N. Tupolev	4	2	7
+25	Kazan State Conservatoire (Academy) named after N. Zhiganov	4	2	7
+26	Cukurova University	20	2	2
+27	Muhimbili University of Health and Allied Sciences	5	2	4
+28	Nazarbayev Intellectual Schools	1	2	4
+29	Universitas Indraprasta PGRI	11	2	4
+30	Universitas Negeri Jakarta	11	2	4
+31	Cebu Technological University	38	2	1
+32	Lucerne University of Applied Sciences and Arts	51	2	1
+33	Christ University	18	2	2
+34	David Yellin Academic College of Education	22	2	4
+35	Kibbutzim College of Education, Technology and the Arts	22	2	4
+36	MOFET Institute	22	2	4
+37	Philippine Normal University	56	2	1
+38	Mayo Clinic	53	1	1
+39	McGill University	53	1	1
+40	Northern Arizona University	55	1	1
+41	University of Arizona	55	1	1
+42	University of Strathclyde	1	1	1
+43	Mindanao State University	54	1	1
+44	Walailak University	54	1	1
+45	Center for Education Research and Development EdLab Aisa	3	1	6
+46	Dong Thap University	3	1	6
+47	Duy Tan University	3	1	6
+48	Phu Xuan University	3	1	6
+49	Thai Nguyen University of Education	3	1	6
+50	Vietnam Academy for Ethnic Minorities	3	1	6
+51	Vietnam Journal of Education	3	1	6
+52	Keele University	49	1	1
+53	Swansea University	49	1	1
+54	University of Leeds	71	1	1
+55	University of the West of Scotland	71	1	1
+56	Association of American Medical Colleges	2	1	9
+57	Emory University	2	1	9
+58	Georgetown University	2	1	9
+59	Harvard University	2	1	9
+60	Los Angeles Biomedical Research Institute	2	1	9
+61	Michigan State University	2	1	9
+62	Partners Healthcare Office of Graduate Medical Education	2	1	9
+63	Stanford University	2	1	9
+64	University of California, Los Angeles	2	1	9
+65	University of North Carolina at Chapel Hill	2	1	9
+66	University of Almería	35	1	1
+67	Centro Universitário Euro-Americano	16	1	2
+68	Universidad César Vallejo	16	1	2
+69	Universidad Peruana de Ciencias Aplicadas	16	1	2
+70	Amur State University	4	1	3
+71	Arnhem & Nijmegen University of Applied Sciences	14	1	2
+72	Fontys University	14	1	2
+73	Swansea Metropolitan University	64	1	1
+74	Trinity University College	64	1	1
+75	University of Georgia	69	1	1
+76	University of Michigan	69	1	1
+77	University of Portsmouth	1	1	1
+78	Duke University	43	1	1
+79	Durham VA Geriatrics Research Education and Clinical Center	43	1	1
+80	University of Queensland	72	1	1
+81	University of Technology Sydney	72	1	1
+82	Catholic University of Health and Allied Sciences	5	1	2
+83	Charles Darwin University	1	1	3
+84	Kilimanjaro Christian Medical University College	5	1	2
+85	Murdoch University	1	1	3
+86	University of Amsterdam	13	1	1
+87	Sichuan Agricultural University	32	1	2
+88	University of Auckland	32	1	2
+89	University of Electronic Science and Technology of China	32	1	2
+90	Almaty Branch of St. Petersburg University of Trade Unions	1	1	3
+91	Durban University of Technology	44	1	1
+92	Shanghai International Studies University	61	1	1
+93	University of Johannesburg	44	1	1
+94	University of New South Wales	61	1	1
+95	Kazan Cooperative Institute (Branch) of the Russian University of Cooperation	4	1	4
+96	Naberezhnye Chelny Institute of Social-Pedagogical Technologies and Resources	4	1	4
+97	Necmettin Erbakan University	20	1	1
+98	KU Leuven	1	1	1
+99	ETH Zurich	9	1	3
+100	Kahramanmaras Sutcu Imam University	20	1	1
+101	Karlsruhe University of Education	9	1	3
+102	Leibniz Institute for Psychology	9	1	3
+103	University of Tübingen	9	1	3
+104	University of Ioannina	70	1	1
+105	University of Vienna	70	1	1
+106	Universitas Islam Negeri Sumatera Utara	11	1	3
+107	Universitas Jambi	11	1	3
+108	Radboud University	58	1	1
+109	Universidad Autónoma Metropolitana	67	1	1
+110	Universidad Nacional Autónoma de México	67	1	1
+111	University of Twente	58	1	1
+112	Dr. B.R. Ambedkar National Institute of Technology	42	1	1
+113	La Trobe University	30	1	2
+114	Lovely Professional University	42	1	1
+115	Sanata Dharma University	30	1	2
+116	Swinburne University of Technology Sarawak	30	1	2
+117	Colorado Family Medicine Residencies	7	1	4
+118	Durham University	45	1	1
+119	Education Research Consultant	1	1	3
+120	Hivos	7	1	4
+121	Inholland University of Applied Sciences	13	1	1
+122	Institute of Public Administration and Research in Civil Protection	48	1	1
+123	Sumy State Pedagogical University Named after A. S. Makarenko	48	1	1
+124	Taylor’s University Malaysia	63	1	1
+125	Universitat Autònoma de Barcelona	45	1	1
+126	University of Colorado Anschutz Medical Campus	7	1	4
+127	University of Colorado Denver	7	1	4
+128	University of Zimbabwe	7	1	4
+129	China University of Geosciences (Wuhan)	17	1	2
+130	Curtin Elementary School (Philippines)	21	1	2
+131	Escuela de Posgrado Newman	10	1	3
+132	Eurasian National University named Gumilev L.N.	6	1	3
+133	Hokkaido University of Education	29	1	2
+134	INTI International University	18	1	2
+135	Imam Khomeini International University	47	1	1
+136	Islamic Azad University	47	1	1
+137	Japan Society for Promotion of Science (JSPS)	29	1	2
+138	Jimei University	17	1	2
+139	Kazakh University of Transport Communication	6	1	3
+140	Northern Iloilo Polytechnic State College	29	1	2
+141	S. Toraighyrov Pavlodar State University	1	1	1
+142	Shantou University	17	1	2
+143	Southern Leyte State University	21	1	2
+144	Technische Universität Dortmund	51	1	1
+145	Universidad Nacional Jorge Basadre Grohmann	10	1	3
+146	Universidad Nacional de San Agustín	10	1	3
+147	Universidad Privada de Tacna	10	1	3
+148	University of Mount Union	18	1	2
+149	University of Northern Philippines	21	1	2
+150	University of Turku	8	1	1
+151	Aga Khan University	5	1	2
+152	Changsha Normal University	39	1	1
+153	Emirates College for Advanced Education	23	1	2
+154	Gazi University	46	1	1
+155	Hunan Normal University	39	1	1
+156	Kairuki University	5	1	2
+157	Mahidol University	23	1	2
+158	Ondokuz Mayis University	46	1	1
+159	Sookmyung Women's University	62	1	1
+160	Tarbiat Modares University	65	1	1
+161	University of California Santa Barbara	62	1	1
+162	University of Malaya	65	1	1
+163	Western Oregon University	23	1	2
+164	Aix-Marseille Université	36	1	1
+165	Department of Education (Philippines)	41	1	1
+166	Henan University of Engineering	27	1	2
+167	Nueva Vizcaya State University	41	1	1
+168	Universiti Malaysia Sarawak	27	1	2
+169	Universiti Teknologi MARA	27	1	2
+170	University of Bari	36	1	1
+171	Beijing Normal University	15	1	2
+172	Escuela Superior Politécnica de Chimborazo	24	1	2
+173	Especialista en Gestión Universitaria	25	1	2
+174	Kazakh National Women's Pedagogical University	1	1	1
+175	King Salman Global Academy for Arabic Language	50	1	1
+176	King Saud University	50	1	1
+177	National Chi Nan University	15	1	2
+178	New York University	15	1	2
+179	Salem State University	60	1	1
+180	Towson University	66	1	1
+181	Turan University	1	1	2
+182	Universidad Nacional Experimental Francisco de Miranda (UNEFM)	25	1	2
+183	Universidad Nacional de Chimborazo	24	1	2
+184	Universidad Regional Autónoma de los Andes (UNIANDES)	25	1	2
+185	Universidad de Granada	24	1	2
+186	Universidad de Guanajuato	60	1	1
+187	Vanderbilt University	66	1	1
+188	Visayas State University	56	1	1
+189	Al Ain University	12	1	2
+190	Can Tho University	37	1	1
+191	Connect Child and Family Services	19	1	2
+192	Damietta University	40	1	1
+193	Emerson University Multan	1	1	3
+194	Guiyang University	26	1	2
+195	Hashemite University	12	1	2
+196	Higher Education Evaluation & Accreditation Council of Taiwan	28	1	2
+197	King’s College London	1	1	3
+198	Linköping University	8	1	3
+199	Liverpool Hope University	31	1	2
+200	Mahasarakham University	52	1	1
+201	Ministry of Education - National School Uae	12	1	2
+202	Nam Can Tho University	37	1	1
+203	National Chengchi University	28	1	2
+204	Polytechnic University of Leiria	57	1	1
+205	Prince Sattam bin Abdul Aziz University	40	1	1
+206	Rajamangala University of Technology Krungthep	26	1	2
+207	Rajamangala University of Technology Thanyaburi	26	1	2
+208	Rīga Stradiņš University	59	1	1
+209	Suan Sunandha Rajabhat University	33	1	2
+210	Technical University of Manabí	34	1	2
+211	Thailand National Sports University	52	1	1
+212	Universitas Islam Negeri Sunan Kudus	68	1	1
+213	Universitas Negeri Malang	68	1	1
+214	University College South Denmark	8	1	3
+215	University of Aberdeen	31	1	2
+216	University of Aveiro	57	1	1
+217	University of Iowa	28	1	2
+218	University of Jaén	34	1	2
+219	University of Latvia	59	1	1
+220	University of Management and Technology	1	1	3
+221	University of Newcastle (Australia)	19	1	2
+222	University of Seville	34	1	2
+223	VIA University College	8	1	3
+224	York St John University	31	1	2
+225	Zhejiang Provincial Special Education Guidance Center	33	1	2
+226	Zhengzhou Tourism College	33	1	2
