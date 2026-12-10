@@ -1,0 +1,10 @@
+,0,1,2,3,4,5,6,7,8
+0 System capacity & research-rich profession,1.0,0.757,0.901,0.8,0.827,0.818,0.723,0.766,0.616
+1 Faculty mentoring & capacity building,0.757,1.0,0.797,0.799,0.741,0.782,0.755,0.839,0.795
+2 Practitioner research & supervision,0.901,0.797,1.0,0.894,0.9,0.884,0.801,0.769,0.65
+3 Measuring research competence,0.8,0.799,0.894,1.0,0.844,0.845,0.86,0.805,0.686
+4 Action research competence,0.827,0.741,0.9,0.844,1.0,0.864,0.757,0.675,0.629
+5 Language teachers' research engagement,0.818,0.782,0.884,0.845,0.864,1.0,0.763,0.763,0.799
+6 Digital research competence,0.723,0.755,0.801,0.86,0.757,0.763,1.0,0.739,0.653
+7 Non-traditional HE research profiles,0.766,0.839,0.769,0.805,0.675,0.763,0.739,1.0,0.729
+8 International publishing capacity,0.616,0.795,0.65,0.686,0.629,0.799,0.653,0.729,1.0
