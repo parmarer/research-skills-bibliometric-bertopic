@@ -2,6 +2,10 @@
 
 Data, code and outputs for a topic-based bibliometric study of 179 Scopus-indexed journal articles (2007–2026) on the research skills development of teachers and academic staff.
 
+> การวิเคราะห์นี้ส่วนหนึ่งของงานในรายวิชา Educational Data Mining Research และ Research Synthesis Methodology (1/2569) เท่านั้น
+>
+> (This analysis is solely part of the coursework for Educational Data Mining Research and Research Synthesis Methodology, semester 1/2569.)
+
 | Folder | Contents |
 | --- | --- |
 | `cri-screening.xlsx` | Eligibility criteria and screening workbook |
