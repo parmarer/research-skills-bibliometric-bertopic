@@ -1,6 +1,6 @@
 # %% [markdown]
 # # Bibliometric Analysis for RQ1 and RQ2
-# **Corpus:** 180 Scopus journal articles included after title/abstract screening (2007–2027).
+# **Corpus:** 179 Scopus journal articles included after title/abstract screening (2007–2027).
 #
 # * **RQ1.** Which countries/regions and institutions were major contributors to teachers' research skills development?
 # * **RQ2.** What were the scientific collaborations among major contributors like?
@@ -362,7 +362,7 @@ for y, v in zip(annual["Year"], annual["Documents"]):
         ax.text(y, v + 0.4, str(v), ha="center", va="bottom", fontsize=11, color="#191919")
 ax.set_xticks(annual["Year"]); ax.set_xticklabels(annual["Year"], rotation=90)
 ax.set_ylabel("Number of documents")
-ax.set_title("Annual scientific production, 2007–2027 (n = 180)", loc="left")
+ax.set_title(f"Annual scientific production, 2007–2027 (n = {len(df)})", loc="left")
 ax.text(0, -0.28, "Note. 2027 contains one article in press. Source: Scopus.", transform=ax.transAxes,
         fontsize=10, color=TEXT2)
 ax.yaxis.grid(True, color="#e6e6e6"); ax.set_axisbelow(True)

@@ -1,19 +1,19 @@
 Indicator,Value
 Timespan,2007–2027
-Documents (journal articles),180
-Sources (journals),118
+Documents (journal articles),179
+Sources (journals),117
 Annual growth rate 2007–2026 (%),17.38
-"Mean document age (years, ref. 2026)",5.85
-Total citations,1920
-Mean citations per document,10.67
-Median citations per document,4.5
+"Mean document age (years, ref. 2026)",5.82
+Total citations,1918
+Mean citations per document,10.72
+Median citations per document,5.0
 h-index of the corpus,23
-Authors (unique full names),478
-Author appearances,529
-Single-authored documents,38
-Mean authors per document,2.94
+Authors (unique full names),477
+Author appearances,528
+Single-authored documents,37
+Mean authors per document,2.95
 Collaboration index (authors of multi-authored docs / multi-authored docs),3.46
-Degree of collaboration (share of multi-authored docs),0.789
-Countries,57
-Institutions (harmonised),287
-"International co-authorship (% of documents, MCP)",20.0
+Degree of collaboration (share of multi-authored docs),0.793
+Countries,56
+Institutions (harmonised),286
+"International co-authorship (% of documents, MCP)",20.11
